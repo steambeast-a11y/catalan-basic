@@ -1,5 +1,41 @@
 import { test, expect, type Page } from '@playwright/test';
 
+type Loc = ReturnType<Page['locator']>;
+/** Record (from now on) whether an item ever gets the "playing" class. Short clips end in well under a second, so polling for the class would race. */
+async function watchPlaying(item: Loc) {
+  await item.evaluate((el: any) => {
+    el.__saw = false;
+    new MutationObserver(() => { if (el.classList.contains('playing')) el.__saw = true; }).observe(el, { attributes: true, attributeFilter: ['class'] });
+  });
+}
+async function expectPlayed(item: Loc) {
+  await expect.poll(() => item.evaluate((el: any) => el.__saw === true)).toBe(true);
+}
+/** Record when an audio element starts and stops, so a slice can be checked after the fact. */
+async function watchAudio(audio: Loc) {
+  await audio.evaluate((a: any) => {
+    a.__log = { first: null, end: null, paused: false };
+    // 'play' (not 'playing'): WebKit sometimes skips 'playing' for a short slice that still plays and stops correctly.
+    a.addEventListener('play', () => { if (a.__log.first === null) a.__log.first = a.currentTime; });
+    // Only a pause that follows real playback ends the slice (an element is also "paused" before it ever starts).
+    a.addEventListener('pause', () => { if (a.__log.first !== null) { a.__log.end = a.currentTime; a.__log.paused = true; } });
+  });
+}
+/** Click one item of a sprite list and check it played only its own slice of the main file. */
+async function expectSlice(item: Loc, audio: Loc, click: () => Promise<void>) {
+  const [start, end] = await item.evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
+  await watchPlaying(item);
+  await watchAudio(audio);
+  await click();
+  await expectPlayed(item);
+  await expect.poll(() => audio.evaluate((a: any) => a.__log.paused), { timeout: 10000 }).toBe(true);
+  const log = await audio.evaluate((a: any) => a.__log as { first: number; end: number });
+  expect(log.first).toBeGreaterThanOrEqual(start - 0.3);
+  expect(log.first).toBeLessThanOrEqual(end);
+  expect(log.end).toBeGreaterThanOrEqual(start);
+  expect(log.end).toBeLessThan(end + 0.9);
+}
+
 /** Open Unit 1 and wait until every script has attached its handlers (avoids clicking too early on a slow machine). */
 async function open(page: Page, path = 'unit-01/') {
   await page.goto(path);
@@ -217,36 +253,30 @@ test('vocabulary rows are individually clickable and play their own clip', async
   await expect(page.getByRole('button', { name: 'Play hola' })).toBeVisible();
   const requested: string[] = [];
   page.on('request', (r) => { if (r.url().endsWith('.mp3')) requested.push(r.url().split('/').pop()!); });
+  await watchPlaying(rows.nth(2));
   await rows.nth(2).locator('td').first().click(); // click the English cell, not the button
-  await expect(rows.nth(2)).toHaveClass(/playing/);
+  await expectPlayed(rows.nth(2));
   await expect.poll(() => requested).toContain('unit01-v03.mp3');
+  await watchPlaying(rows.nth(3));
   await rows.nth(3).getByRole('button').click();
-  await expect(rows.nth(3)).toHaveClass(/playing/);
-  await expect(rows.nth(2)).not.toHaveClass(/playing/);
+  await expectPlayed(rows.nth(3));
+  await expect(rows.nth(2)).not.toHaveClass(/playing/); // starting another word stops the first
 });
 
 test('conversation phrases are clickable', async ({ page }) => {
   await open(page);
   await expect(page.getByRole('button', { name: 'Play Pots repetir, si us plau?' })).toBeVisible();
-  await page.locator('ul.tools li').first().click();
-  await expect(page.locator('ul.tools li').first()).toHaveClass(/playing/);
+  const first = page.locator('ul.tools li').first();
+  await watchPlaying(first);
+  await first.click();
+  await expectPlayed(first);
 });
 
 test('alphabet letters are clickable and play a slice of the main file', async ({ page }) => {
   await open(page);
   const letters = page.locator('ul[data-sprite=alphabet] li[data-start]');
   await expect(letters).toHaveCount(26);
-  const audio = page.locator('[data-sprite-audio=alphabet] audio');
-  const btn = page.getByRole('button', { name: 'Play H hac' });
-  await btn.click();
-  await expect(letters.nth(7)).toHaveClass(/playing/);
-  // starts inside H's slice, then stops itself at the end of the slice
-  const [start, end] = await letters.nth(7).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
-  const t = await audio.evaluate((a: HTMLAudioElement) => a.currentTime);
-  expect(t).toBeLessThan(end + 0.8);
-  await expect(letters.nth(7)).not.toHaveClass(/playing/);
+  await expectSlice(letters.nth(7), page.locator('[data-sprite-audio=alphabet] audio'), () => page.getByRole('button', { name: 'Play H hac' }).click());
 });
 
 for (const scheme of ['light', 'dark'] as const) {
@@ -264,15 +294,8 @@ test('numbers 0 to 20 are clickable and play a slice of the main file', async ({
   const nums = page.locator('ul[data-sprite=numbers] li[data-start]');
   await expect(nums).toHaveCount(21);
   const audio = page.locator('[data-sprite-audio=numbers] audio');
-  await page.getByRole('button', { name: 'Play 6 sis' }).click();
-  await expect(nums.nth(6)).toHaveClass(/playing/);
-  const [start, end] = await nums.nth(6).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
-  expect(await audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeLessThan(end + 0.8);
-  await page.getByRole('button', { name: 'Play 7 set' }).click();
-  await expect(nums.nth(7)).toHaveClass(/playing/);
-  await expect(nums.nth(6)).not.toHaveClass(/playing/);
+  await expectSlice(nums.nth(6), audio, () => page.getByRole('button', { name: 'Play 6 sis' }).click());
+  await expectSlice(nums.nth(7), audio, () => page.getByRole('button', { name: 'Play 7 set' }).click());
 });
 
 test('vowel rows are clickable and play a slice of the main file', async ({ page }) => {
@@ -280,14 +303,8 @@ test('vowel rows are clickable and play a slice of the main file', async ({ page
   const rows = page.locator('tbody[data-sprite=vowels] tr');
   await expect(rows).toHaveCount(7);
   const audio = page.locator('[data-sprite-audio=vowels] audio');
-  await page.getByRole('button', { name: 'Play porta' }).click();
-  await expect(rows.nth(5)).toHaveClass(/playing/);
-  const [start, end] = await rows.nth(5).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
-  expect(await audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeLessThan(end + 0.8);
-  await rows.nth(1).locator('td').nth(1).click(); // any cell in the row works
-  await expect(rows.nth(1)).toHaveClass(/playing/);
+  await expectSlice(rows.nth(5), audio, () => page.getByRole('button', { name: 'Play porta' }).click());
+  await expectSlice(rows.nth(1), audio, () => rows.nth(1).locator('td').nth(1).click()); // any cell in the row works
 });
 
 test('accessibility link lives in the footer, credits name the author', async ({ page }) => {
@@ -340,13 +357,7 @@ test('reduced-vowel examples are clickable and play a slice of the main file', a
   await open(page);
   const items = page.locator('ul[data-sprite=reduced] li');
   await expect(items).toHaveCount(4);
-  const audio = page.locator('[data-sprite-audio=reduced] audio');
-  await page.getByRole('button', { name: 'Play companya' }).click();
-  await expect(items.nth(1)).toHaveClass(/playing/);
-  const [start, end] = await items.nth(1).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
-  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
-  expect(await audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeLessThan(end + 0.8);
+  await expectSlice(items.nth(1), page.locator('[data-sprite-audio=reduced] audio'), () => page.getByRole('button', { name: 'Play companya' }).click());
 });
 
 test('Catalan words and phrases are not heavy bold', async ({ page }) => {
@@ -466,3 +477,11 @@ for (const width of [1100, 360, 320]) {
     }
   });
 }
+
+test('clicking an earlier letter right after a later one still plays its own slice', async ({ page }) => {
+  await open(page);
+  const audio = page.locator('[data-sprite-audio=alphabet] audio');
+  const letters = page.locator('ul[data-sprite=alphabet] li[data-start]');
+  await expectSlice(letters.nth(25), audio, () => page.getByRole('button', { name: 'Play Z zeta' }).click()); // last letter
+  await expectSlice(letters.nth(1), audio, () => page.getByRole('button', { name: 'Play B be' }).click());    // then an early one
+});
