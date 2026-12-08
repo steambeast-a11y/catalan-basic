@@ -14,7 +14,11 @@ async function expectPlayed(item: Loc) {
 /** Record when an audio element starts and stops, so a slice can be checked after the fact. */
 async function watchAudio(audio: Loc) {
   await audio.evaluate((a: any) => {
-    a.__log = { first: null, end: null, paused: false };
+    a.__log = { first: null, end: null, paused: false, pauseCalls: [] as number[], events: [] as string[] };
+    const realPause = a.pause.bind(a);
+    a.pause = () => { a.__log.pauseCalls.push(Number(a.currentTime.toFixed(2))); realPause(); };
+    for (const t of ['play', 'playing', 'seeking', 'seeked', 'waiting', 'pause', 'ended'])
+      a.addEventListener(t, () => a.__log.events.push(`${t}@${a.currentTime.toFixed(2)}`));
     // 'play' (not 'playing'): WebKit sometimes skips 'playing' for a short slice that still plays and stops correctly.
     a.addEventListener('play', () => { if (a.__log.first === null) a.__log.first = a.currentTime; });
     // Only a pause that follows real playback ends the slice (an element is also "paused" before it ever starts).
@@ -29,12 +33,13 @@ async function expectSlice(item: Loc, audio: Loc, click: () => Promise<void>) {
   await click();
   await expectPlayed(item);
   await expect.poll(() => audio.evaluate((a: any) => a.__log.paused), { timeout: 10000 }).toBe(true);
-  const log = await audio.evaluate((a: any) => a.__log as { first: number; end: number });
+  const log = await audio.evaluate((a: any) => a.__log as { first: number; end: number; pauseCalls: number[]; events: string[] });
+  const diag = `slice ${start}-${end}; pause() called at ${JSON.stringify(log.pauseCalls)}; events ${log.events.join(' ')}`;
   expect(log.first).toBeGreaterThanOrEqual(start - 0.3);
   expect(log.first).toBeLessThanOrEqual(end);
   expect(log.end).toBeGreaterThanOrEqual(start);
   // Must stop before the next item starts: items are separated by about 0.6s of silence, 0.12s of which is already in `end`.
-  expect(log.end).toBeLessThan(end + 0.45);
+  expect(log.end, diag).toBeLessThan(end + 0.45);
 }
 
 /** Open Unit 1 and wait until every script has attached its handlers (avoids clicking too early on a slow machine). */
