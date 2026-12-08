@@ -160,7 +160,12 @@ document.querySelectorAll<HTMLElement>('[data-sprite]').forEach((list) => {
   if (!audio) return;
   let stopAt = Infinity;
   const clear = () => list.querySelectorAll('.playing').forEach((e) => e.classList.remove('playing'));
-  audio.addEventListener('timeupdate', () => { if (audio.currentTime >= stopAt) { stopAt = Infinity; audio.pause(); } });
+  // 'timeupdate' only fires a few times a second (less when the browser is busy), so a slice could run on into the next item.
+  // While a slice plays we also check every animation frame; 'timeupdate' stays as the fallback for background tabs.
+  let sliceId = 0;
+  const stopIfDone = () => { if (audio.currentTime >= stopAt) { stopAt = Infinity; audio.pause(); return true; } return false; };
+  const watch = (id: number) => { if (id !== sliceId || stopAt === Infinity || stopIfDone()) return; requestAnimationFrame(() => watch(id)); };
+  audio.addEventListener('timeupdate', stopIfDone);
   audio.addEventListener('ended', () => { stopAt = Infinity; clear(); });
   audio.addEventListener('pause', clear);
   list.querySelectorAll<HTMLElement>('[data-start]').forEach((li) => {
@@ -184,9 +189,11 @@ document.querySelectorAll<HTMLElement>('[data-sprite]').forEach((list) => {
       document.querySelectorAll<HTMLAudioElement>('audio').forEach((m) => { if (m !== audio) m.pause(); });
       const start = Number(li.dataset.start), end = Number(li.dataset.end);
       const go = () => {
+        const id = ++sliceId;
         audio.currentTime = start; stopAt = end;
         clear(); li.classList.add('playing');
         audio.play().catch(() => li.classList.remove('playing'));
+        watch(id);
       };
       if (audio.readyState >= 1) go();
       else { audio.addEventListener('loadedmetadata', go, { once: true }); audio.load(); }

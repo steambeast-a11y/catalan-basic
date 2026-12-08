@@ -33,7 +33,8 @@ async function expectSlice(item: Loc, audio: Loc, click: () => Promise<void>) {
   expect(log.first).toBeGreaterThanOrEqual(start - 0.3);
   expect(log.first).toBeLessThanOrEqual(end);
   expect(log.end).toBeGreaterThanOrEqual(start);
-  expect(log.end).toBeLessThan(end + 0.9);
+  // Must stop before the next item starts: items are separated by about 0.6s of silence, 0.12s of which is already in `end`.
+  expect(log.end).toBeLessThan(end + 0.45);
 }
 
 /** Open Unit 1 and wait until every script has attached its handlers (avoids clicking too early on a slow machine). */
