@@ -1,0 +1,119 @@
+file,kind,order,speaker_or_voice,gender,say,note
+unit01-d1.mp3,dialogue,1,Marta,F,"Bon dia! Tu ets l'Alba, oi?",
+unit01-d1.mp3,dialogue,2,Alba,F,"Sí, sóc l'Alba. Molt de gust!",
+unit01-d1.mp3,dialogue,3,Marta,F,Molt de gust! Jo sóc la Marta.,
+unit01-d1.mp3,dialogue,4,Marta,F,Benvinguda a l'estudi!,
+unit01-d1.mp3,dialogue,5,Alba,F,Gràcies!,
+unit01-d1.mp3,dialogue,6,Marta,F,De res. Ara et presento el Jordi.,
+unit01-d2.mp3,dialogue,1,Marta,F,"Jordi, aquesta és l'Alba. És la nova companya.",
+unit01-d2.mp3,dialogue,2,Jordi,M,"Hola, Alba! Jo sóc el Jordi. Molt de gust!",
+unit01-d2.mp3,dialogue,3,Alba,F,Igualment!,
+unit01-d2.mp3,dialogue,4,Jordi,M,Tu ets de Barcelona?,
+unit01-d2.mp3,dialogue,5,Alba,F,"No, no sóc de Barcelona. Sóc de Girona. I tu?",
+unit01-d2.mp3,dialogue,6,Jordi,M,Jo sóc de Barcelona. La Marta és de Lleida.,
+unit01-d2.mp3,dialogue,7,Marta,F,"Sí, sóc de Lleida. Som de tres ciutats!",
+unit01-d3.mp3,dialogue,1,Marta,F,"Ja és tard. Fins demà, Alba!",
+unit01-d3.mp3,dialogue,2,Alba,F,"Fins demà! A les nou, oi?",
+unit01-d3.mp3,dialogue,3,Marta,F,"Sí, a les nou.",
+unit01-d3.mp3,dialogue,4,Jordi,M,"Adéu, Alba!",
+unit01-d3.mp3,dialogue,5,Alba,F,"Adéu, Jordi! Gràcies per tot!",
+unit01-d3.mp3,dialogue,6,Jordi,M,De res! Bona nit!,
+unit01-d3.mp3,dialogue,7,Alba,F,Bona nit!,
+unit01-vocab.mp3,vocab,1,Teacher,F,hola,
+unit01-vocab.mp3,vocab,2,Teacher,F,adéu,
+unit01-vocab.mp3,vocab,3,Teacher,F,bon dia,
+unit01-vocab.mp3,vocab,4,Teacher,F,bona tarda,
+unit01-vocab.mp3,vocab,5,Teacher,F,bona nit,
+unit01-vocab.mp3,vocab,6,Teacher,F,fins demà,
+unit01-vocab.mp3,vocab,7,Teacher,F,gràcies,
+unit01-vocab.mp3,vocab,8,Teacher,F,de res,
+unit01-vocab.mp3,vocab,9,Teacher,F,si us plau,
+unit01-vocab.mp3,vocab,10,Teacher,F,molt de gust,
+unit01-vocab.mp3,vocab,11,Teacher,F,igualment,
+unit01-vocab.mp3,vocab,12,Teacher,F,benvinguda,
+unit01-vocab.mp3,vocab,13,Teacher,F,sí,
+unit01-vocab.mp3,vocab,14,Teacher,F,no,
+unit01-vocab.mp3,vocab,15,Teacher,F,d'on ets?,
+unit01-vocab.mp3,vocab,16,Teacher,F,la companya,
+unit01-vocab.mp3,vocab,17,Teacher,F,l'estudi,
+unit01-vocab.mp3,vocab,18,Teacher,F,"Pots repetir, si us plau?",
+unit01-vocab.mp3,vocab,19,Teacher,F,Com es diu hello en català?,
+unit01-vocab.mp3,vocab,20,Teacher,F,No ho entenc.,
+unit01-numbers.mp3,numbers,1,Teacher,F,zero,
+unit01-numbers.mp3,numbers,2,Teacher,F,un,
+unit01-numbers.mp3,numbers,3,Teacher,F,dos,
+unit01-numbers.mp3,numbers,4,Teacher,F,tres,
+unit01-numbers.mp3,numbers,5,Teacher,F,quatre,
+unit01-numbers.mp3,numbers,6,Teacher,F,cinc,
+unit01-numbers.mp3,numbers,7,Teacher,F,sis,
+unit01-numbers.mp3,numbers,8,Teacher,F,set,
+unit01-numbers.mp3,numbers,9,Teacher,F,vuit,
+unit01-numbers.mp3,numbers,10,Teacher,F,nou,
+unit01-numbers.mp3,numbers,11,Teacher,F,deu,
+unit01-numbers.mp3,numbers,12,Teacher,F,onze,
+unit01-numbers.mp3,numbers,13,Teacher,F,dotze,
+unit01-numbers.mp3,numbers,14,Teacher,F,tretze,
+unit01-numbers.mp3,numbers,15,Teacher,F,catorze,
+unit01-numbers.mp3,numbers,16,Teacher,F,quinze,
+unit01-numbers.mp3,numbers,17,Teacher,F,setze,
+unit01-numbers.mp3,numbers,18,Teacher,F,disset,
+unit01-numbers.mp3,numbers,19,Teacher,F,divuit,
+unit01-numbers.mp3,numbers,20,Teacher,F,dinou,
+unit01-numbers.mp3,numbers,21,Teacher,F,vint,
+unit01-alphabet.mp3,alphabet,1,Teacher,F,a,ipa:ˈa
+unit01-alphabet.mp3,alphabet,2,Teacher,F,be,ipa:ˈbe
+unit01-alphabet.mp3,alphabet,3,Teacher,F,ce,ipa:ˈse
+unit01-alphabet.mp3,alphabet,4,Teacher,F,de,ipa:ˈde
+unit01-alphabet.mp3,alphabet,5,Teacher,F,e,ipa:ˈɛ
+unit01-alphabet.mp3,alphabet,6,Teacher,F,efa,ipa:ˈefə
+unit01-alphabet.mp3,alphabet,7,Teacher,F,ge,ipa:ˈʒe
+unit01-alphabet.mp3,alphabet,8,Teacher,F,hac,ipa:ˈak
+unit01-alphabet.mp3,alphabet,9,Teacher,F,i,ipa:ˈi
+unit01-alphabet.mp3,alphabet,10,Teacher,F,jota,ipa:ˈʒɔtə
+unit01-alphabet.mp3,alphabet,11,Teacher,F,ca,ipa:ˈka
+unit01-alphabet.mp3,alphabet,12,Teacher,F,ela,ipa:ˈelə
+unit01-alphabet.mp3,alphabet,13,Teacher,F,ema,ipa:ˈemə
+unit01-alphabet.mp3,alphabet,14,Teacher,F,ena,ipa:ˈenə
+unit01-alphabet.mp3,alphabet,15,Teacher,F,o,ipa:ˈɔ
+unit01-alphabet.mp3,alphabet,16,Teacher,F,pe,ipa:ˈpe
+unit01-alphabet.mp3,alphabet,17,Teacher,F,cu,ipa:ˈku
+unit01-alphabet.mp3,alphabet,18,Teacher,F,erra,ipa:ˈerə
+unit01-alphabet.mp3,alphabet,19,Teacher,F,essa,ipa:ˈesə
+unit01-alphabet.mp3,alphabet,20,Teacher,F,te,ipa:ˈte
+unit01-alphabet.mp3,alphabet,21,Teacher,F,u,ipa:ˈu
+unit01-alphabet.mp3,alphabet,22,Teacher,F,ve,ipa:ˈve
+unit01-alphabet.mp3,alphabet,23,Teacher,F,ve doble,ipa:ˈve ˈdobːlə
+unit01-alphabet.mp3,alphabet,24,Teacher,F,ics,ipa:ˈiks
+unit01-alphabet.mp3,alphabet,25,Teacher,F,i grega,ipa:ˈi ˈɡɾeɡə
+unit01-alphabet.mp3,alphabet,26,Teacher,F,zeta,ipa:ˈzɛtə
+unit01-vowels.mp3,pronunciation,1,Teacher,F,casa,
+unit01-vowels.mp3,pronunciation,2,Teacher,F,també,
+unit01-vowels.mp3,pronunciation,3,Teacher,F,cafè,
+unit01-vowels.mp3,pronunciation,4,Teacher,F,sí,
+unit01-vowels.mp3,pronunciation,5,Teacher,F,dos,
+unit01-vowels.mp3,pronunciation,6,Teacher,F,porta,
+unit01-vowels.mp3,pronunciation,7,Teacher,F,un,
+unit01-reduced.mp3,pronunciation,1,Teacher,F,casa,
+unit01-reduced.mp3,pronunciation,2,Teacher,F,companya,
+unit01-reduced.mp3,pronunciation,3,Teacher,F,benvinguda,
+unit01-reduced.mp3,pronunciation,4,Teacher,F,gràcies,
+unit01-v01.mp3,vocab-word,1,Teacher,F,hola,
+unit01-v02.mp3,vocab-word,1,Teacher,F,adéu,
+unit01-v03.mp3,vocab-word,1,Teacher,F,bon dia,
+unit01-v04.mp3,vocab-word,1,Teacher,F,bona tarda,
+unit01-v05.mp3,vocab-word,1,Teacher,F,bona nit,
+unit01-v06.mp3,vocab-word,1,Teacher,F,fins demà,
+unit01-v07.mp3,vocab-word,1,Teacher,F,gràcies,
+unit01-v08.mp3,vocab-word,1,Teacher,F,de res,
+unit01-v09.mp3,vocab-word,1,Teacher,F,si us plau,
+unit01-v10.mp3,vocab-word,1,Teacher,F,molt de gust,
+unit01-v11.mp3,vocab-word,1,Teacher,F,igualment,
+unit01-v12.mp3,vocab-word,1,Teacher,F,benvinguda,
+unit01-v13.mp3,vocab-word,1,Teacher,F,sí,
+unit01-v14.mp3,vocab-word,1,Teacher,F,no,
+unit01-v15.mp3,vocab-word,1,Teacher,F,d'on ets?,
+unit01-v16.mp3,vocab-word,1,Teacher,F,la companya,
+unit01-v17.mp3,vocab-word,1,Teacher,F,l'estudi,
+unit01-t01.mp3,vocab-word,1,Teacher,F,"Pots repetir, si us plau?",
+unit01-t02.mp3,vocab-word,1,Teacher,F,Com es diu hello en català?,
+unit01-t03.mp3,vocab-word,1,Teacher,F,No ho entenc.,

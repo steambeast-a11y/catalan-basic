@@ -1,0 +1,12 @@
+node_modules/
+site/dist/
+site/.astro/
+site/test-results/
+site/playwright-report/
+catalan-tts-kit/out/
+catalan-tts-kit/.env
+catalan-tts-kit/env
+catalan-tts-kit/env.txt
+*:Zone.Identifier
+__pycache__/
+syllabus.txt

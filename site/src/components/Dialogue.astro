@@ -1,0 +1,27 @@
+---
+import AudioPlayer from './AudioPlayer.astro';
+interface Line { speaker: string; say: string; en: string }
+interface Props { id: string; title: string; setting: string; audio: string; lines: Line[]; check: { question: string; options: string[]; answer: number }; n: number }
+const { id, title, setting, audio, lines, check, n } = Astro.props;
+---
+<section class="panel dialogue" id={`${id}-panel`} aria-labelledby={`${id}-h`}>
+  <h3 id={`${id}-h`}>Dialogue {n}: <span lang="ca">{title}</span></h3>
+  <p>{setting}</p>
+  <AudioPlayer src={audio} label={`Dialogue ${n} audio: ${title}`} />
+  <p><button type="button" class="btn secondary needs-js toggle-en" aria-pressed="false">Show English translation</button></p>
+  <ol class="transcript hide-en" aria-label={`Transcript of dialogue ${n}`}>
+    {lines.map(l => (
+      <li><span class="who">{l.speaker}</span><span lang="ca">{l.say}</span><span class="en">{l.en}</span></li>
+    ))}
+  </ol>
+  <div class="exercise quick-check" data-type="choice" data-id={`${id}-check`} data-answer={check.answer}>
+    <fieldset>
+      <legend>Quick check: {check.question}</legend>
+      {check.options.map((o, i) => (
+        <label class="opt"><input type="radio" name={`${id}-check`} value={i} /> <span lang={/[à-ú]|'|!/.test(o) || o.startsWith('A les') ? 'ca' : undefined}>{o}</span></label>
+      ))}
+    </fieldset>
+    <button type="button" class="btn check">Check</button>
+    <p class="feedback" role="status" aria-live="polite"></p>
+  </div>
+</section>

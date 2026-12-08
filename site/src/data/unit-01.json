@@ -1,0 +1,808 @@
+{
+  "number": 1,
+  "slug": "unit-01",
+  "title": "Hola! First day at the studio",
+  "week": "Week 1",
+  "goal": "Greet people, say goodbye, introduce yourself and others, say where you are from, and say thank you.",
+  "objectives": [
+    "Greet and take leave at different times of day",
+    "Introduce yourself and someone else",
+    "Say where you are from",
+    "Thank someone and reply to thanks",
+    "Say the alphabet and the numbers 0 to 20"
+  ],
+  "minutes": {
+    "dialogues": 15,
+    "vocabulary": 10,
+    "pronunciation": 8,
+    "grammar": 10,
+    "exercises": 12,
+    "culture": 3
+  },
+  "story": "Alba is starting a new job at a small design studio in Poblenou, Barcelona. Her new colleagues, Marta and Jordi, welcome her.",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Bon dia!",
+      "setting": "Alba arrives at the studio on her first morning and meets Marta.",
+      "audio": "unit01-d1.mp3",
+      "translations": [
+        "Good morning! You're Alba, right?",
+        "Yes, I'm Alba. Pleased to meet you!",
+        "Pleased to meet you! I'm Marta.",
+        "Welcome to the studio!",
+        "Thank you!",
+        "You're welcome. Now let me introduce you to Jordi."
+      ],
+      "check": {
+        "question": "What does Marta say to welcome Alba?",
+        "options": [
+          "Benvinguda a l'estudi!",
+          "Bona nit!",
+          "Fins demà!"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "d2",
+      "title": "Aquesta és l'Alba",
+      "setting": "Marta introduces Alba to Jordi. They talk about where they are from.",
+      "audio": "unit01-d2.mp3",
+      "translations": [
+        "Jordi, this is Alba. She's the new colleague.",
+        "Hi, Alba! I'm Jordi. Pleased to meet you!",
+        "Likewise!",
+        "Are you from Barcelona?",
+        "No, I'm not from Barcelona. I'm from Girona. And you?",
+        "I'm from Barcelona. Marta is from Lleida.",
+        "Yes, I'm from Lleida. We're from three cities!"
+      ],
+      "check": {
+        "question": "Where is Alba from?",
+        "options": [
+          "Barcelona",
+          "Girona",
+          "Lleida"
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "id": "d3",
+      "title": "Fins demà!",
+      "setting": "At the end of the day, everyone says goodbye.",
+      "audio": "unit01-d3.mp3",
+      "translations": [
+        "It's late now. See you tomorrow, Alba!",
+        "See you tomorrow! At nine, right?",
+        "Yes, at nine.",
+        "Goodbye, Alba!",
+        "Goodbye, Jordi! Thanks for everything!",
+        "You're welcome! Good night!",
+        "Good night!"
+      ],
+      "check": {
+        "question": "What time will they meet tomorrow?",
+        "options": [
+          "A les set",
+          "A les nou",
+          "A les dotze"
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "vocabulary": [
+    {
+      "ca": "hola",
+      "en": "hello",
+      "example": "Hola, Alba!",
+      "audio": "unit01-v01.mp3"
+    },
+    {
+      "ca": "adéu",
+      "en": "goodbye",
+      "example": "Adéu, Jordi!",
+      "audio": "unit01-v02.mp3"
+    },
+    {
+      "ca": "bon dia",
+      "en": "good morning",
+      "example": "Bon dia!",
+      "audio": "unit01-v03.mp3"
+    },
+    {
+      "ca": "bona tarda",
+      "en": "good afternoon",
+      "example": "Bona tarda, Marta!",
+      "audio": "unit01-v04.mp3"
+    },
+    {
+      "ca": "bona nit",
+      "en": "good evening, good night",
+      "example": "Bona nit!",
+      "audio": "unit01-v05.mp3"
+    },
+    {
+      "ca": "fins demà",
+      "en": "see you tomorrow",
+      "example": "Fins demà, Alba!",
+      "audio": "unit01-v06.mp3"
+    },
+    {
+      "ca": "gràcies",
+      "en": "thank you",
+      "example": "Gràcies!",
+      "audio": "unit01-v07.mp3"
+    },
+    {
+      "ca": "de res",
+      "en": "you're welcome",
+      "example": "De res!",
+      "audio": "unit01-v08.mp3"
+    },
+    {
+      "ca": "si us plau",
+      "en": "please",
+      "example": "Un moment, si us plau.",
+      "audio": "unit01-v09.mp3"
+    },
+    {
+      "ca": "molt de gust",
+      "en": "pleased to meet you",
+      "example": "Molt de gust!",
+      "audio": "unit01-v10.mp3"
+    },
+    {
+      "ca": "igualment",
+      "en": "likewise",
+      "example": "Igualment!",
+      "audio": "unit01-v11.mp3"
+    },
+    {
+      "ca": "benvinguda",
+      "en": "welcome (to a woman; benvingut to a man)",
+      "example": "Benvinguda a l'estudi!",
+      "audio": "unit01-v12.mp3"
+    },
+    {
+      "ca": "sí",
+      "en": "yes",
+      "example": "Sí, sóc l'Alba.",
+      "audio": "unit01-v13.mp3"
+    },
+    {
+      "ca": "no",
+      "en": "no",
+      "example": "No, no sóc de Barcelona.",
+      "audio": "unit01-v14.mp3"
+    },
+    {
+      "ca": "d'on ets?",
+      "en": "where are you from?",
+      "example": "D'on ets?",
+      "audio": "unit01-v15.mp3"
+    },
+    {
+      "ca": "la companya",
+      "en": "the colleague (el company for a man)",
+      "example": "És la nova companya.",
+      "audio": "unit01-v16.mp3"
+    },
+    {
+      "ca": "l'estudi",
+      "en": "the studio",
+      "example": "Benvinguda a l'estudi!",
+      "audio": "unit01-v17.mp3"
+    }
+  ],
+  "vocabularyAudio": "unit01-vocab.mp3",
+  "conversationTools": [
+    {
+      "ca": "Pots repetir, si us plau?",
+      "en": "Can you repeat, please?",
+      "audio": "unit01-t01.mp3"
+    },
+    {
+      "ca": "Com es diu hello en català?",
+      "en": "How do you say hello in Catalan?",
+      "audio": "unit01-t02.mp3"
+    },
+    {
+      "ca": "No ho entenc.",
+      "en": "I don't understand.",
+      "audio": "unit01-t03.mp3"
+    }
+  ],
+  "numbers": [
+    [
+      "0",
+      "zero",
+      0,
+      0.88
+    ],
+    [
+      "1",
+      "un",
+      1.31,
+      1.81
+    ],
+    [
+      "2",
+      "dos",
+      2.24,
+      3.02
+    ],
+    [
+      "3",
+      "tres",
+      3.45,
+      4.19
+    ],
+    [
+      "4",
+      "quatre",
+      4.62,
+      5.4
+    ],
+    [
+      "5",
+      "cinc",
+      5.83,
+      6.46
+    ],
+    [
+      "6",
+      "sis",
+      6.89,
+      7.65
+    ],
+    [
+      "7",
+      "set",
+      8.08,
+      8.79
+    ],
+    [
+      "8",
+      "vuit",
+      9.22,
+      9.98
+    ],
+    [
+      "9",
+      "nou",
+      10.41,
+      11.06
+    ],
+    [
+      "10",
+      "deu",
+      11.49,
+      12.14
+    ],
+    [
+      "11",
+      "onze",
+      12.57,
+      13.27
+    ],
+    [
+      "12",
+      "dotze",
+      13.7,
+      14.57
+    ],
+    [
+      "13",
+      "tretze",
+      15.0,
+      15.77
+    ],
+    [
+      "14",
+      "catorze",
+      16.2,
+      17.09
+    ],
+    [
+      "15",
+      "quinze",
+      17.52,
+      18.24
+    ],
+    [
+      "16",
+      "setze",
+      18.67,
+      19.49
+    ],
+    [
+      "17",
+      "disset",
+      19.92,
+      20.9
+    ],
+    [
+      "18",
+      "divuit",
+      21.33,
+      22.29
+    ],
+    [
+      "19",
+      "dinou",
+      22.72,
+      23.53
+    ],
+    [
+      "20",
+      "vint",
+      23.96,
+      24.9
+    ]
+  ],
+  "numbersAudio": "unit01-numbers.mp3",
+  "pronunciation": {
+    "alphabet": {
+      "audio": "unit01-alphabet.mp3",
+      "letters": [
+        [
+          "A",
+          "a",
+          0,
+          0.58,
+          "/ˈa/"
+        ],
+        [
+          "B",
+          "be",
+          1.01,
+          1.5,
+          "/ˈbe/"
+        ],
+        [
+          "C",
+          "ce",
+          1.93,
+          2.45,
+          "/ˈse/"
+        ],
+        [
+          "D",
+          "de",
+          2.88,
+          3.39,
+          "/ˈde/"
+        ],
+        [
+          "E",
+          "e",
+          3.82,
+          4.25,
+          "/ˈɛ/"
+        ],
+        [
+          "F",
+          "efa",
+          4.68,
+          5.29,
+          "/ˈefə/"
+        ],
+        [
+          "G",
+          "ge",
+          5.72,
+          6.27,
+          "/ˈʒe/"
+        ],
+        [
+          "H",
+          "hac",
+          6.7,
+          7.23,
+          "/ˈak/"
+        ],
+        [
+          "I",
+          "i",
+          7.66,
+          8.07,
+          "/ˈi/"
+        ],
+        [
+          "J",
+          "jota",
+          8.5,
+          9.29,
+          "/ˈʒɔtə/"
+        ],
+        [
+          "K",
+          "ca",
+          9.72,
+          10.14,
+          "/ˈka/"
+        ],
+        [
+          "L",
+          "ela",
+          10.57,
+          11.14,
+          "/ˈelə/"
+        ],
+        [
+          "M",
+          "ema",
+          11.57,
+          12.13,
+          "/ˈemə/"
+        ],
+        [
+          "N",
+          "ena",
+          12.56,
+          13.11,
+          "/ˈenə/"
+        ],
+        [
+          "O",
+          "o",
+          13.54,
+          13.97,
+          "/ˈɔ/"
+        ],
+        [
+          "P",
+          "pe",
+          14.4,
+          14.82,
+          "/ˈpe/"
+        ],
+        [
+          "Q",
+          "cu",
+          15.25,
+          15.68,
+          "/ˈku/"
+        ],
+        [
+          "R",
+          "erra",
+          16.11,
+          16.72,
+          "/ˈerə/"
+        ],
+        [
+          "S",
+          "essa",
+          17.15,
+          17.76,
+          "/ˈesə/"
+        ],
+        [
+          "T",
+          "te",
+          18.19,
+          18.59,
+          "/ˈte/"
+        ],
+        [
+          "U",
+          "u",
+          19.02,
+          19.46,
+          "/ˈu/"
+        ],
+        [
+          "V",
+          "ve",
+          19.89,
+          20.39,
+          "/ˈve/"
+        ],
+        [
+          "W",
+          "ve doble",
+          20.82,
+          21.93,
+          "/ˈve ˈdobːlə/"
+        ],
+        [
+          "X",
+          "ics",
+          22.36,
+          23.06,
+          "/ˈiks/"
+        ],
+        [
+          "Y",
+          "i grega",
+          23.49,
+          24.37,
+          "/ˈi ˈɡɾeɡə/"
+        ],
+        [
+          "Z",
+          "zeta",
+          24.8,
+          25.87,
+          "/ˈzɛtə/"
+        ]
+      ]
+    },
+    "vowels": {
+      "audio": "unit01-vowels.mp3",
+      "examples": [
+        [
+          "a",
+          "casa",
+          "house",
+          0,
+          0.79
+        ],
+        [
+          "e (closed)",
+          "també",
+          "also",
+          1.22,
+          1.89
+        ],
+        [
+          "e (open)",
+          "cafè",
+          "coffee",
+          2.31,
+          2.96
+        ],
+        [
+          "i",
+          "sí",
+          "yes",
+          3.39,
+          3.9
+        ],
+        [
+          "o (closed)",
+          "dos",
+          "two",
+          4.33,
+          5.12
+        ],
+        [
+          "o (open)",
+          "porta",
+          "door",
+          5.55,
+          6.25
+        ],
+        [
+          "u",
+          "un",
+          "one",
+          6.68,
+          7.48
+        ]
+      ]
+    },
+    "reduced": {
+      "audio": "unit01-reduced.mp3",
+      "examples": [
+        [
+          "casa",
+          "the final a sounds like the a in English about",
+          0,
+          0.79
+        ],
+        [
+          "companya",
+          "the first o (unstressed) sounds like u, as in cum-PA-nya",
+          1.22,
+          2.18
+        ],
+        [
+          "benvinguda",
+          "the first e (unstressed) sounds like the a in about",
+          2.61,
+          3.94
+        ],
+        [
+          "gràcies",
+          "the ending -es sounds like -uhs",
+          4.37,
+          5.77
+        ]
+      ]
+    }
+  },
+  "grammar": {
+    "title": "Subject pronouns and the verb ser (to be)",
+    "pronouns": [
+      [
+        "jo",
+        "I",
+        "sóc"
+      ],
+      [
+        "tu",
+        "you (informal, one person)",
+        "ets"
+      ],
+      [
+        "ell / ella",
+        "he / she",
+        "és"
+      ],
+      [
+        "nosaltres",
+        "we",
+        "som"
+      ],
+      [
+        "vosaltres",
+        "you (plural)",
+        "sou"
+      ],
+      [
+        "ells / elles",
+        "they",
+        "són"
+      ]
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "It is eight o'clock in the morning. Which greeting do you use?",
+      "options": [
+        "Bon dia!",
+        "Bona nit!",
+        "Adéu!"
+      ],
+      "answer": 0,
+      "explain": "Bon dia is used in the morning."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Someone says 'Gràcies!' to you. What do you reply?",
+      "options": [
+        "Igualment!",
+        "De res!",
+        "Fins demà!"
+      ],
+      "answer": 1,
+      "explain": "De res means you're welcome."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Someone says 'Molt de gust!' to you. What do you reply?",
+      "options": [
+        "Igualment!",
+        "Bona tarda!",
+        "No ho entenc."
+      ],
+      "answer": 0,
+      "explain": "Igualment means likewise."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Complete: Jo ___ l'Alba.",
+      "answers": [
+        "sóc"
+      ],
+      "explain": "Jo sóc: I am."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Complete: Tu ___ de Girona.",
+      "answers": [
+        "ets"
+      ],
+      "explain": "Tu ets: you are."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Complete: La Marta ___ de Lleida.",
+      "answers": [
+        "és"
+      ],
+      "explain": "Ella és: she is."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Complete: Nosaltres ___ companys.",
+      "answers": [
+        "som"
+      ],
+      "explain": "Nosaltres som: we are."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Match each pronoun with the right form of ser.",
+      "pairs": [
+        [
+          "jo",
+          "sóc"
+        ],
+        [
+          "tu",
+          "ets"
+        ],
+        [
+          "ell",
+          "és"
+        ],
+        [
+          "nosaltres",
+          "som"
+        ],
+        [
+          "vosaltres",
+          "sou"
+        ],
+        [
+          "ells",
+          "són"
+        ]
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Match each number word with its digit.",
+      "pairs": [
+        [
+          "dos",
+          "2"
+        ],
+        [
+          "set",
+          "7"
+        ],
+        [
+          "dotze",
+          "12"
+        ],
+        [
+          "quinze",
+          "15"
+        ],
+        [
+          "vint",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "audio": "unit01-d3.mp3",
+      "prompt": "Listen to Dialogue 3 again. What is the last thing Alba says?",
+      "options": [
+        "Bona nit!",
+        "Fins demà!",
+        "De res!"
+      ],
+      "answer": 0,
+      "explain": "Alba ends with Bona nit!"
+    }
+  ],
+  "culture": {
+    "title": "Catalan in Barcelona: two languages, many greetings",
+    "paragraphs": [
+      "Catalan and Spanish are both official languages in Catalonia, and you will hear both in Barcelona, often in the same conversation. Starting in Catalan is a warm sign of respect, and most people will happily help you practise.",
+      "Among friends and in informal introductions, people often greet each other with two kisses on the cheek. At work and in more formal situations a handshake is also common. Follow the other person's lead.",
+      "Bon dia is used until around lunchtime, bona tarda in the afternoon and bona nit in the evening. Hola works at any time of day, and adéu is the usual goodbye. If you expect to see someone soon, say fins aviat."
+    ],
+    "imageAlt": "Colleagues greeting each other with a handshake and a kiss in a bright Barcelona design studio."
+  }
+}

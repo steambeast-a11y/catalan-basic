@@ -1,0 +1,9 @@
+{
+  "_note": "Fixed voice per character for the whole course. Voices confirmed with tools/azure_voices.py (ca-ES GA voices: Alba, Joana, Enric). Change a voice => regenerate all audio.",
+  "cast": {
+    "Alba":  {"voice": "ca-ES-AlbaNeural",  "rate": null},
+    "Marta": {"voice": "ca-ES-JoanaNeural", "rate": null},
+    "Jordi": {"voice": "ca-ES-EnricNeural", "rate": null},
+    "Teacher": {"voice": "ca-ES-JoanaNeural", "rate": "-15%"}
+  }
+}

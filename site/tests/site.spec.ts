@@ -1,0 +1,468 @@
+import { test, expect, type Page } from '@playwright/test';
+
+/** Open Unit 1 and wait until every script has attached its handlers (avoids clicking too early on a slow machine). */
+async function open(page: Page, path = 'unit-01/') {
+  await page.goto(path);
+  await page.waitForFunction(() => {
+    const d = document.documentElement.dataset;
+    return d.themeReady && (!document.querySelector('.exercise') || d.exercisesReady) && (!document.querySelector('.dialogue') || d.uiReady);
+  });
+}
+
+test('landing: 12 unit cards, only Unit 1 is a link', async ({ page }) => {
+  await open(page, '');
+  await expect(page.getByRole('list', { name: 'Course units' }).getByRole('listitem')).toHaveCount(12);
+  await expect(page.getByRole('list', { name: 'Course units' }).getByRole('link')).toHaveCount(1);
+  await page.getByRole('link', { name: /Hola! First day/ }).click();
+  await expect(page).toHaveURL(/unit-01\/$/);
+});
+
+test('unit 1 has 3 dialogues with transcripts, audio and all sections', async ({ page }) => {
+  await open(page);
+  for (const h of ['Goals', 'Dialogues', 'Vocabulary', 'Pronunciation', 'Grammar', 'Exercises', 'Culture']) {
+    await expect(page.getByRole('heading', { level: 2, name: new RegExp('^' + h) })).toBeVisible();
+  }
+  await expect(page.locator('.dialogue')).toHaveCount(3);
+  await expect(page.locator('.dialogue').first().locator('.transcript li')).toHaveCount(6);
+  await expect(page.locator('audio')).not.toHaveCount(0);
+});
+
+test('English translation toggle', async ({ page }) => {
+  await open(page);
+  const d = page.locator('.dialogue').first();
+  const btn = d.getByRole('button', { name: 'Show English translation' });
+  await expect(d.locator('.en').first()).toBeHidden();
+  await btn.click();
+  await expect(d.locator('.en').first()).toBeVisible();
+  await expect(d.getByRole('button', { name: 'Hide English translation' })).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('multiple choice gives feedback', async ({ page }) => {
+  await open(page);
+  const ex = page.locator('.exercise[data-id=e1]');
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toContainText('Choose an answer');
+  await ex.getByLabel('Bona nit!').check();
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toContainText('Not quite');
+  await ex.getByLabel('Bon dia!').check();
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toContainText('Correct');
+});
+
+test('gap-fill normalises case, spaces and accents', async ({ page }) => {
+  await open(page);
+  const ex = page.locator('.exercise[data-id=e4]');
+  const input = ex.getByRole('textbox');
+  await input.fill('  SÓC ');
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toHaveText(/^Correct\./);
+  await input.fill('soc');
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toContainText('Remember the accent');
+  await input.fill('ets');
+  await input.press('Enter');
+  await expect(ex.locator('.feedback')).toContainText('Not quite');
+});
+
+test('matching exercise flags wrong rows', async ({ page }) => {
+  await open(page);
+  const ex = page.locator('.exercise[data-id=e9]');
+  const answers: Record<string, string> = { dos: '2', set: '7', dotze: '12', quinze: '15', vint: '20' };
+  for (const [k, v] of Object.entries(answers)) await ex.getByLabel(k, { exact: true }).selectOption(v === '2' ? '7' : v);
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toContainText('Check: dos');
+  await ex.getByLabel('dos', { exact: true }).selectOption('2');
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toHaveText(/^Correct\./);
+});
+
+test('exercises are keyboard operable', async ({ page, browserName }) => {
+  test.skip(browserName === 'webkit', 'Safari tabbing to radios is OS-setting dependent');
+  await open(page);
+  const ex = page.locator('.exercise[data-id=e2]');
+  await ex.getByLabel('De res!').focus();
+  await page.keyboard.press('Space');
+  await ex.getByRole('button', { name: 'Check' }).focus();
+  await page.keyboard.press('Enter');
+  await expect(ex.locator('.feedback')).toContainText('Correct');
+});
+
+test('progress survives reload; works when storage is blocked', async ({ page }) => {
+  await open(page);
+  const ex = page.locator('.exercise[data-id=e1]');
+  await ex.getByLabel('Bon dia!').check();
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(page.locator('#score')).toHaveText('1 of 10 correct');
+  await page.reload();
+  await expect(page.locator('#score')).toHaveText('1 of 10 correct');
+});
+
+test('storage blocked: exercises still work', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } });
+  });
+  await open(page);
+  const ex = page.locator('.exercise[data-id=e1]');
+  await ex.getByLabel('Bon dia!').check();
+  await ex.getByRole('button', { name: 'Check' }).click();
+  await expect(ex.locator('.feedback')).toContainText('Correct');
+});
+
+test('missing audio: note appears and transcript stays', async ({ page }) => {
+  await page.route('**/audio/*.mp3', (r) => r.abort());
+  await open(page);
+  const d = page.locator('.dialogue').first();
+  await d.locator('audio').evaluate((a: HTMLAudioElement) => a.load());
+  await expect(d.locator('.audio-note')).toBeVisible();
+  await expect(d.locator('.transcript li').first()).toBeVisible();
+});
+
+test('without JavaScript the unit is still readable', async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false, baseURL: 'http://localhost:4322/catalan-basic/' });
+  const page = await ctx.newPage();
+  await page.goto('unit-01/');
+  await expect(page.locator('.transcript li').first()).toBeVisible();
+  await ctx.close();
+});
+
+test('unit estimated time is about an hour', async ({ page }) => {
+  await open(page);
+  const txt = await page.locator('.badge').first().innerText();
+  const mins = Number(/about (\d+) minutes/.exec(txt)![1]);
+  expect(mins).toBeGreaterThanOrEqual(50);
+  expect(mins).toBeLessThanOrEqual(70);
+});
+
+test('dialogues are tabs: one visible at a time, arrow keys and audio pause', async ({ page }) => {
+  await open(page);
+  const tabs = page.getByRole('tab');
+  await expect(tabs).toHaveCount(3);
+  await expect(tabs.first()).toHaveAttribute('aria-selected', 'true');
+  await expect(page.getByRole('tabpanel')).toHaveCount(1); // hidden panels are removed from the accessibility tree
+  await expect(page.getByRole('tabpanel')).toHaveAccessibleName(/Dialogue 1/);
+  await tabs.nth(1).click();
+  await expect(page.getByRole('tabpanel')).toHaveAccessibleName(/Dialogue 2/);
+  await expect(page.locator('#d1-panel')).toBeHidden();
+  await tabs.nth(1).focus();
+  await page.keyboard.press('ArrowRight');
+  await expect(tabs.nth(2)).toHaveAttribute('aria-selected', 'true');
+  await page.keyboard.press('ArrowRight'); // wraps
+  await expect(tabs.first()).toHaveAttribute('aria-selected', 'true');
+  await page.keyboard.press('End');
+  await expect(tabs.nth(2)).toBeFocused();
+  await page.keyboard.press('Home');
+  await expect(tabs.first()).toBeFocused();
+});
+
+test('without JavaScript all three dialogues are visible', async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false, baseURL: 'http://localhost:4322/catalan-basic/' });
+  const page = await ctx.newPage();
+  await page.goto('unit-01/');
+  await expect(page.locator('.dialogue:visible')).toHaveCount(3);
+  await expect(page.getByRole('tab')).toHaveCount(0);
+  await ctx.close();
+});
+
+test('theme toggle: switches, persists, no flash on reload', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await open(page);
+  const toggle = page.getByRole('switch', { name: 'Dark mode' });
+  await expect(toggle).toHaveAttribute('aria-checked', 'false');
+  await toggle.click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  const bg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  const dark = await bg();
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  expect(await bg()).toBe(dark);
+  await page.getByRole('switch', { name: 'Dark mode' }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  expect(await bg()).not.toBe(dark);
+});
+
+test('theme follows the system when no choice is saved', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await open(page, '');
+  await expect(page.getByRole('switch', { name: 'Dark mode' })).toHaveAttribute('aria-checked', 'true');
+});
+
+test('sticky section bar stays visible and does not hide the target', async ({ page }) => {
+  await open(page);
+  await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' }).click();
+  const bar = page.locator('.subnav');
+  await expect(page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' })).toHaveAttribute('aria-current', 'location');
+  const bb = (await bar.boundingBox())!;
+  expect(bb.y).toBeGreaterThanOrEqual(0);
+  expect(bb.y + bb.height).toBeLessThan(250);
+  const h = (await page.getByRole('heading', { level: 2, name: /^Exercises/ }).boundingBox())!;
+  // Not obscured: the heading's vertical middle is below the sticky bar (engines differ by a pixel or two at the very top edge).
+  expect(h.y + h.height / 2).toBeGreaterThanOrEqual(bb.y + bb.height);
+});
+
+test('mobile header does not take over the screen', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 640 });
+  await open(page);
+  await page.evaluate(() => window.scrollTo(0, 1500));
+  const bb = (await page.locator('.subnav').boundingBox())!;
+  expect(bb.y).toBe(0);
+  expect(bb.height).toBeLessThan(100);
+});
+
+test('vocabulary rows are individually clickable and play their own clip', async ({ page }) => {
+  await open(page);
+  const rows = page.locator('tr[data-audio]');
+  await expect(rows).toHaveCount(17);
+  await expect(page.getByRole('button', { name: 'Play hola' })).toBeVisible();
+  const requested: string[] = [];
+  page.on('request', (r) => { if (r.url().endsWith('.mp3')) requested.push(r.url().split('/').pop()!); });
+  await rows.nth(2).locator('td').first().click(); // click the English cell, not the button
+  await expect(rows.nth(2)).toHaveClass(/playing/);
+  await expect.poll(() => requested).toContain('unit01-v03.mp3');
+  await rows.nth(3).getByRole('button').click();
+  await expect(rows.nth(3)).toHaveClass(/playing/);
+  await expect(rows.nth(2)).not.toHaveClass(/playing/);
+});
+
+test('conversation phrases are clickable', async ({ page }) => {
+  await open(page);
+  await expect(page.getByRole('button', { name: 'Play Pots repetir, si us plau?' })).toBeVisible();
+  await page.locator('ul.tools li').first().click();
+  await expect(page.locator('ul.tools li').first()).toHaveClass(/playing/);
+});
+
+test('alphabet letters are clickable and play a slice of the main file', async ({ page }) => {
+  await open(page);
+  const letters = page.locator('ul[data-sprite=alphabet] li[data-start]');
+  await expect(letters).toHaveCount(26);
+  const audio = page.locator('[data-sprite-audio=alphabet] audio');
+  const btn = page.getByRole('button', { name: 'Play H hac' });
+  await btn.click();
+  await expect(letters.nth(7)).toHaveClass(/playing/);
+  // starts inside H's slice, then stops itself at the end of the slice
+  const [start, end] = await letters.nth(7).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
+  const t = await audio.evaluate((a: HTMLAudioElement) => a.currentTime);
+  expect(t).toBeLessThan(end + 0.8);
+  await expect(letters.nth(7)).not.toHaveClass(/playing/);
+});
+
+for (const scheme of ['light', 'dark'] as const) {
+  test(`axe passes with the ${scheme} theme forced`, async ({ page }) => {
+    const { default: AxeBuilder } = await import('@axe-core/playwright');
+    await open(page);
+    await page.evaluate((t) => { document.documentElement.dataset.theme = t; }, scheme);
+    const res = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag22aa']).analyze();
+    expect(res.violations.map((v) => `${v.id}: ${v.nodes[0].target}`)).toEqual([]);
+  });
+}
+
+test('numbers 0 to 20 are clickable and play a slice of the main file', async ({ page }) => {
+  await open(page);
+  const nums = page.locator('ul[data-sprite=numbers] li[data-start]');
+  await expect(nums).toHaveCount(21);
+  const audio = page.locator('[data-sprite-audio=numbers] audio');
+  await page.getByRole('button', { name: 'Play 6 sis' }).click();
+  await expect(nums.nth(6)).toHaveClass(/playing/);
+  const [start, end] = await nums.nth(6).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
+  expect(await audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeLessThan(end + 0.8);
+  await page.getByRole('button', { name: 'Play 7 set' }).click();
+  await expect(nums.nth(7)).toHaveClass(/playing/);
+  await expect(nums.nth(6)).not.toHaveClass(/playing/);
+});
+
+test('vowel rows are clickable and play a slice of the main file', async ({ page }) => {
+  await open(page);
+  const rows = page.locator('tbody[data-sprite=vowels] tr');
+  await expect(rows).toHaveCount(7);
+  const audio = page.locator('[data-sprite-audio=vowels] audio');
+  await page.getByRole('button', { name: 'Play porta' }).click();
+  await expect(rows.nth(5)).toHaveClass(/playing/);
+  const [start, end] = await rows.nth(5).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
+  expect(await audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeLessThan(end + 0.8);
+  await rows.nth(1).locator('td').nth(1).click(); // any cell in the row works
+  await expect(rows.nth(1)).toHaveClass(/playing/);
+});
+
+test('accessibility link lives in the footer, credits name the author', async ({ page }) => {
+  await open(page, '');
+  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Accessibility' })).toHaveCount(0);
+  await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Accessibility statement' })).toBeVisible();
+  await expect(page.getByRole('contentinfo')).toContainText('Saimon Clark');
+  await page.goto('about/');
+  await expect(page.getByRole('main')).toContainText('Saimon Clark');
+});
+
+test('alphabet shows the standard IPA for each letter (g = ʒe, c = se)', async ({ page }) => {
+  await open(page);
+  const letters = page.locator('ul[data-sprite=alphabet] li');
+  await expect(letters.nth(6)).toContainText('/ˈʒe/'); // G
+  await expect(letters.nth(2)).toContainText('/ˈse/'); // C
+  await expect(letters.nth(9)).toContainText('/ˈʒɔtə/'); // J
+  await expect(page.getByRole('button', { name: 'Play G ge' })).toBeVisible();
+});
+
+test('rows show a speaker icon at the end instead of an arrow', async ({ page }) => {
+  await open(page);
+  for (const sel of ['tr[data-audio]', 'tbody[data-sprite=vowels] tr']) {
+    const rows = page.locator(sel);
+    const n = await rows.count();
+    for (let i = 0; i < n; i++) {
+      await expect(rows.nth(i).locator('td').last().locator('.spk svg')).toHaveCount(1);
+      await expect(rows.nth(i)).not.toContainText('\u25b6');
+    }
+  }
+  await expect(page.locator('ul.tools li').first().locator('> .spk svg')).toHaveCount(1);
+  // the icon sits to the right of the word
+  const word = (await page.getByRole('button', { name: 'Play hola' }).boundingBox())!;
+  const icon = (await page.locator('tr[data-audio]').first().locator('.spk').boundingBox())!;
+  expect(icon.x).toBeGreaterThan(word.x + word.width);
+});
+
+test('every clickable audio item has a speaker icon and a play button', async ({ page }) => {
+  await open(page);
+  const items = page.locator('[data-audio], [data-start]');
+  const n = await items.count();
+  expect(n).toBe(17 + 3 + 26 + 21 + 7 + 4); // vocab, phrases, letters, numbers, vowels, reduced
+  for (let i = 0; i < n; i++) {
+    await expect(items.nth(i).locator('.spk svg')).toHaveCount(1);
+    await expect(items.nth(i).getByRole('button')).toHaveCount(1);
+  }
+});
+
+test('reduced-vowel examples are clickable and play a slice of the main file', async ({ page }) => {
+  await open(page);
+  const items = page.locator('ul[data-sprite=reduced] li');
+  await expect(items).toHaveCount(4);
+  const audio = page.locator('[data-sprite-audio=reduced] audio');
+  await page.getByRole('button', { name: 'Play companya' }).click();
+  await expect(items.nth(1)).toHaveClass(/playing/);
+  const [start, end] = await items.nth(1).evaluate((e: HTMLElement) => [Number(e.dataset.start), Number(e.dataset.end)]);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeGreaterThanOrEqual(start);
+  await expect.poll(() => audio.evaluate((a: HTMLAudioElement) => a.paused), { timeout: 5000 }).toBe(true);
+  expect(await audio.evaluate((a: HTMLAudioElement) => a.currentTime)).toBeLessThan(end + 0.8);
+});
+
+test('Catalan words and phrases are not heavy bold', async ({ page }) => {
+  await open(page);
+  const weight = (loc: ReturnType<Page['locator']>) => loc.evaluate((e) => Number(getComputedStyle(e).fontWeight));
+  expect(await weight(page.getByRole('button', { name: 'Com es diu hello en català?' }))).toBeLessThanOrEqual(500);
+  expect(await weight(page.locator('ul.tools strong').first())).toBeLessThanOrEqual(500);
+  expect(await weight(page.getByRole('button', { name: 'Play hola' }))).toBeLessThanOrEqual(500);
+  expect(await weight(page.locator('tr[data-audio] th').first())).toBeLessThanOrEqual(500);
+  expect(await weight(page.locator('strong').first())).toBeLessThanOrEqual(600);
+});
+
+test('jumping to a section does not make the page scroll by itself afterwards', async ({ page }) => {
+  await open(page);
+  await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Culture' }).click();
+  await expect(page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Culture' })).toHaveAttribute('aria-current', 'location');
+  const y1 = await page.evaluate(() => window.scrollY);
+  await page.waitForTimeout(500);
+  expect(await page.evaluate(() => window.scrollY)).toBe(y1);
+  await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' }).click();
+  await expect(page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' })).toHaveAttribute('aria-current', 'location');
+  const y2 = await page.evaluate(() => window.scrollY);
+  await page.waitForTimeout(500);
+  expect(await page.evaluate(() => window.scrollY)).toBe(y2);
+});
+
+test('culture sits between goals and dialogues and has a 3:1 image slot', async ({ page }) => {
+  await open(page);
+  const heads = await page.locator('main h2').allInnerTexts();
+  const names = heads.map((h) => h.replace(/\s*\(.*$/, ''));
+  expect(names.slice(0, 3)).toEqual(['Goals', 'Culture', 'Dialogues']);
+  const links = await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link').allInnerTexts();
+  expect(links.slice(0, 3)).toEqual(['Goals', 'Culture', 'Dialogues']);
+  const box = (await page.locator('.figure .banner').boundingBox())!;
+  expect(box.width / box.height).toBeGreaterThan(2.95);
+  expect(box.width / box.height).toBeLessThan(3.05);
+});
+
+test('header: the three controls share one height; the two links share one width', async ({ page }) => {
+  await open(page);
+  const wide = (page.viewportSize()?.width ?? 0) > 640; // phones lay the three controls out as equal thirds instead
+  const nav = page.getByRole('navigation', { name: 'Main' });
+  const [units, about, sw] = (await Promise.all([
+    nav.getByRole('link', { name: 'All units' }).boundingBox(),
+    nav.getByRole('link', { name: 'About' }).boundingBox(),
+    nav.getByRole('switch', { name: 'Dark mode' }).boundingBox(),
+  ])).map((b) => b!);
+  for (const b of [units, about, sw]) {
+    expect(Math.abs(b.height - units.height)).toBeLessThanOrEqual(1);
+    expect(b.height).toBeGreaterThanOrEqual(24); // WCAG 2.2 target size (minimum)
+    expect(b.height).toBeLessThanOrEqual(40);    // compact
+  }
+  expect(Math.abs(units.width - about.width)).toBeLessThanOrEqual(1);
+  if (wide) {
+    expect(units.width).toBeLessThan(sw.width);
+    expect(sw.width).toBeLessThanOrEqual(150);
+  } else {
+    expect(Math.abs(units.width - sw.width)).toBeLessThanOrEqual(2);
+  }
+  await expect(nav.getByRole('switch', { name: 'Dark mode' })).toHaveAttribute('role', 'switch');
+});
+
+test('header links have little space between the text and the button edge', async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 0) <= 640, 'phones use equal-width thirds');
+  await open(page);
+  const nav = page.getByRole('navigation', { name: 'Main' });
+  for (const name of ['All units', 'About']) {
+    const gap = await nav.getByRole('link', { name }).evaluate((a) => {
+      const range = document.createRange(); range.selectNodeContents(a);
+      const t = range.getBoundingClientRect(), b = a.getBoundingClientRect();
+      return Math.min(t.left - b.left, b.right - t.right);
+    });
+    expect(gap).toBeLessThanOrEqual(20); // border + padding, was about 40px
+  }
+});
+
+test('switch can be operated with the keyboard', async ({ page, browserName }) => {
+  test.skip(browserName === 'webkit', 'Safari tabbing is OS-setting dependent');
+  await open(page);
+  const sw = page.getByRole('switch', { name: 'Dark mode' });
+  await sw.focus();
+  const before = await sw.getAttribute('aria-checked');
+  await page.keyboard.press('Space');
+  await expect(sw).not.toHaveAttribute('aria-checked', before!);
+  await page.keyboard.press('Enter');
+  await expect(sw).toHaveAttribute('aria-checked', before!);
+});
+
+test('header: All units and About are rectangular, Dark mode stays a pill', async ({ page }) => {
+  await open(page);
+  const nav = page.getByRole('navigation', { name: 'Main' });
+  const radius = (loc: ReturnType<Page['locator']>) => loc.evaluate((e) => parseFloat(getComputedStyle(e).borderTopLeftRadius));
+  const r1 = await radius(nav.getByRole('link', { name: 'All units' }));
+  const r2 = await radius(nav.getByRole('link', { name: 'About' }));
+  const r3 = await radius(nav.getByRole('switch', { name: 'Dark mode' }));
+  expect(r1).toBeLessThanOrEqual(8);
+  expect(r2).toBeLessThanOrEqual(8);
+  expect(r1).toBeGreaterThan(0);
+  expect(r3).toBeGreaterThanOrEqual(100);
+});
+
+for (const width of [1100, 360, 320]) {
+  test(`dark mode slider stays inside its pill at ${width}px, on and off`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 300 });
+    await open(page);
+    for (let i = 0; i < 2; i++) {
+      const m = await page.evaluate(() => {
+        const b = document.querySelector('#theme-toggle')!.getBoundingClientRect();
+        const t = document.querySelector('#theme-toggle .track')!.getBoundingClientRect();
+        const l = document.querySelector('#theme-toggle .switch-label')!.getBoundingClientRect();
+        return { pillR: b.right, trackR: t.right, trackL: t.left, labelR: l.right };
+      });
+      expect(m.trackR).toBeLessThanOrEqual(m.pillR - 2);
+      expect(m.labelR).toBeLessThanOrEqual(m.trackL);
+      await page.getByRole('switch', { name: 'Dark mode' }).click();
+      await page.waitForTimeout(200);
+    }
+  });
+}

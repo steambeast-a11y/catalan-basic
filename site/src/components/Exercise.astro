@@ -1,0 +1,41 @@
+---
+import AudioPlayer from './AudioPlayer.astro';
+interface Props { ex: any; n: number }
+const { ex, n } = Astro.props;
+const matchOptions: string[] = ex.type === 'match' ? [...ex.pairs.map((p: string[]) => p[1])].sort((a, b) => a.localeCompare(b, 'ca')) : [];
+---
+<div class="exercise" data-id={ex.id} data-type={ex.type} data-explain={ex.explain}
+  data-answer={ex.type === 'choice' ? ex.answer : undefined}
+  data-answers={ex.type === 'gap' ? JSON.stringify(ex.answers) : undefined}>
+  {ex.type === 'choice' && (
+    <fieldset>
+      <legend>{n}. {ex.prompt}</legend>
+      {ex.audio && <AudioPlayer src={ex.audio} label="Listening exercise audio" />}
+      {ex.options.map((o: string, i: number) => (
+        <label class="opt"><input type="radio" name={ex.id} value={i} /> <span lang="ca">{o}</span></label>
+      ))}
+    </fieldset>
+  )}
+  {ex.type === 'gap' && (
+    <div>
+      <label for={`${ex.id}-in`}><strong>{n}.</strong> {ex.prompt}</label>
+      <p><input id={`${ex.id}-in`} type="text" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ca" size="12" /></p>
+    </div>
+  )}
+  {ex.type === 'match' && (
+    <fieldset>
+      <legend>{n}. {ex.prompt}</legend>
+      {ex.pairs.map((p: string[], i: number) => (
+        <div class="match-row">
+          <label for={`${ex.id}-${i}`} lang="ca">{p[0]}</label>
+          <select id={`${ex.id}-${i}`} data-correct={p[1]} data-label={p[0]}>
+            <option value="">Choose…</option>
+            {matchOptions.map((o) => <option value={o}>{o}</option>)}
+          </select>
+        </div>
+      ))}
+    </fieldset>
+  )}
+  <button type="button" class="btn check">Check</button>
+  <p class="feedback" role="status" aria-live="polite"></p>
+</div>
