@@ -198,457 +198,389 @@
     }
   ],
   "vocabularyAudio": "unit01-vocab.mp3",
-  "conversationTools": [
-    {
-      "ca": "Pots repetir, si us plau?",
-      "en": "Can you repeat, please?",
-      "audio": "unit01-t01.mp3"
-    },
-    {
-      "ca": "Com es diu hello en català?",
-      "en": "How do you say hello in Catalan?",
-      "audio": "unit01-t02.mp3"
-    },
-    {
-      "ca": "No ho entenc.",
-      "en": "I don't understand.",
-      "audio": "unit01-t03.mp3"
-    }
-  ],
-  "numbers": [
-    [
-      "0",
-      "zero",
-      0,
-      0.88
-    ],
-    [
-      "1",
-      "un",
-      1.31,
-      1.81
-    ],
-    [
-      "2",
-      "dos",
-      2.24,
-      3.02
-    ],
-    [
-      "3",
-      "tres",
-      3.45,
-      4.19
-    ],
-    [
-      "4",
-      "quatre",
-      4.62,
-      5.4
-    ],
-    [
-      "5",
-      "cinc",
-      5.83,
-      6.46
-    ],
-    [
-      "6",
-      "sis",
-      6.89,
-      7.65
-    ],
-    [
-      "7",
-      "set",
-      8.08,
-      8.79
-    ],
-    [
-      "8",
-      "vuit",
-      9.22,
-      9.98
-    ],
-    [
-      "9",
-      "nou",
-      10.41,
-      11.06
-    ],
-    [
-      "10",
-      "deu",
-      11.49,
-      12.14
-    ],
-    [
-      "11",
-      "onze",
-      12.57,
-      13.27
-    ],
-    [
-      "12",
-      "dotze",
-      13.7,
-      14.57
-    ],
-    [
-      "13",
-      "tretze",
-      15.0,
-      15.77
-    ],
-    [
-      "14",
-      "catorze",
-      16.2,
-      17.09
-    ],
-    [
-      "15",
-      "quinze",
-      17.52,
-      18.24
-    ],
-    [
-      "16",
-      "setze",
-      18.67,
-      19.49
-    ],
-    [
-      "17",
-      "disset",
-      19.92,
-      20.9
-    ],
-    [
-      "18",
-      "divuit",
-      21.33,
-      22.29
-    ],
-    [
-      "19",
-      "dinou",
-      22.72,
-      23.53
-    ],
-    [
-      "20",
-      "vint",
-      23.96,
-      24.9
-    ]
-  ],
-  "numbersAudio": "unit01-numbers.mp3",
   "pronunciation": {
-    "alphabet": {
-      "audio": "unit01-alphabet.mp3",
-      "letters": [
-        [
-          "A",
-          "a",
-          0,
-          0.58,
-          "/ˈa/"
+    "blocks": [
+      {
+        "type": "grid",
+        "id": "alphabet",
+        "title": "The alphabet",
+        "intro": [
+          "Listen and repeat. Notice that {{ca|h}} is silent in {{ca|hola}}."
         ],
-        [
-          "B",
-          "be",
-          1.01,
-          1.5,
-          "/ˈbe/"
-        ],
-        [
-          "C",
-          "ce",
-          1.93,
-          2.45,
-          "/ˈse/"
-        ],
-        [
-          "D",
-          "de",
-          2.88,
-          3.39,
-          "/ˈde/"
-        ],
-        [
-          "E",
-          "e",
-          3.82,
-          4.25,
-          "/ˈɛ/"
-        ],
-        [
-          "F",
-          "efa",
-          4.68,
-          5.29,
-          "/ˈefə/"
-        ],
-        [
-          "G",
-          "ge",
-          5.72,
-          6.27,
-          "/ˈʒe/"
-        ],
-        [
-          "H",
-          "hac",
-          6.7,
-          7.23,
-          "/ˈak/"
-        ],
-        [
-          "I",
-          "i",
-          7.66,
-          8.07,
-          "/ˈi/"
-        ],
-        [
-          "J",
-          "jota",
-          8.5,
-          9.29,
-          "/ˈʒɔtə/"
-        ],
-        [
-          "K",
-          "ca",
-          9.72,
-          10.14,
-          "/ˈka/"
-        ],
-        [
-          "L",
-          "ela",
-          10.57,
-          11.14,
-          "/ˈelə/"
-        ],
-        [
-          "M",
-          "ema",
-          11.57,
-          12.13,
-          "/ˈemə/"
-        ],
-        [
-          "N",
-          "ena",
-          12.56,
-          13.11,
-          "/ˈenə/"
-        ],
-        [
-          "O",
-          "o",
-          13.54,
-          13.97,
-          "/ˈɔ/"
-        ],
-        [
-          "P",
-          "pe",
-          14.4,
-          14.82,
-          "/ˈpe/"
-        ],
-        [
-          "Q",
-          "cu",
-          15.25,
-          15.68,
-          "/ˈku/"
-        ],
-        [
-          "R",
-          "erra",
-          16.11,
-          16.72,
-          "/ˈerə/"
-        ],
-        [
-          "S",
-          "essa",
-          17.15,
-          17.76,
-          "/ˈesə/"
-        ],
-        [
-          "T",
-          "te",
-          18.19,
-          18.59,
-          "/ˈte/"
-        ],
-        [
-          "U",
-          "u",
-          19.02,
-          19.46,
-          "/ˈu/"
-        ],
-        [
-          "V",
-          "ve",
-          19.89,
-          20.39,
-          "/ˈve/"
-        ],
-        [
-          "W",
-          "ve doble",
-          20.82,
-          21.93,
-          "/ˈve ˈdobːlə/"
-        ],
-        [
-          "X",
-          "ics",
-          22.36,
-          23.06,
-          "/ˈiks/"
-        ],
-        [
-          "Y",
-          "i grega",
-          23.49,
-          24.37,
-          "/ˈi ˈɡɾeɡə/"
-        ],
-        [
-          "Z",
-          "zeta",
-          24.8,
-          25.87,
-          "/ˈzɛtə/"
+        "prompt": "Click a letter to hear it, or play the whole alphabet:",
+        "audio": "unit01-alphabet.mp3",
+        "audioLabel": "The Catalan alphabet, spoken",
+        "ariaLabel": "Letters and their names",
+        "items": [
+          [
+            "A",
+            "a",
+            0,
+            0.58,
+            "/ˈa/"
+          ],
+          [
+            "B",
+            "be",
+            1.01,
+            1.5,
+            "/ˈbe/"
+          ],
+          [
+            "C",
+            "ce",
+            1.93,
+            2.45,
+            "/ˈse/"
+          ],
+          [
+            "D",
+            "de",
+            2.88,
+            3.39,
+            "/ˈde/"
+          ],
+          [
+            "E",
+            "e",
+            3.82,
+            4.25,
+            "/ˈɛ/"
+          ],
+          [
+            "F",
+            "efa",
+            4.68,
+            5.29,
+            "/ˈefə/"
+          ],
+          [
+            "G",
+            "ge",
+            5.72,
+            6.27,
+            "/ˈʒe/"
+          ],
+          [
+            "H",
+            "hac",
+            6.7,
+            7.23,
+            "/ˈak/"
+          ],
+          [
+            "I",
+            "i",
+            7.66,
+            8.07,
+            "/ˈi/"
+          ],
+          [
+            "J",
+            "jota",
+            8.5,
+            9.29,
+            "/ˈʒɔtə/"
+          ],
+          [
+            "K",
+            "ca",
+            9.72,
+            10.14,
+            "/ˈka/"
+          ],
+          [
+            "L",
+            "ela",
+            10.57,
+            11.14,
+            "/ˈelə/"
+          ],
+          [
+            "M",
+            "ema",
+            11.57,
+            12.13,
+            "/ˈemə/"
+          ],
+          [
+            "N",
+            "ena",
+            12.56,
+            13.11,
+            "/ˈenə/"
+          ],
+          [
+            "O",
+            "o",
+            13.54,
+            13.97,
+            "/ˈɔ/"
+          ],
+          [
+            "P",
+            "pe",
+            14.4,
+            14.82,
+            "/ˈpe/"
+          ],
+          [
+            "Q",
+            "cu",
+            15.25,
+            15.68,
+            "/ˈku/"
+          ],
+          [
+            "R",
+            "erra",
+            16.11,
+            16.72,
+            "/ˈerə/"
+          ],
+          [
+            "S",
+            "essa",
+            17.15,
+            17.76,
+            "/ˈesə/"
+          ],
+          [
+            "T",
+            "te",
+            18.19,
+            18.59,
+            "/ˈte/"
+          ],
+          [
+            "U",
+            "u",
+            19.02,
+            19.46,
+            "/ˈu/"
+          ],
+          [
+            "V",
+            "ve",
+            19.89,
+            20.39,
+            "/ˈve/"
+          ],
+          [
+            "W",
+            "ve doble",
+            20.82,
+            21.93,
+            "/ˈve ˈdobːlə/"
+          ],
+          [
+            "X",
+            "ics",
+            22.36,
+            23.06,
+            "/ˈiks/"
+          ],
+          [
+            "Y",
+            "i grega",
+            23.49,
+            24.37,
+            "/ˈi ˈɡɾeɡə/"
+          ],
+          [
+            "Z",
+            "zeta",
+            24.8,
+            25.87,
+            "/ˈzɛtə/"
+          ]
         ]
-      ]
-    },
-    "vowels": {
-      "audio": "unit01-vowels.mp3",
-      "examples": [
-        [
-          "a",
-          "casa",
-          "house",
-          0,
-          0.79
+      },
+      {
+        "type": "table",
+        "id": "vowels",
+        "title": "The seven stressed vowels",
+        "intro": [
+          "Central Catalan has seven vowel sounds in stressed syllables. The two {{ca|e}} sounds and the two {{ca|o}} sounds are different, so listen carefully. Accents on the page often show which one it is."
         ],
-        [
-          "e (closed)",
-          "també",
-          "also",
-          1.22,
-          1.89
+        "prompt": "Click a row to hear that word, or play them all:",
+        "audio": "unit01-vowels.mp3",
+        "audioLabel": "Seven vowels in example words, spoken",
+        "caption": "Vowel examples",
+        "columns": [
+          "Vowel",
+          "Word",
+          "Meaning"
         ],
-        [
-          "e (open)",
-          "cafè",
-          "coffee",
-          2.31,
-          2.96
-        ],
-        [
-          "i",
-          "sí",
-          "yes",
-          3.39,
-          3.9
-        ],
-        [
-          "o (closed)",
-          "dos",
-          "two",
-          4.33,
-          5.12
-        ],
-        [
-          "o (open)",
-          "porta",
-          "door",
-          5.55,
-          6.25
-        ],
-        [
-          "u",
-          "un",
-          "one",
-          6.68,
-          7.48
+        "items": [
+          [
+            "a",
+            "casa",
+            "house",
+            0,
+            0.79
+          ],
+          [
+            "e (closed)",
+            "també",
+            "also",
+            1.22,
+            1.89
+          ],
+          [
+            "e (open)",
+            "cafè",
+            "coffee",
+            2.31,
+            2.96
+          ],
+          [
+            "i",
+            "sí",
+            "yes",
+            3.39,
+            3.9
+          ],
+          [
+            "o (closed)",
+            "dos",
+            "two",
+            4.33,
+            5.12
+          ],
+          [
+            "o (open)",
+            "porta",
+            "door",
+            5.55,
+            6.25
+          ],
+          [
+            "u",
+            "un",
+            "one",
+            6.68,
+            7.48
+          ]
         ]
-      ]
-    },
-    "reduced": {
-      "audio": "unit01-reduced.mp3",
-      "examples": [
-        [
-          "casa",
-          "the final a sounds like the a in English about",
-          0,
-          0.79
+      },
+      {
+        "type": "list",
+        "id": "reduced",
+        "title": "Reduced vowels",
+        "intro": [
+          "In syllables without stress, vowels shrink. Unstressed {{ca|a}} and {{ca|e}} both sound like a short, relaxed \"uh\". Unstressed {{ca|o}} sounds like {{ca|u}}. This is one of the most important habits for sounding Catalan."
         ],
-        [
-          "companya",
-          "the first o (unstressed) sounds like u, as in cum-PA-nya",
-          1.22,
-          2.18
-        ],
-        [
-          "benvinguda",
-          "the first e (unstressed) sounds like the a in about",
-          2.61,
-          3.94
-        ],
-        [
-          "gràcies",
-          "the ending -es sounds like -uhs",
-          4.37,
-          5.77
+        "prompt": "Click an example to hear it, or play them all:",
+        "audio": "unit01-reduced.mp3",
+        "audioLabel": "Reduced vowels in example words, spoken",
+        "items": [
+          [
+            "casa",
+            "the final a sounds like the a in English about",
+            0,
+            0.79
+          ],
+          [
+            "companya",
+            "the first o (unstressed) sounds like u, as in cum-PA-nya",
+            1.22,
+            2.18
+          ],
+          [
+            "benvinguda",
+            "the first e (unstressed) sounds like the a in about",
+            2.61,
+            3.94
+          ],
+          [
+            "gràcies",
+            "the ending -es sounds like -uhs",
+            4.37,
+            5.77
+          ]
         ]
-      ]
-    }
+      }
+    ]
   },
   "grammar": {
-    "title": "Subject pronouns and the verb ser (to be)",
-    "pronouns": [
-      [
-        "jo",
-        "I",
-        "sóc"
-      ],
-      [
-        "tu",
-        "you (informal, one person)",
-        "ets"
-      ],
-      [
-        "ell / ella",
-        "he / she",
-        "és"
-      ],
-      [
-        "nosaltres",
-        "we",
-        "som"
-      ],
-      [
-        "vosaltres",
-        "you (plural)",
-        "sou"
-      ],
-      [
-        "ells / elles",
-        "they",
-        "són"
-      ]
+    "blocks": [
+      {
+        "type": "h3",
+        "text": "Subject pronouns and the verb ser (to be)"
+      },
+      {
+        "type": "p",
+        "text": "You have already used this verb in every dialogue. {{ca|Ser}} means \"to be\" for who you are and where you are from."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Present tense of ser",
+        "columns": [
+          "Pronoun",
+          "Meaning",
+          "Verb"
+        ],
+        "rows": [
+          [
+            "jo",
+            "I",
+            "sóc"
+          ],
+          [
+            "tu",
+            "you (informal, one person)",
+            "ets"
+          ],
+          [
+            "ell / ella",
+            "he / she",
+            "és"
+          ],
+          [
+            "nosaltres",
+            "we",
+            "som"
+          ],
+          [
+            "vosaltres",
+            "you (plural)",
+            "sou"
+          ],
+          [
+            "ells / elles",
+            "they",
+            "són"
+          ]
+        ],
+        "langCols": [
+          0,
+          2
+        ],
+        "boldCols": [
+          2
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Three things to notice"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**Pronouns are often dropped.** The verb already shows who is speaking, so people say {{ca|Sóc l'Alba}}, not {{ca|Jo sóc l'Alba}}, unless they want to stress it.",
+          "**Negatives use {{ca|no}} before the verb.** {{ca|No sóc de Barcelona.}} (I'm not from Barcelona.)",
+          "**Questions use the same words with a rising tone.** {{ca|Tu ets de Barcelona?}} Add {{ca|oi?}} at the end to check something you think is true: {{ca|Ets l'Alba, oi?}}"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In speech, Catalan often puts {{ca|el}}, {{ca|la}} or {{ca|l'}} before first names: {{ca|el Jordi}}, {{ca|la Marta}}, {{ca|l'Alba}}. Copy this pattern for now. The next unit explains it."
+      },
+      {
+        "type": "p",
+        "text": "For \"you\", this course uses informal {{ca|tu}} with colleagues and friends. A more formal \"you\" comes in Unit 5."
+      }
     ]
   },
   "exercises": [
@@ -804,5 +736,168 @@
       "Bon dia is used until around lunchtime, bona tarda in the afternoon and bona nit in the evening. Hola works at any time of day, and adéu is the usual goodbye. If you expect to see someone soon, say fins aviat."
     ],
     "imageAlt": "Colleagues greeting each other with a handshake and a kiss in a bright Barcelona design studio."
-  }
+  },
+  "vocabularyExtras": [
+    {
+      "type": "phrases",
+      "title": "Conversation tools",
+      "intro": [
+        "Useful phrases for when you need help. Click a phrase to hear it."
+      ],
+      "items": [
+        {
+          "ca": "Pots repetir, si us plau?",
+          "en": "Can you repeat, please?",
+          "audio": "unit01-t01.mp3"
+        },
+        {
+          "ca": "Com es diu hello en català?",
+          "en": "How do you say hello in Catalan?",
+          "audio": "unit01-t02.mp3"
+        },
+        {
+          "ca": "No ho entenc.",
+          "en": "I don't understand.",
+          "audio": "unit01-t03.mp3"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "id": "numbers",
+      "title": "Numbers 0 to 20",
+      "prompt": "Click a number to hear it, or play the whole list:",
+      "audio": "unit01-numbers.mp3",
+      "audioLabel": "Numbers 0 to 20, spoken",
+      "ariaLabel": "Numbers 0 to 20",
+      "items": [
+        [
+          "0",
+          "zero",
+          0,
+          0.88
+        ],
+        [
+          "1",
+          "un",
+          1.31,
+          1.81
+        ],
+        [
+          "2",
+          "dos",
+          2.24,
+          3.02
+        ],
+        [
+          "3",
+          "tres",
+          3.45,
+          4.19
+        ],
+        [
+          "4",
+          "quatre",
+          4.62,
+          5.4
+        ],
+        [
+          "5",
+          "cinc",
+          5.83,
+          6.46
+        ],
+        [
+          "6",
+          "sis",
+          6.89,
+          7.65
+        ],
+        [
+          "7",
+          "set",
+          8.08,
+          8.79
+        ],
+        [
+          "8",
+          "vuit",
+          9.22,
+          9.98
+        ],
+        [
+          "9",
+          "nou",
+          10.41,
+          11.06
+        ],
+        [
+          "10",
+          "deu",
+          11.49,
+          12.14
+        ],
+        [
+          "11",
+          "onze",
+          12.57,
+          13.27
+        ],
+        [
+          "12",
+          "dotze",
+          13.7,
+          14.57
+        ],
+        [
+          "13",
+          "tretze",
+          15.0,
+          15.77
+        ],
+        [
+          "14",
+          "catorze",
+          16.2,
+          17.09
+        ],
+        [
+          "15",
+          "quinze",
+          17.52,
+          18.24
+        ],
+        [
+          "16",
+          "setze",
+          18.67,
+          19.49
+        ],
+        [
+          "17",
+          "disset",
+          19.92,
+          20.9
+        ],
+        [
+          "18",
+          "divuit",
+          21.33,
+          22.29
+        ],
+        [
+          "19",
+          "dinou",
+          22.72,
+          23.53
+        ],
+        [
+          "20",
+          "vint",
+          23.96,
+          24.9
+        ]
+      ]
+    }
+  ]
 }

@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import Dialogue from '../components/Dialogue.astro';
 import AudioPlayer from '../components/AudioPlayer.astro';
 import Exercise from '../components/Exercise.astro';
+import Block from '../components/Block.astro';
+import { rich } from '../lib/rich';
 import { dialogueLines } from '../lib/csv';
 import { outline } from '../data/course';
 import { existsSync } from 'node:fs';
@@ -10,9 +12,10 @@ import { resolve } from 'node:path';
 
 export function getStaticPaths() {
   const files = import.meta.glob('../data/unit-*.json', { eager: true }) as Record<string, { default: any }>;
-  return Object.values(files).map((m) => ({ params: { unit: m.default.slug }, props: { u: m.default } }));
+  const built: number[] = Object.values(files).map((m) => m.default.number);
+  return Object.values(files).map((m) => ({ params: { unit: m.default.slug }, props: { u: m.default, built } }));
 }
-const { u } = Astro.props;
+const { u, built } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const id = String(u.number).padStart(2, '0');
 const total = Object.values(u.minutes).reduce((a: number, b: any) => a + b, 0);
@@ -20,7 +23,7 @@ const prev = u.number > 1 ? outline[u.number - 2] : null;
 const next = u.number < 12 ? outline[u.number] : null;
 const cultureFile = `images/${u.slug}-culture.webp`;
 const cultureImage = existsSync(resolve(process.cwd(), 'public', cultureFile)) ? `${base}${cultureFile}` : undefined;
-const { dialogues, vocabulary, pronunciation: p, grammar: g } = u;
+const { dialogues, vocabulary } = u;
 ---
 <Base title={`Unit ${u.number}: ${u.title} | Catalan Basic`} description={u.goal}>
   <nav slot="subnav" class="subnav" aria-label="Sections of this unit">
@@ -50,13 +53,13 @@ const { dialogues, vocabulary, pronunciation: p, grammar: g } = u;
     {!cultureImage && <div class="banner ph" role="img" aria-label={u.culture.imageAlt}></div>}
     {!cultureImage && <figcaption>Image placeholder (3:1). Add public/images/{u.slug}-culture.webp, 1800 by 600 px.</figcaption>}
   </figure>
-  {u.culture.paragraphs.map((t: string) => <p>{t}</p>)}
+  {u.culture.paragraphs.map((t: string) => <p set:html={rich(t)} />)}
 
   <h2 id="dialogues">Dialogues <span class="section-time">({u.minutes.dialogues} min)</span></h2>
   <p>Listen first without reading. Then read along, then reveal the English.</p>
   <div data-tabs data-label="Dialogues">
     {dialogues.map((d: any, i: number) => {
-      const lines = dialogueLines('unit01.csv', d.audio).map((l, k) => ({ ...l, en: d.translations[k] }));
+      const lines = dialogueLines(`unit${id}.csv`, d.audio).map((l, k) => ({ ...l, en: d.translations[k] }));
       return <Dialogue n={i + 1} id={d.id} title={d.title} setting={d.setting} audio={d.audio} lines={lines} check={d.check} />;
     })}
   </div>
@@ -76,59 +79,13 @@ const { dialogues, vocabulary, pronunciation: p, grammar: g } = u;
       </tbody>
     </table>
   </div>
-  <h3>Conversation tools</h3>
-  <p>Useful phrases for when you need help. Click a phrase to hear it.</p>
-  <ul class="tools">{u.conversationTools.map((t: any) => <li data-audio={t.audio}><span class="w" lang="ca"><strong>{t.ca}</strong></span> — {t.en}</li>)}</ul>
-  <h3>Numbers 0 to 20</h3>
-  <p>Click a number to hear it, or play the whole list:</p>
-  <div data-sprite-audio="numbers"><AudioPlayer src={u.numbersAudio} label="Numbers 0 to 20, spoken" /></div>
-  <ul class="letters" data-sprite="numbers" aria-label="Numbers 0 to 20">
-    {u.numbers.map((n: any[]) => <li data-start={n[2]} data-end={n[3]} data-letter={n[0]}><b>{n[0]}</b><span class="w" lang="ca">{n[1]}</span></li>)}
-  </ul>
+  {(u.vocabularyExtras ?? []).map((b: any) => <Block b={b} />)}
 
   <h2 id="pronunciation">Pronunciation <span class="section-time">({u.minutes.pronunciation} min)</span></h2>
-  <h3>The alphabet</h3>
-  <p>Listen and repeat. Notice that <span lang="ca">h</span> is silent in <span lang="ca">hola</span>.</p>
-  <p>Click a letter to hear it, or play the whole alphabet:</p>
-  <div data-sprite-audio="alphabet"><AudioPlayer src={p.alphabet.audio} label="The Catalan alphabet, spoken" /></div>
-  <ul class="letters" data-sprite="alphabet" aria-label="Letters and their names">
-    {p.alphabet.letters.map((l: any[]) => <li data-start={l[2]} data-end={l[3]} data-letter={l[0]}><b aria-hidden="true">{l[0]}</b><span class="w" lang="ca">{l[1]}</span><span class="ipa" lang="ca-fonipa">{l[4]}</span></li>)}
-  </ul>
-  <h3>The seven stressed vowels</h3>
-  <p>Central Catalan has seven vowel sounds in stressed syllables. The two <span lang="ca">e</span> sounds and the two <span lang="ca">o</span> sounds are different, so listen carefully. Accents on the page often show which one it is.</p>
-  <p>Click a row to hear that word, or play them all:</p>
-  <div data-sprite-audio="vowels"><AudioPlayer src={p.vowels.audio} label="Seven vowels in example words, spoken" /></div>
-  <div class="table-scroll">
-    <table>
-      <caption class="visually-hidden">Vowel examples</caption>
-      <thead><tr><th scope="col">Vowel</th><th scope="col">Word</th><th scope="col">Meaning</th></tr></thead>
-      <tbody data-sprite="vowels">{p.vowels.examples.map((v: any[]) => <tr data-start={v[3]} data-end={v[4]}><th scope="row">{v[0]}</th><td lang="ca"><span class="w">{v[1]}</span></td><td>{v[2]}</td></tr>)}</tbody>
-    </table>
-  </div>
-  <h3>Reduced vowels</h3>
-  <p>In syllables without stress, vowels shrink. Unstressed <span lang="ca">a</span> and <span lang="ca">e</span> both sound like a short, relaxed "uh". Unstressed <span lang="ca">o</span> sounds like <span lang="ca">u</span>. This is one of the most important habits for sounding Catalan.</p>
-  <p>Click an example to hear it, or play them all:</p>
-  <div data-sprite-audio="reduced"><AudioPlayer src={p.reduced.audio} label="Reduced vowels in example words, spoken" /></div>
-  <ul class="tools" data-sprite="reduced">{p.reduced.examples.map((e: any[]) => <li data-start={e[2]} data-end={e[3]}><span class="w" lang="ca"><strong>{e[0]}</strong></span>: {e[1]}</li>)}</ul>
+  {u.pronunciation.blocks.map((b: any) => <Block b={b} />)}
 
   <h2 id="grammar">Grammar <span class="section-time">({u.minutes.grammar} min)</span></h2>
-  <h3>{g.title}</h3>
-  <p>You have already used this verb in every dialogue. <span lang="ca">Ser</span> means "to be" for who you are and where you are from.</p>
-  <div class="table-scroll">
-    <table>
-      <caption class="visually-hidden">Present tense of ser</caption>
-      <thead><tr><th scope="col">Pronoun</th><th scope="col">Meaning</th><th scope="col">Verb</th></tr></thead>
-      <tbody>{g.pronouns.map((r: string[]) => <tr><th scope="row" lang="ca">{r[0]}</th><td>{r[1]}</td><td lang="ca"><strong>{r[2]}</strong></td></tr>)}</tbody>
-    </table>
-  </div>
-  <h3>Three things to notice</h3>
-  <ol>
-    <li><strong>Pronouns are often dropped.</strong> The verb already shows who is speaking, so people say <span lang="ca">Sóc l'Alba</span>, not <span lang="ca">Jo sóc l'Alba</span>, unless they want to stress it.</li>
-    <li><strong>Negatives use <span lang="ca">no</span> before the verb.</strong> <span lang="ca">No sóc de Barcelona.</span> (I'm not from Barcelona.)</li>
-    <li><strong>Questions use the same words with a rising tone.</strong> <span lang="ca">Tu ets de Barcelona?</span> Add <span lang="ca">oi?</span> at the end to check something you think is true: <span lang="ca">Ets l'Alba, oi?</span></li>
-  </ol>
-  <p>In speech, Catalan often puts <span lang="ca">el</span>, <span lang="ca">la</span> or <span lang="ca">l'</span> before first names: <span lang="ca">el Jordi</span>, <span lang="ca">la Marta</span>, <span lang="ca">l'Alba</span>. Copy this pattern for now. The next unit explains it.</p>
-  <p>For "you", this course uses informal <span lang="ca">tu</span> with colleagues and friends. A more formal "you" comes in Unit 5.</p>
+  {u.grammar.blocks.map((b: any) => <Block b={b} />)}
 
   <h2 id="exercises">Exercises <span class="section-time">({u.minutes.exercises} min)</span></h2>
   <p>Answer each one, then press Check. You can try again as many times as you like.</p>
@@ -139,7 +96,9 @@ const { dialogues, vocabulary, pronunciation: p, grammar: g } = u;
   <div class="pager">
     {prev ? <a href={`${base}unit-${String(prev.n).padStart(2, '0')}/`}>← Unit {prev.n}</a> : <span></span>}
     <a href={base}>All units</a>
-    {next ? <span>Next: Unit {next.n} (coming soon)</span> : <span></span>}
+    {next && built.includes(next.n) && <a href={`${base}unit-${String(next.n).padStart(2, '0')}/`}>Unit {next.n} →</a>}
+    {next && !built.includes(next.n) && <span>Next: Unit {next.n} (coming soon)</span>}
+    {!next && <span></span>}
   </div>
   <script>
     import '../scripts/ui';

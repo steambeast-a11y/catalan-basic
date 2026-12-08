@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const pages = ['', 'unit-01/', 'about/', 'accessibility/'];
+const pages = ['', 'unit-01/', 'unit-02/', 'about/', 'accessibility/'];
 for (const p of pages) {
   test(`axe WCAG 2.2 AA: /${p}`, async ({ page }) => {
     await page.goto(p);

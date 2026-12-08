@@ -13,7 +13,7 @@ Design: `docs/superpowers/specs/`. Plan: `docs/superpowers/plans/`.
 Needs `catalan-tts-kit/.env` (never committed) and `ffmpeg`.
 
 ## Status
-Unit 1 built. Units 2 to 12 are built one at a time, each on approval.
+Units 1 and 2 built. Units 2 to 12 are built one at a time, each on approval.
 Node note: Astro 5 is pinned because the installed Node (22.22.1) is below Astro 7's minimum.
 
 ## Forcing a pronunciation

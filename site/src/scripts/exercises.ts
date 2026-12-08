@@ -1,5 +1,6 @@
 // Self-marking exercises. Markup is rendered at build time; this only adds checking and feedback.
-const KEY = 'catalan-basic:progress';
+// One key per unit page: every unit numbers its exercises e1, e2, ... so a shared key would mix units up.
+const KEY = `catalan-basic:progress:${location.pathname.replace(/\/+$/, '').split('/').pop()}`;
 
 function loadProgress(): Record<string, boolean> {
   try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; }

@@ -1,0 +1,73 @@
+---
+// One renderer for the content blocks a unit is made of (see docs/unit-template.md for the data shape).
+import AudioPlayer from './AudioPlayer.astro';
+import { rich } from '../lib/rich';
+interface Props { b: any }
+const { b } = Astro.props;
+const intro: string[] = b.intro ?? [];
+const langCols: number[] = b.langCols ?? [];
+const boldCols: number[] = b.boldCols ?? [];
+---
+{b.type === 'h3' && <h3>{b.text}</h3>}
+{b.type === 'p' && <p set:html={rich(b.text)} />}
+{b.type === 'ol' && <ol>{b.items.map((t: string) => <li set:html={rich(t)} />)}</ol>}
+{b.type === 'grammar-table' && (
+  <div class="table-scroll" role="region" aria-label={b.caption} tabindex="0">
+    <table>
+      <caption class="visually-hidden">{b.caption}</caption>
+      <thead><tr>{b.columns.map((c: string) => <th scope="col">{c}</th>)}</tr></thead>
+      <tbody>
+        {b.rows.map((r: string[]) => (
+          <tr>{r.map((cell, i) => {
+            const html = boldCols.includes(i) ? `**${cell}**` : cell;
+            return i === 0
+              ? <th scope="row" lang={langCols.includes(i) ? 'ca' : undefined} set:html={rich(html)} />
+              : <td lang={langCols.includes(i) ? 'ca' : undefined} set:html={rich(html)} />;
+          })}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+)}
+
+{b.type === 'phrases' && (
+  <>
+    <h3>{b.title}</h3>
+    {intro.map((t) => <p set:html={rich(t)} />)}
+    <ul class="tools">{b.items.map((t: any) => <li data-audio={t.audio}><span class="w" lang="ca"><strong>{t.ca}</strong></span> — {t.en}</li>)}</ul>
+  </>
+)}
+
+{(b.type === 'grid' || b.type === 'table' || b.type === 'list') && (
+  <>
+    <h3>{b.title}</h3>
+    {intro.map((t) => <p set:html={rich(t)} />)}
+    {b.prompt && <p>{b.prompt}</p>}
+    <div data-sprite-audio={b.id}><AudioPlayer src={b.audio} label={b.audioLabel} /></div>
+  </>
+)}
+{b.type === 'grid' && (
+  <ul class="letters" data-sprite={b.id} aria-label={b.ariaLabel}>
+    {b.items.map((l: any[]) => (
+      <li data-start={l[2]} data-end={l[3]} data-letter={l[0]}>
+        <b aria-hidden="true">{l[0]}</b><span class="w" lang="ca">{l[1]}</span>{l[4] && <span class="ipa" lang="ca-fonipa">{l[4]}</span>}
+      </li>
+    ))}
+  </ul>
+)}
+{b.type === 'table' && (
+  <div class="table-scroll">
+    <table>
+      <caption class="visually-hidden">{b.caption}</caption>
+      <thead><tr>{b.columns.map((c: string) => <th scope="col">{c}</th>)}</tr></thead>
+      <tbody data-sprite={b.id}>
+        {b.items.map((v: any[]) => <tr data-start={v[3]} data-end={v[4]}><th scope="row">{v[0]}</th><td lang="ca"><span class="w">{v[1]}</span></td><td>{v[2]}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+)}
+{b.type === 'list' && (
+  <ul class="tools" data-sprite={b.id}>
+    {b.items.map((e: any[]) => <li data-start={e[2]} data-end={e[3]}><span class="w" lang="ca"><strong>{e[0]}</strong></span>: {e[1]}</li>)}
+  </ul>
+)}

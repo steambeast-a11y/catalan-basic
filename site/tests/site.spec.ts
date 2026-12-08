@@ -55,10 +55,10 @@ async function open(page: Page, path = 'unit-01/') {
   });
 }
 
-test('landing: 12 unit cards, only Unit 1 is a link', async ({ page }) => {
+test('landing: 12 unit cards, only built units are links', async ({ page }) => {
   await open(page, '');
   await expect(page.getByRole('list', { name: 'Course units' }).getByRole('listitem')).toHaveCount(12);
-  await expect(page.getByRole('list', { name: 'Course units' }).getByRole('link')).toHaveCount(1);
+  await expect(page.getByRole('list', { name: 'Course units' }).getByRole('link')).toHaveCount(2);
   await page.getByRole('link', { name: /Hola! First day/ }).click();
   await expect(page).toHaveURL(/unit-01\/$/);
 });
@@ -494,4 +494,45 @@ test('clicking an earlier letter right after a later one still plays its own sli
   const letters = page.locator('ul[data-sprite=alphabet] li[data-start]');
   await expectSlice(letters.nth(25), audio, () => page.getByRole('button', { name: 'Play Z zeta' }).click()); // last letter
   await expectSlice(letters.nth(1), audio, () => page.getByRole('button', { name: 'Play B be' }).click());    // then an early one
+});
+
+test('unit 2 is built from the same template: sections, 3 dialogues, 17 clickable words', async ({ page }) => {
+  await open(page, 'unit-02/');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Unit 2');
+  for (const id of ['goals', 'culture', 'dialogues', 'vocabulary', 'pronunciation', 'grammar', 'exercises']) await expect(page.locator(`h2#${id}`)).toBeVisible();
+  await expect(page.getByRole('tab')).toHaveCount(3);
+  await expect(page.locator('tr[data-audio]')).toHaveCount(17);
+  await expect(page.locator('.exercise, [data-exercise]').first()).toBeVisible();
+  const txt = await page.locator('.badge').first().innerText();
+  const mins = Number(/about (\d+) minutes/.exec(txt)![1]);
+  expect(mins).toBeGreaterThanOrEqual(50);
+  expect(mins).toBeLessThanOrEqual(70);
+});
+
+test('unit 2 grammar: tenir table is complete and the pager links back to unit 1', async ({ page }) => {
+  await open(page, 'unit-02/');
+  const row = page.getByRole('table', { name: 'Present tense of tenir' }).getByRole('row');
+  await expect(row).toHaveCount(7);
+  await expect(page.getByRole('table', { name: 'Present tense of tenir' })).toContainText('tinc');
+  await expect(page.locator('.pager').getByRole('link', { name: /Unit 1/ })).toBeVisible();
+  await expect(page.locator('.pager')).toContainText('Unit 3 (coming soon)');
+});
+
+test('unit 2 open/closed vowel rows and names play slices of their main files', async ({ page }) => {
+  await open(page, 'unit-02/');
+  const rows = page.locator('tbody[data-sprite=eo] tr');
+  await expect(rows).toHaveCount(8);
+  await expectSlice(rows.nth(4), page.locator('[data-sprite-audio=eo] audio'), () => page.getByRole('button', { name: 'Play dona' }).click());
+  const names = page.locator('ul[data-sprite=names] li');
+  await expect(names).toHaveCount(8);
+  await expectSlice(names.nth(1), page.locator('[data-sprite-audio=names] audio'), () => names.nth(1).click());
+});
+
+test('exercise progress is kept per unit: finishing one in unit 1 does not mark unit 2', async ({ page }) => {
+  await open(page, 'unit-01/');
+  await page.evaluate(() => localStorage.setItem('catalan-basic:progress:unit-01', JSON.stringify({ e1: true })));
+  await open(page, 'unit-02/');
+  await expect(page.locator('.exercise[data-id=e1] .feedback')).not.toContainText('Completed earlier');
+  await page.goto('unit-01/');
+  await expect(page.locator('.exercise[data-id=e1] .feedback')).toContainText('Completed earlier');
 });
