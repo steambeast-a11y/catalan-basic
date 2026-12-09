@@ -873,32 +873,32 @@
           [
             "carrer de Verdi",
             "the r in carrer is silent",
-            1.47,
+            1.48,
             2.84
           ],
           [
             "carrer de Torrijos",
             "the j sounds like the s in measure",
             3.27,
-            5.0
+            5.02
           ],
           [
             "plaça del Sol",
             "the ç sounds like s",
-            5.43,
-            6.9
+            5.45,
+            6.91
           ],
           [
             "plaça de la Vila",
             "the v sounds like b",
-            7.33,
-            8.81
+            7.34,
+            8.82
           ],
           [
-            "número quaranta set",
-            "the final t of the number is not heard",
-            9.24,
-            11.63
+            "número quaranta-set",
+            "numbers from 30 are written with a hyphen and said as one word",
+            9.25,
+            11.54
           ]
         ],
         "audio": "unit03-places.mp3"
@@ -1108,7 +1108,7 @@
       },
       {
         "type": "p",
-        "text": "With a name or without an article nothing changes: {{ca|Visc a Gràcia.}} {{ca|Hi ha un metro al costat de casa.}} To give an address, say the street and then the number: {{ca|al carrer de Verdi, número vint-i-tres}}."
+        "text": "With a name or without an article nothing changes: {{ca|Visc a Gràcia.}} {{ca|Hi ha una estació de metro al costat de casa.}} To give an address, say the street and then the number: {{ca|al carrer de Verdi, número vint-i-tres}}."
       }
     ]
   },

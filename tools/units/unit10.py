@@ -107,7 +107,7 @@ UNIT = {
         {'ca': 'la universitat', 'en': 'university', 'example': 'A la universitat hi ha cursos.'},
         {'ca': 'el campus', 'en': 'campus', 'example': 'El campus és gran.'},
         {'ca': 'el curs', 'en': 'course', 'example': 'El curs de natació és barat.'},
-        {'ca': 'la facultat', 'en': 'faculty, department', 'example': 'La facultat és al costat del metro.'},
+        {'ca': 'la facultat', 'en': 'faculty (a school of a university)', 'example': 'La facultat és al costat del metro.'},
         {'ca': 'la biblioteca', 'en': 'library', 'example': 'Llegeixo a la biblioteca.'},
         {'ca': 'la secretaria', 'en': "administrative office", 'example': 'La secretaria és a l\'edifici nou.'},
         {'ca': 'apuntar-se', 'en': 'to sign up', 'example': "M'apunto al curs de ioga."},
@@ -189,7 +189,7 @@ UNIT = {
             'type': 'grammar-table', 'caption': 'Imperative, tu form', 'columns': ['Verb', 'Command', 'Example'],
             'rows': [
                 ['mirar', 'mira', "Mira, és a l'edifici nou."], ['portar', 'porta', 'Porta aigua!'], ['demanar', 'demana', 'Demana informació.'],
-                ['fer', 'fes', 'Fes el curs de natació!'], ['venir', 'vine', 'Vine amb nosaltres!'], ['anar', 'ves', 'Ves a la secretaria.'],
+                ['fer', 'fes', 'Fes el curs de natació!'], ['venir', 'vine', 'Vine amb nosaltres!'], ['anar', 'vés', 'Vés a la secretaria.'],
             ],
             'langCols': [0, 1, 2], 'boldCols': [1],
         },
@@ -225,7 +225,7 @@ UNIT = {
     'imageScene': "A sunny Saturday morning in a lively square in Gràcia, Barcelona. A colla of castellers in matching white shirts and black sashes is building a human tower, with a dense crowd packed at the base and a small child in a helmet climbing near the top. In the foreground Alba, Marta and Jordi stand among the spectators: Alba holds her hand over her mouth in amazement, Marta points up and explains something, and Jordi cheers with a paper cup of coffee in his hand. Balconies with plants and hanging laundry frame the square. No legible text is needed.",
     'reviewNotes': [
         "Reflexive paradigm llevar-se: em llevo, et lleves, es lleva, ens llevem, us lleveu, es lleven. Central Catalan uses -o for 1st person; check llevar-se is the right choice for 'get up' (also llevar-se vs aixecar-se).",
-        "Imperative of -ar verbs equals the 3rd-person singular present (mira, porta, demana); irregular fes, vine, ves. Check that 'ves' is the right tu command of anar and that 'Ves a la secretaria' is natural.",
+        "Imperative of -ar verbs equals the 3rd-person singular present (mira, porta, demana); irregular fes, vine, vés (the accent separates it from ves, from veure). Check 'Vés a la secretaria' is natural.",
         "'M'agrada', 'Em sap greu', 'Què et sembla?' are presented as indirect-object pronouns (intro only). Check the explanation 'it is sad to me' for em sap greu is acceptable for beginners.",
         "'Jugar a futbol' (without article) in d2 and 'a futbol' in the vocabulary example; also 'al futbol' in 'M'agrada el futbol'. Check the usage is consistent and standard.",
         "'jo prefereixo nedar', 'Esclar!', 'Quina llàstima', 'Quina energia!', 'Porta la tovallola' for naturalness.",

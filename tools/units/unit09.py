@@ -210,7 +210,7 @@ UNIT = {
             ],
             'langCols': [0, 2], 'boldCols': [0],
         },
-        {'type': 'p', 'text': 'Where does it go? Always right before the verb, even in a question or a negative sentence: {{ca|La recomanes?}} {{ca|No la recomano.}} {{ca|Les comprem.}}'},
+        {'type': 'p', 'text': 'Where does it go? Before a conjugated verb, even in a question or a negative sentence: {{ca|La recomanes?}} {{ca|No la recomano.}} {{ca|Les comprem.}}'},
         {'type': 'p', 'text': 'You already know two more small words of the same family: {{ca|em}} and {{ca|et}} in {{ca|Em dic Alba}} and {{ca|Com et dius?}}. For now, use only the five in the table. Longer "strong" forms such as {{ca|a mi}} or {{ca|a ell}} are for emphasis, and you do not need them yet.'},
         {'type': 'h3', 'text': 'perquè and però'},
         {'type': 'ol', 'items': [

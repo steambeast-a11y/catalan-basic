@@ -175,7 +175,7 @@
     },
     {
       "ca": "la facultat",
-      "en": "faculty, department",
+      "en": "faculty (a school of a university)",
       "example": "La facultat és al costat del metro.",
       "audio": "unit10-v14.mp3"
     },
@@ -541,8 +541,8 @@
           ],
           [
             "anar",
-            "ves",
-            "Ves a la secretaria."
+            "vés",
+            "Vés a la secretaria."
           ]
         ],
         "langCols": [

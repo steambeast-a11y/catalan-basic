@@ -632,7 +632,7 @@
       },
       {
         "type": "p",
-        "text": "Before a place, {{ca|a}} joins with {{ca|el}}: {{ca|a}} + {{ca|el}} becomes {{ca|al}}, as in {{ca|Vaig al metro.}} With {{ca|la}} and {{ca|l'}} nothing changes: {{ca|Anem a la platja.}} {{ca|Vaig a l'estació.}} Before the name of a city there is no article: {{ca|Vaig a Poblenou.}} To say how you travel, use {{ca|amb}} ({{ca|amb el metro}}, {{ca|amb bici}}) or {{ca|a peu}} for on foot."
+        "text": "Before a place, {{ca|a}} joins with {{ca|el}}: {{ca|a}} + {{ca|el}} becomes {{ca|al}}, as in {{ca|Vaig al metro.}} With {{ca|la}} and {{ca|l'}} nothing changes: {{ca|Anem a la platja.}} {{ca|Vaig a l'estació.}} Before the name of a town or city there is usually no article: {{ca|Vaig a Girona.}} Some names keep the article, such as the neighbourhood {{ca|el Poblenou}}: {{ca|Vaig al Poblenou.}} To say how you travel, use {{ca|amb}} ({{ca|amb el metro}}, {{ca|amb bici}}) or {{ca|a peu}} for on foot."
       },
       {
         "type": "h3",
@@ -732,7 +732,7 @@
           [
             "de ... a ...",
             "from ... to ...",
-            "De Gràcia a Poblenou."
+            "De Gràcia al Poblenou."
           ],
           [
             "amb",

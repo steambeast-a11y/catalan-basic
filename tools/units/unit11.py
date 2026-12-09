@@ -112,7 +112,7 @@ UNIT = {
         {'ca': 'la jaqueta', 'en': 'the jacket', 'example': 'La jaqueta és a la cadira.'},
         {'ca': 'el jersei', 'en': 'the jumper, sweater', 'example': 'Tinc un jersei a casa.'},
         {'ca': 'la samarreta', 'en': 'the T-shirt', 'example': 'Tinc calor amb la samarreta.'},
-        {'ca': 'les sabates', 'en': 'the shoes', 'example': 'Les sabates són mullades.'},
+        {'ca': 'les sabates', 'en': 'the shoes', 'example': 'Les sabates estan mullades.'},
     ],
     'vocabularyExtras': [
         {
@@ -190,12 +190,12 @@ UNIT = {
             'prompt': 'Click an expression to hear it, or play them all:',
             'audioLabel': 'Exclamations and congratulations, spoken',
             'items': [
-                ['Felicitats', 'stress on the second syllable: fe-li-ci-TATS'],
+                ['Felicitats', 'stress on the last syllable: fe-li-ci-TATS'],
                 ['Enhorabona', 'the h is silent: en-o-ra-BO-na'],
                 ['Quina sort', 'what luck: lively on SOR'],
                 ['Quin canvi de temps', 'what a change in the weather'],
                 ['Quina alegria', 'what a joy'],
-                ['Bona Festa Major', 'stress the last word: MA-jor'],
+                ['Bona Festa Major', 'stress the last word: ma-JOR'],
             ],
             'say': ['Felicitats', 'Enhorabona', 'Quina sort', 'Quin canvi de temps', 'Quina alegria', 'Bona Festa Major'],
         },
@@ -228,7 +228,7 @@ UNIT = {
             ],
             'langCols': [0, 2],
         },
-        {'type': 'p', 'text': '{{ca|fa}} plus a time means "ago", and it can go at the start or at the end: {{ca|Fa dos dies vam anar a la platja.}} or {{ca|Vam anar a la platja fa dos dies.}} A day of the week has no article: {{ca|dissabte}}, {{ca|diumenge}}.'},
+        {'type': 'p', 'text': '{{ca|fa}} plus a time means "ago", and it can go at the start or at the end: {{ca|Fa dos dies vam anar a la platja.}} or {{ca|Vam anar a la platja fa dos dies.}} In time expressions like these, a day of the week has no article: {{ca|dissabte}}, {{ca|diumenge}}.'},
         {'type': 'h3', 'text': 'The weather'},
         {'type': 'p', 'text': 'Most weather phrases use {{ca|fer}} (to do, make): {{ca|fa calor}}, {{ca|fa fred}}, {{ca|fa sol}}, {{ca|fa vent}}, {{ca|fa bon temps}}. Rain has its own verb: {{ca|plou}}. To talk about the past, make the weather phrase past with the same pattern: {{ca|Ahir va fer calor.}} {{ca|Ahir va ploure.}}'},
         {

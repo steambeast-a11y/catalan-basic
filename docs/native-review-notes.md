@@ -142,3 +142,16 @@ Unit 1 and Unit 2 notes are in the chat history; their lists are short and are i
 - Culture facts (all from memory, no speaker numbers quoted): Catalan in Catalonia, the Balearic Islands, the Valencian Community (valencià), Andorra, parts of southern France and l'Alguer in Sardinia; co-official with Spanish in Catalonia, Aranese co-official in the Val d'Aran; IEC sets the written standard; TV3 exists.
 - Resources named: Consorci per a la Normalització Lingüística (adult Catalan courses) and Voluntariat per la llengua (volunteer conversation partners). Both exist as far as I know; please verify the wording and that they are current.
 - 'Pots parlar-me en català, si us plau?' check word order and clitic after the infinitive.
+
+## From the machine audit of 2026-12-09 (see docs/catalan-audit-2026-12-09.md)
+
+Applied already: al Poblenou (units 4 and 6), the confirmed errors and the likely fixes. Still open for the native reviewer:
+- v is pronounced /b/ in Barcelona speech (letter name ve in Unit 1, vaig "vahtch" in Unit 8). The course teaches v; decide the stance and say it on the page.
+- Unit 1 letter names: E /ˈe/ or /ˈɛ/, O /ˈɔ/ or /ˈo/, R erra /ˈɛrə/ or /ˈerə/.
+- Unit 5: Poblenou "pu-ble-NOU": does the first o reduce to u or keep secondary stress?
+- Unit 3: menjador glossed "living room, dining room" (sala d'estar is the other word).
+- Unit 9: "reunió d'hora" versus "reunió a primera hora" or "ben d'hora".
+- Unit 12: "Tens un consell meu" sounds odd as an example.
+- Unit 6: "Gira pel segon carrer"; "parada" for a metro stop versus "estació".
+- Unit 6: "Vaig amb l'autobús" versus "Vaig en autobús".
+- Prices: "dos euros cinquanta" versus "dos euros amb cinquanta".

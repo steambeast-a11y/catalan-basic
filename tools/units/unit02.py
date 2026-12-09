@@ -139,7 +139,7 @@ UNIT = {
         },
         {
             'type': 'list', 'id': 'names', 'title': 'Say the names',
-            'intro': ['The letters {{ca|j}} and {{ca|g}} before {{ca|e}} or {{ca|i}} sound like the {{ca|s}} in English "measure": {{ca|Jordi}}, {{ca|Girona}}. Listen to the names of the team and their families, then say them aloud.'],
+            'intro': ['The letter {{ca|j}}, and the letter {{ca|g}} before {{ca|e}} or {{ca|i}}, sound like the {{ca|s}} in English "measure": {{ca|Jordi}}, {{ca|Girona}}. Listen to the names of the team and their families, then say them aloud.'],
             'prompt': 'Click a name to hear it, or play them all:',
             'audioLabel': 'Names from the unit, spoken',
             'items': [
@@ -181,7 +181,7 @@ UNIT = {
             'langCols': [0, 1],
         },
         {'type': 'p', 'text': "After {{ca|ser}}, a job usually has no article: {{ca|Sóc programadora.}} To ask about a job, use {{ca|Què és?}}"},
-        {'type': 'p', 'text': 'To make a plural, add {{ca|-s}} to most nouns ({{ca|germà}} becomes {{ca|germans}}). A feminine noun that ends in {{ca|-a}} changes it to {{ca|-es}} ({{ca|germana}} becomes {{ca|germanes}}). The articles become {{ca|els}} and {{ca|les}}: {{ca|els germans}}, {{ca|les germanes}}.'},
+        {'type': 'p', 'text': 'To make a plural, add {{ca|-s}} to most nouns ({{ca|llibre}} becomes {{ca|llibres}}). A few change more: {{ca|germà}} becomes {{ca|germans}}. A feminine noun that ends in {{ca|-a}} changes it to {{ca|-es}} ({{ca|germana}} becomes {{ca|germanes}}). The articles become {{ca|els}} and {{ca|les}}: {{ca|els germans}}, {{ca|les germanes}}.'},
         {'type': 'h3', 'text': 'tenir (to have)'},
         {'type': 'p', 'text': 'Use {{ca|tenir}} to talk about your family and what you have. It is irregular, so learn the six forms as they are.'},
         {

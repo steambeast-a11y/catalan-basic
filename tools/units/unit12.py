@@ -149,7 +149,7 @@ UNIT = {
         {
             'type': 'table', 'id': 'reduced', 'title': 'Reduced vowels: a review',
             'intro': [
-                'In Central Catalan, an unstressed {{ca|a}} or {{ca|e}} becomes a short, quiet "uh" sound, /ə/. An unstressed {{ca|o}} sounds like {{ca|u}}. Only the stressed vowel keeps its full sound, so listen for the one syllable that is louder and clearer. The rest of the word is much quieter.',
+                'In Central Catalan, an unstressed {{ca|a}} or {{ca|e}} becomes a short, quiet "uh" sound, /ə/. An unstressed {{ca|o}} sounds like {{ca|u}}. The stressed vowel keeps its full sound, and {{ca|i}} and {{ca|u}} do not change, so listen for the one syllable that is louder and clearer. The rest of the word is much quieter.',
             ],
             'prompt': 'Click a row to hear that word, or play them all:',
             'audioLabel': 'Words with reduced vowels, spoken',
@@ -173,7 +173,7 @@ UNIT = {
                 ['Bona tarda', 'the final a of each word is a quiet uh'],
                 ['Molt de gust', 'de is very short'],
                 ['Em dic Alba', 'the first syllable of Alba is loud, the a at the end is quiet'],
-                ['Pots repetir', 'the stressed syllable is the last one, the rest is quiet'],
+                ['Pots repetir', 'in repetir the stressed syllable is the last one, the rest is quiet'],
                 ['Gràcies per tot', 'per is quick and quiet'],
                 ['Bon cap de setmana', 'the unstressed vowels are quick and quiet'],
             ],
@@ -195,7 +195,7 @@ UNIT = {
             ],
             'langCols': [0, 1, 2, 3, 4],
         },
-        {'type': 'p', 'text': 'Other verbs follow the same patterns: {{ca|viure}} ({{ca|vius}}), {{ca|dormir}} ({{ca|dormo}}), {{ca|voler}} ({{ca|vull}}), {{ca|poder}} ({{ca|puc}}), {{ca|fer}} ({{ca|faig}}). Use {{ca|haver de}} + infinitive for obligation: {{ca|He de treballar.}}'},
+        {'type': 'p', 'text': 'Other verbs follow the same patterns: {{ca|viure}} ({{ca|visc}}), {{ca|dormir}} ({{ca|dormo}}), {{ca|voler}} ({{ca|vull}}), {{ca|poder}} ({{ca|puc}}), {{ca|fer}} ({{ca|faig}}). Use {{ca|haver de}} + infinitive for obligation: {{ca|He de treballar.}}'},
         {'type': 'h3', 'text': 'The past: vaig + infinitive'},
         {'type': 'p', 'text': "To say what happened, use the present of {{ca|anar}} plus an infinitive. It does not matter which verb you use: the form of {{ca|anar}} shows who did it. Take the examples straight from this unit: {{ca|Vaig anar al mercat.}} {{ca|Vam menjar un gelat.}}"},
         {

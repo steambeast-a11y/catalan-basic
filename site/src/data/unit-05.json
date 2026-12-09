@@ -55,7 +55,7 @@
       "translations": [
         "Hi, Jordi! What's up?",
         "Hi, Alba. We have a meeting with the client on 12 January, at ten.",
-        "Sorry, I can't hear you well. Can you repeat that, please?",
+        "Sorry, I can't understand you well. Can you repeat that, please?",
         "Yes, of course. More slowly: 12 January, at ten.",
         "The twelfth or the nineteenth?",
         "The twelfth! You have to write an email today.",
@@ -441,7 +441,7 @@
           ],
           [
             "telèfon",
-            "the first o is unstressed, so it sounds like u",
+            "the o is unstressed, so it sounds like u",
             4.88,
             6.13
           ]
@@ -580,7 +580,7 @@
       },
       {
         "type": "p",
-        "text": "The endings are close to the {{ca|-ar}} verbs: {{ca|-o}} for {{ca|jo}} (as before), {{ca|-s}} for {{ca|tu}}, nothing for {{ca|ell}} or {{ca|ella}}. In {{ca|-re}} verbs the {{ca|nosaltres}} and {{ca|vosaltres}} endings are {{ca|-em}} and {{ca|-eu}}; in {{ca|-ir}} verbs they are {{ca|-im}} and {{ca|-iu}}. Many {{ca|-re}} verbs change a consonant, such as {{ca|rebo}} but {{ca|reps}} and {{ca|rep}} (the {{ca|b}} becomes {{ca|p}} at the end of a word). Here are three useful ones, with small changes to learn as they are."
+        "text": "The endings are close to the {{ca|-ar}} verbs: {{ca|-o}} for {{ca|jo}} (as before), {{ca|-s}} for {{ca|tu}}, nothing for {{ca|ell}} or {{ca|ella}}. In most {{ca|-re}} verbs the {{ca|nosaltres}} and {{ca|vosaltres}} endings are {{ca|-em}} and {{ca|-eu}} ({{ca|entenem}}, {{ca|enteneu}}); {{ca|escriure}} is an exception with {{ca|-im}} and {{ca|-iu}} ({{ca|escrivim}}, {{ca|escriviu}}), like the {{ca|-ir}} verbs. Many {{ca|-re}} verbs change a consonant, such as {{ca|rebo}} but {{ca|reps}} and {{ca|rep}} (the {{ca|b}} is written {{ca|p}} before {{ca|s}} and at the end of a word). Here are three useful ones, with small changes to learn as they are."
       },
       {
         "type": "grammar-table",

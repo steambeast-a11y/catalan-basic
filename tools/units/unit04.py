@@ -105,7 +105,7 @@ UNIT = {
         {'ca': 'la tarda', 'en': 'the afternoon', 'example': 'A la tarda treballem també.'},
         {'ca': 'el vespre', 'en': 'the evening', 'example': 'Al vespre estudio català.'},
         {'ca': 'el cap de setmana', 'en': 'the weekend', 'example': 'El cap de setmana descanso.'},
-        {'ca': 'treballar', 'en': 'to work', 'example': 'Treballo a Poblenou.'},
+        {'ca': 'treballar', 'en': 'to work', 'example': 'Treballo al Poblenou.'},
         {'ca': 'començar', 'en': 'to start, to begin', 'example': 'Comencem a les nou.'},
         {'ca': 'acabar', 'en': 'to finish, to end', 'example': 'Acabo a les sis.'},
         {'ca': 'esmorzar', 'en': 'to have breakfast', 'example': 'Esmorzo a casa.'},
@@ -236,7 +236,7 @@ UNIT = {
             ],
             'langCols': [0, 1, 2, 3], 'boldCols': [2, 3],
         },
-        {'type': 'p', 'text': 'As in Unit 1, the verb ending already shows who is speaking, so you can usually leave out the pronoun: {{ca|Treballo a Poblenou.}} Negatives and questions are built as before: {{ca|No treballo el dissabte.}} {{ca|Treballes el dissabte?}} All the verbs in this unit follow the table: {{ca|començar}}, {{ca|acabar}}, {{ca|esmorzar}}, {{ca|sopar}}, {{ca|estudiar}}, {{ca|arribar}} and {{ca|descansar}}.'},
+        {'type': 'p', 'text': 'As in Unit 1, the verb ending already shows who is speaking, so you can usually leave out the pronoun: {{ca|Treballo al Poblenou.}} Negatives and questions are built as before: {{ca|No treballo el dissabte.}} {{ca|Treballes el dissabte?}} All the verbs in this unit follow the table: {{ca|començar}}, {{ca|acabar}}, {{ca|esmorzar}}, {{ca|sopar}}, {{ca|estudiar}}, {{ca|arribar}} and {{ca|descansar}}.'},
         {'type': 'p', 'text': 'One spelling detail: {{ca|començar}} has a {{ca|ç}} before {{ca|a}} and {{ca|o}} ({{ca|començo}}, {{ca|comença}}) but a plain {{ca|c}} before {{ca|e}} ({{ca|comences}}, {{ca|comencem}}).'},
         {'type': 'h3', 'text': 'Telling the time'},
         {

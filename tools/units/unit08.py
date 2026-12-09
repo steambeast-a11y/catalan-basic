@@ -169,7 +169,7 @@ UNIT = {
     'pronunciation': {'blocks': [
         {
             'type': 'table', 'id': 'xtx', 'title': 'x and tx',
-            'intro': ['At the start of a word and between vowels, the letter {{ca|x}} sounds like English "sh". The letters {{ca|tx}} together sound like English "ch". At the end of a word {{ca|x}} is also "sh", as in {{ca|peix}}. In a few learned words, such as {{ca|taxi}}, {{ca|x}} is pronounced like {{ca|ks}}.'],
+            'intro': ['At the start of a word and between vowels in native words, the letter {{ca|x}} sounds like English "sh". The letters {{ca|tx}} together sound like English "ch". At the end of a word {{ca|x}} is also "sh", as in {{ca|peix}}. In some learned words, such as {{ca|taxi}} and {{ca|examen}}, {{ca|x}} is pronounced like {{ca|ks}} or {{ca|gz}}.'],
             'prompt': 'Click a row to hear that word, or play them all:',
             'audioLabel': 'x and tx in example words, spoken',
             'caption': 'x and tx', 'columns': ['Sound', 'Word', 'Meaning'],
@@ -181,7 +181,7 @@ UNIT = {
         },
         {
             'type': 'list', 'id': 'ig', 'title': 'The ending -ig',
-            'intro': ['At the end of a word, {{ca|ig}} after a vowel sounds like {{ca|tx}}, that is "ch". You already met this in the surname {{ca|Puig}}. You will need it for {{ca|mig}} (half), as in {{ca|mig quilo}}. Its feminine form is {{ca|mitja}}.'],
+            'intro': ['At the end of a word, the ending {{ca|ig}} sounds like {{ca|tx}}, that is "ch". You already met this in the surname {{ca|Puig}}. You will need it for {{ca|mig}} (half), as in {{ca|mig quilo}}. Its feminine form is {{ca|mitja}}.'],
             'prompt': 'Click a word to hear it, or play them all:',
             'audioLabel': 'Words ending in -ig, spoken',
             'items': [

@@ -25,7 +25,7 @@ DIALOGUES = {
         ('Alba', "Puc pagar amb targeta?"),
         ('Jordi', "Sí. Primer has de triar «T-casual» a la pantalla."),
         ('Alba', "Ja està! Quina línia agafo?"),
-        ('Jordi', "La línia 4, la groga. Jo també vaig a Poblenou. Anem junts!"),
+        ('Jordi', "La línia 4, la groga. Jo també vaig al Poblenou. Anem junts!"),
     ],
     'd3': [
         ('Marta', "Jordi, Alba, què feu dissabte?"),
@@ -234,7 +234,7 @@ UNIT = {
             ],
             'langCols': [0, 2], 'boldCols': [2],
         },
-        {'type': 'p', 'text': 'Before a place, {{ca|a}} joins with {{ca|el}}: {{ca|a}} + {{ca|el}} becomes {{ca|al}}, as in {{ca|Vaig al metro.}} With {{ca|la}} and {{ca|l\'}} nothing changes: {{ca|Anem a la platja.}} {{ca|Vaig a l\'estació.}} Before the name of a city there is no article: {{ca|Vaig a Poblenou.}} To say how you travel, use {{ca|amb}} ({{ca|amb el metro}}, {{ca|amb bici}}) or {{ca|a peu}} for on foot.'},
+        {'type': 'p', 'text': 'Before a place, {{ca|a}} joins with {{ca|el}}: {{ca|a}} + {{ca|el}} becomes {{ca|al}}, as in {{ca|Vaig al metro.}} With {{ca|la}} and {{ca|l\'}} nothing changes: {{ca|Anem a la platja.}} {{ca|Vaig a l\'estació.}} Before the name of a town or city there is usually no article: {{ca|Vaig a Girona.}} Some names keep the article, such as the neighbourhood {{ca|el Poblenou}}: {{ca|Vaig al Poblenou.}} To say how you travel, use {{ca|amb}} ({{ca|amb el metro}}, {{ca|amb bici}}) or {{ca|a peu}} for on foot.'},
         {'type': 'h3', 'text': 'fer (to do, to make) and poder (can)'},
         {'type': 'p', 'text': 'Two more irregular verbs you need every day. {{ca|Fer}} asks and says what people do: {{ca|Què feu dissabte?}} {{ca|Poder}} is followed by an infinitive and means "can" or "to be able to": {{ca|Puc pagar amb targeta?}} {{ca|Podem anar amb bici.}}'},
         {
@@ -254,7 +254,7 @@ UNIT = {
                 ['fins a', 'as far as, until', 'Tot recte fins a la plaça.'],
                 ['cap a', 'towards', 'Vaig cap a l\'estació.'],
                 ['pel, per la', 'along, through, by way of', 'Gira pel segon carrer.'],
-                ['de ... a ...', 'from ... to ...', 'De Gràcia a Poblenou.'],
+                ['de ... a ...', 'from ... to ...', 'De Gràcia al Poblenou.'],
                 ['amb', 'by (transport)', 'Vaig amb el metro.'],
             ],
             'langCols': [0, 2],

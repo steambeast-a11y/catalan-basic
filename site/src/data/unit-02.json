@@ -313,7 +313,7 @@
         "id": "names",
         "title": "Say the names",
         "intro": [
-          "The letters {{ca|j}} and {{ca|g}} before {{ca|e}} or {{ca|i}} sound like the {{ca|s}} in English \"measure\": {{ca|Jordi}}, {{ca|Girona}}. Listen to the names of the team and their families, then say them aloud."
+          "The letter {{ca|j}}, and the letter {{ca|g}} before {{ca|e}} or {{ca|i}}, sound like the {{ca|s}} in English \"measure\": {{ca|Jordi}}, {{ca|Girona}}. Listen to the names of the team and their families, then say them aloud."
         ],
         "prompt": "Click a name to hear it, or play them all:",
         "audioLabel": "Names from the unit, spoken",
@@ -465,7 +465,7 @@
       },
       {
         "type": "p",
-        "text": "To make a plural, add {{ca|-s}} to most nouns ({{ca|germà}} becomes {{ca|germans}}). A feminine noun that ends in {{ca|-a}} changes it to {{ca|-es}} ({{ca|germana}} becomes {{ca|germanes}}). The articles become {{ca|els}} and {{ca|les}}: {{ca|els germans}}, {{ca|les germanes}}."
+        "text": "To make a plural, add {{ca|-s}} to most nouns ({{ca|llibre}} becomes {{ca|llibres}}). A few change more: {{ca|germà}} becomes {{ca|germans}}. A feminine noun that ends in {{ca|-a}} changes it to {{ca|-es}} ({{ca|germana}} becomes {{ca|germanes}}). The articles become {{ca|els}} and {{ca|les}}: {{ca|els germans}}, {{ca|les germanes}}."
       },
       {
         "type": "h3",

@@ -200,7 +200,7 @@
     {
       "ca": "les sabates",
       "en": "the shoes",
-      "example": "Les sabates són mullades.",
+      "example": "Les sabates estan mullades.",
       "audio": "unit11-v18.mp3"
     }
   ],
@@ -438,7 +438,7 @@
         "items": [
           [
             "Felicitats",
-            "stress on the second syllable: fe-li-ci-TATS",
+            "stress on the last syllable: fe-li-ci-TATS",
             0,
             1.61
           ],
@@ -468,7 +468,7 @@
           ],
           [
             "Bona Festa Major",
-            "stress the last word: MA-jor",
+            "stress the last word: ma-JOR",
             9.08,
             11.05
           ]
@@ -604,7 +604,7 @@
       },
       {
         "type": "p",
-        "text": "{{ca|fa}} plus a time means \"ago\", and it can go at the start or at the end: {{ca|Fa dos dies vam anar a la platja.}} or {{ca|Vam anar a la platja fa dos dies.}} A day of the week has no article: {{ca|dissabte}}, {{ca|diumenge}}."
+        "text": "{{ca|fa}} plus a time means \"ago\", and it can go at the start or at the end: {{ca|Fa dos dies vam anar a la platja.}} or {{ca|Vam anar a la platja fa dos dies.}} In time expressions like these, a day of the week has no article: {{ca|dissabte}}, {{ca|diumenge}}."
       },
       {
         "type": "h3",

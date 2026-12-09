@@ -293,7 +293,7 @@
         "id": "clusters",
         "title": "Consonant clusters",
         "intro": [
-          "Catalan words often have two or three consonants in a row. Say each one smoothly, without adding a vowel between them. The {{ca|r}} after another consonant is a quick tap: {{ca|tres}}, {{ca|croqueta}}. Catalan words never start with {{ca|s}} plus a consonant, so a vowel goes in front: {{ca|estudi}}, not \"studi\"."
+          "Catalan words often have two or three consonants in a row. Say each one smoothly, without adding a vowel between them. The {{ca|r}} after another consonant is a quick tap: {{ca|tres}}, {{ca|croqueta}}. Native Catalan words do not start with {{ca|s}} plus a consonant, so a vowel goes in front: {{ca|estudi}}, not \"studi\"."
         ],
         "prompt": "Click a row to hear that word, or play them all:",
         "audioLabel": "Consonant clusters in example words, spoken",
@@ -509,7 +509,7 @@
       },
       {
         "type": "p",
-        "text": "Two irregular verbs do most of the work in a bar. Use {{ca|voler}} (to want) to order and {{ca|poder}} (can, may) to ask permission. You met {{ca|poder}} in Unit 6; here it is together with {{ca|voler}}. Both are followed by a noun or by an infinitive, the {{ca|-ar}}, {{ca|-er}} or {{ca|-ir}} form of a verb that does not change."
+        "text": "Two irregular verbs do most of the work in a bar. Use {{ca|voler}} (to want) to order and {{ca|poder}} (can, may) to ask permission. You met {{ca|poder}} in Unit 6; here it is together with {{ca|voler}}. {{ca|voler}} can be followed by a noun or by an infinitive; {{ca|poder}} is followed by an infinitive, the {{ca|-ar}}, {{ca|-er}}, {{ca|-re}} or {{ca|-ir}} form of a verb that does not change."
       },
       {
         "type": "grammar-table",
