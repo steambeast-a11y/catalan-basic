@@ -189,7 +189,7 @@ UNIT = {
                 ['maig', 'May: sounds like mahtch'],
                 ['puig', 'hill, and Alba\'s surname: sounds like pootch'],
                 ['passeig', 'walk, avenue: pa-SETCH'],
-                ['vaig', 'I go: sounds like vahtch'],
+                ['vaig', 'I go: sounds like batch (v is b)'],
             ],
             'say': ['mig', 'maig', 'puig', 'passeig', 'vaig'],
         },

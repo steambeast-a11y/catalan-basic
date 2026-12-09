@@ -146,7 +146,7 @@ Unit 1 and Unit 2 notes are in the chat history; their lists are short and are i
 ## From the machine audit of 2026-12-09 (see docs/catalan-audit-2026-12-09.md)
 
 Applied already: al Poblenou (units 4 and 6), the confirmed errors and the likely fixes. Still open for the native reviewer:
-- v is pronounced /b/ in Barcelona speech (letter name ve in Unit 1, vaig "vahtch" in Unit 8). The course teaches v; decide the stance and say it on the page.
+- DECIDED (by the course owner): v is pronounced /b/, as in Barcelona. Unit 1 now says so (letter names ve /ˈbe/ and ve doble /ˈbe ˈdobːlə/, audio regenerated), Unit 8 says vaig sounds like "batch". Please check the Unit 1 sentence that people say "be alta" for b and "ve baixa" for v, and that the letter-name audio sounds right.
 - Unit 1 letter names: E /ˈe/ or /ˈɛ/, O /ˈɔ/ or /ˈo/, R erra /ˈɛrə/ or /ˈerə/.
 - Unit 5: Poblenou "pu-ble-NOU": does the first o reduce to u or keep secondary stress?
 - Unit 3: menjador glossed "living room, dining room" (sala d'estar is the other word).

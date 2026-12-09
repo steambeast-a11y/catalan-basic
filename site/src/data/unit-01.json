@@ -205,7 +205,7 @@
         "id": "alphabet",
         "title": "The alphabet",
         "intro": [
-          "Listen and repeat. Notice that {{ca|h}} is silent in {{ca|hola}}."
+          "Listen and repeat. Notice that {{ca|h}} is silent in {{ca|hola}}. Also notice that {{ca|v}} sounds exactly like {{ca|b}}, as in Barcelona: there is no English \"v\" sound in Catalan. {{ca|Barcelona}} and {{ca|va}} both start with the same sound. To tell the letters apart, people say {{ca|be alta}} for b and {{ca|ve baixa}} for v."
         ],
         "prompt": "Click a letter to hear it, or play the whole alphabet:",
         "audio": "unit01-alphabet.mp3",
@@ -363,35 +363,35 @@
             "V",
             "ve",
             19.89,
-            20.39,
-            "/ˈve/"
+            20.38,
+            "/ˈbe/"
           ],
           [
             "W",
             "ve doble",
-            20.82,
-            21.93,
-            "/ˈve ˈdobːlə/"
+            20.81,
+            21.9,
+            "/ˈbe ˈdobːlə/"
           ],
           [
             "X",
             "ics",
-            22.36,
-            23.06,
+            22.33,
+            23.04,
             "/ˈiks/"
           ],
           [
             "Y",
             "i grega",
-            23.49,
-            24.37,
+            23.47,
+            24.35,
             "/ˈi ˈɡɾeɡə/"
           ],
           [
             "Z",
             "zeta",
-            24.8,
-            25.87,
+            24.78,
+            25.85,
             "/ˈzɛtə/"
           ]
         ]
