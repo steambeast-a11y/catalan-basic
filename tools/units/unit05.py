@@ -54,7 +54,7 @@ UNIT = {
         'Know when to use vostè instead of tu',
     ],
     'minutes': {'dialogues': 15, 'vocabulary': 10, 'pronunciation': 8, 'grammar': 12, 'exercises': 12, 'culture': 3},
-    'story': "Alba's first big client is Tèxtils Roca. She phones their office to change a meeting time, then Jordi calls her about the new date and the email she has to write. Back at the studio, Marta helps her with the Catalan for an email attachment. Some chunks are new in the dialogues (Hi és?, Vol deixar un missatge?, Pots repetir?, Sí, és clar, per a): copy them for now.",
+    'story': "Alba's first big client is Tèxtils Roca. She phones their office to change a meeting time, then Jordi calls her about the new date and the email she has to write. Back at the studio, Marta helps her with the Catalan for an email attachment. Some chunks are new in the dialogues (Hi és?, Vol deixar un missatge?, Pots repetir?, Sí, és clar, per a): learn them as set phrases (explained later).",
     'dialogues': [
         {
             'id': 'd1', 'title': 'Una trucada formal',
@@ -124,7 +124,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Phrases for when you do not catch something, or need a word. Click a phrase to hear it. {{ca|Pots}} and {{ca|Vull}} come from verbs you will meet in Units 6 and 7, so copy them for now.'],
+            'intro': ['Phrases for when you do not catch something, or need a word. Click a phrase to hear it. {{ca|Pots}} and {{ca|Vull}} come from verbs you will meet in Units 6 and 7, so learn them as set phrases (explained later).'],
             'items': [
                 {'ca': 'Pots repetir, si us plau?', 'en': 'Can you repeat, please?'},
                 {'ca': 'Més a poc a poc, si us plau.', 'en': 'More slowly, please.'},
@@ -275,7 +275,7 @@ UNIT = {
             ],
             'langCols': [0, 1],
         },
-        {'type': 'p', 'text': 'Notice also {{ca|Perdoni}} and {{ca|Digui}}, the formal commands that match {{ca|vostè}}. Just copy them for now.'},
+        {'type': 'p', 'text': 'Notice also {{ca|Perdoni}} and {{ca|Digui}}, the formal commands that match {{ca|vostè}}. Learn them as set phrases for now.'},
     ]},
     'exercises': [
         {'id': 'e1', 'type': 'choice', 'prompt': 'Choose the correct form: Jo ___ molts correus. (rebre)', 'options': ['reb', 'rebo', 'rebs'], 'answer': 1, 'explain': 'Jo rebo: I receive. The jo form ends in -o.'},

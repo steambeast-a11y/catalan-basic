@@ -174,7 +174,7 @@ UNIT = {
         },
         {'type': 'p', 'text': "Before a vowel or {{ca|h}}, {{ca|em}} and {{ca|et}} lose their vowel and take an apostrophe: {{ca|m'apunto}}, {{ca|t'apuntes}}, {{ca|m'entreno}}. The rest of the verb is the ordinary present you already know."},
         {'type': 'h3', 'text': 'First look: em, et, li'},
-        {'type': 'p', 'text': "The same little words also work as indirect-object pronouns, meaning 'to me', 'to you', 'to him or her'. You will see them in {{ca|m'agrada nedar}} (swimming is pleasing to me, so: I like swimming), {{ca|què t'agrada?}} and {{ca|em sap greu}} (it is sad to me, so: I'm sorry). For now, copy these as whole phrases. With a plural thing, the verb becomes {{ca|agraden}}: {{ca|M'agraden els esports.}} To stress the person, add {{ca|a mi}} or {{ca|a tu}}: {{ca|A mi m'agrada el futbol.}}"},
+        {'type': 'p', 'text': "The same little words also work as indirect-object pronouns, meaning 'to me', 'to you', 'to him or her'. You will see them in {{ca|m'agrada nedar}} (swimming is pleasing to me, so: I like swimming), {{ca|què t'agrada?}} and {{ca|em sap greu}} (it is sad to me, so: I'm sorry). Learn these as whole phrases. With a plural thing, the verb becomes {{ca|agraden}}: {{ca|M'agraden els esports.}} To stress the person, add {{ca|a mi}} or {{ca|a tu}}: {{ca|A mi m'agrada el futbol.}}"},
         {
             'type': 'grammar-table', 'caption': 'Indirect-object pronouns', 'columns': ['Pronoun', 'Meaning', 'Example'],
             'rows': [

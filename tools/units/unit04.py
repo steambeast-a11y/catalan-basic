@@ -55,7 +55,7 @@ UNIT = {
     'dialogues': [
         {
             'id': 'd1', 'title': "A quina hora comences?",
-            'setting': 'Alba and Jordi compare their working hours at the coffee machine. Copy Que bé! (How nice!) for now.',
+            'setting': 'Alba and Jordi compare their working hours at the coffee machine. Learn Que bé! (How nice!) as a set phrase.',
             'translations': [
                 "Alba, what time do you start work?",
                 "I start at nine. And you?",
@@ -70,7 +70,7 @@ UNIT = {
         },
         {
             'id': 'd2', 'title': 'El menú del dia',
-            'setting': 'At two o\'clock Marta takes Alba to lunch. Copy fins a (until), Tinc gana (I am hungry) and Anem! (Let\'s go!) for now.',
+            'setting': 'At two o\'clock Marta takes Alba to lunch. Learn fins a (until), Tinc gana (I am hungry) and Anem! (Let\'s go!) as set phrases.',
             'translations': [
                 "Alba, it's two o'clock. Shall we have lunch?",
                 "Yes! Where do we eat?",
@@ -121,7 +121,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Phrases for keeping a conversation going: holding your turn, correcting yourself, explaining and asking for a slower pace. Click a phrase to hear it. {{ca|vull dir}} (I mean) and {{ca|vols dir}} (you mean) come from a verb you will learn later, so just copy them for now.'],
+            'intro': ['Phrases for keeping a conversation going: holding your turn, correcting yourself, explaining and asking for a slower pace. Click a phrase to hear it. {{ca|vull dir}} (I mean) and {{ca|vols dir}} (you mean) come from a verb you will learn later, so learn them as set phrases (explained later).'],
             'items': [
                 {'ca': 'Un moment, si us plau.', 'en': 'Just a moment, please. (holding your turn)'},
                 {'ca': 'Perdó, vull dir a les deu.', 'en': 'Sorry, I mean at ten. (correcting yourself)'},

@@ -110,7 +110,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Questions you will use all the time. Click a phrase to hear it. {{ca|De què treballes?}} uses a verb you will learn in Unit 4, so just copy it for now.'],
+            'intro': ['Questions you will use all the time. Click a phrase to hear it. {{ca|De què treballes?}} uses a verb you will learn in Unit 4, so learn it as a set phrase (explained later).'],
             'items': [
                 {'ca': 'Com et dius?', 'en': "What's your name?"},
                 {'ca': 'Em dic Alba.', 'en': 'My name is Alba.'},

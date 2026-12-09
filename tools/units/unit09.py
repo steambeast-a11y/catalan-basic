@@ -125,7 +125,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Phrases for understanding and being understood. Click a phrase to hear it. In Dialogue 1, {{ca|prefereixo}} (I prefer) is a verb you will meet later, so just copy it for now. {{ca|Tens set?}} (Are you thirsty?) and {{ca|d\'hora}} (early) are also chunks to copy.'],
+            'intro': ['Phrases for understanding and being understood. Click a phrase to hear it. In Dialogue 1, {{ca|prefereixo}} (I prefer) is a verb you will meet later, so learn it as a set phrase (explained later). {{ca|Tens set?}} (Are you thirsty?) and {{ca|d\'hora}} (early) are also chunks to copy.'],
             'items': [
                 {'ca': 'Què vol dir llúpol?', 'en': 'What does llúpol mean?'},
                 {'ca': 'Vol dir hops.', 'en': 'It means hops.'},

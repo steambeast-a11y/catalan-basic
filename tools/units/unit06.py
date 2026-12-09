@@ -127,7 +127,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Use these to ask for help and to keep a conversation going when you are lost. Click a phrase to hear it. Copy for now: {{ca|perdona}} (excuse me), {{ca|gira}} (turn), {{ca|tampoc}} (neither, not either), {{ca|doncs}} (so, then) and {{ca|vull dir}} (I mean). They appear in the dialogues and phrases, and you will study the grammar behind them later.'],
+            'intro': ['Use these to ask for help and to keep a conversation going when you are lost. Click a phrase to hear it. Learn as set phrases (explained later): {{ca|perdona}} (excuse me), {{ca|gira}} (turn), {{ca|tampoc}} (neither, not either), {{ca|doncs}} (so, then) and {{ca|vull dir}} (I mean). They appear in the dialogues and phrases, and you will study the grammar behind them later.'],
             'items': [
                 {'ca': 'Perdona, em pots ajudar?', 'en': 'Excuse me, can you help me?'},
                 {'ca': "Com puc anar a l'estació?", 'en': 'How can I get to the station?'},

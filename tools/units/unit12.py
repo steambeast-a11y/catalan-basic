@@ -119,7 +119,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Five tools for when a conversation gets difficult: asking for repetition, paraphrasing and correcting yourself. Click a phrase to hear it. The title question {{ca|Com ha anat?}} (How has it gone?) is a set phrase in the past: copy it for now.'],
+            'intro': ['Five tools for when a conversation gets difficult: asking for repetition, paraphrasing and correcting yourself. Click a phrase to hear it. The title question {{ca|Com ha anat?}} (How has it gone?) is a set phrase in the past: learn it as a set phrase for now.'],
             'items': [
                 {'ca': 'Pots repetir, si us plau?', 'en': 'Can you repeat that, please?'},
                 {'ca': 'Més a poc a poc, si us plau.', 'en': 'More slowly, please.'},

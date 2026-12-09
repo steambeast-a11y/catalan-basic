@@ -49,7 +49,7 @@ UNIT = {
         'Make a story sound natural with the right sentence intonation',
     ],
     'minutes': {'dialogues': 15, 'vocabulary': 10, 'pronunciation': 8, 'grammar': 12, 'exercises': 12, 'culture': 3},
-    'story': "Alba's first big presentation goes well and her colleagues congratulate her. On Monday she tells Jordi about the weekend at the Festa Major de Gràcia, and a rainy morning ends with a borrowed jumper. In these dialogues you will meet the past tense in use. Some forms, like 'Hem de celebrar-ho' and 'El vols?', are only there to sound natural, so just copy them for now.",
+    'story': "Alba's first big presentation goes well and her colleagues congratulate her. On Monday she tells Jordi about the weekend at the Festa Major de Gràcia, and a rainy morning ends with a borrowed jumper. In these dialogues you will meet the past tense in use. Some forms, like 'Hem de celebrar-ho' and 'El vols?', are only there to sound natural, so learn them as set phrases (explained later).",
     'dialogues': [
         {
             'id': 'd1', 'title': 'Enhorabona!',
@@ -129,7 +129,7 @@ UNIT = {
         },
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Phrases for telling a story. Click a phrase to hear it. {{ca|Deixa\'m acabar}} contains small words you will meet later, so just copy it for now.'],
+            'intro': ['Phrases for telling a story. Click a phrase to hear it. {{ca|Deixa\'m acabar}} contains small words you will meet later, so learn it as a set phrase (explained later).'],
             'items': [
                 {'ca': 'I després, què va passar?', 'en': 'And then, what happened?'},
                 {'ca': "Un moment, deixa'm acabar!", 'en': 'One moment, let me finish! (keeping your turn)'},

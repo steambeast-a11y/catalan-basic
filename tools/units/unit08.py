@@ -59,7 +59,7 @@ UNIT = {
     'dialogues': [
         {
             'id': 'd1', 'title': 'Un sopar dissabte',
-            'setting': 'At the studio, Alba plans a dinner for Saturday and the three colleagues decide who brings what. Copy for now: {{ca|Jo porto}} (I bring), {{ca|tenen}} (they have) and {{ca|vull fer}} (I want to make). You will meet the verbs properly in Units 4 and 7.',
+            'setting': 'At the studio, Alba plans a dinner for Saturday and the three colleagues decide who brings what. Learn as set phrases (explained later): {{ca|Jo porto}} (I bring), {{ca|tenen}} (they have) and {{ca|vull fer}} (I want to make). You will meet the verbs properly in Units 4 and 7.',
             'translations': [
                 "On Saturday I want to have a dinner at my place.",
                 "Good idea! What do you want to prepare?",
@@ -74,7 +74,7 @@ UNIT = {
         },
         {
             'id': 'd2', 'title': 'A la parada de fruita',
-            'setting': "On Saturday morning Marta helps at her family's fruit stall and Alba is the customer. Copy for now: {{ca|Aquí tens}} (here you are) and {{ca|si us plau}} (please).",
+            'setting': "On Saturday morning Marta helps at her family's fruit stall and Alba is the customer. Learn as set phrases (explained later): {{ca|Aquí tens}} (here you are) and {{ca|si us plau}} (please).",
             'translations': [
                 "Good morning! What would you like?",
                 "Good morning! I want half a kilo of tomatoes, please.",
@@ -90,7 +90,7 @@ UNIT = {
         },
         {
             'id': 'd3', 'title': 'La parada de roba',
-            'setting': "Jordi is minding his cousin's clothes stall for ten minutes. Alba and Marta stop to look. Copy for now: {{ca|per a mi}} (for me) and {{ca|la vull}} (I want it).",
+            'setting': "Jordi is minding his cousin's clothes stall for ten minutes. Alba and Marta stop to look. Learn as set phrases (explained later): {{ca|per a mi}} (for me) and {{ca|la vull}} (I want it).",
             'translations': [
                 "Jordi, how much is this jacket?",
                 "A hundred and twenty euros.",
@@ -223,7 +223,7 @@ UNIT = {
             'langCols': [0, 1],
         },
         {'type': 'p', 'text': 'Words for parts come from the numerals. {{ca|mig}} is "half" before a masculine word ({{ca|mig quilo}}), and {{ca|mitja}} before a feminine word ({{ca|mitja ampolla}}). A quarter is {{ca|un quart}}, a third is {{ca|un terç}}: {{ca|un quart de quilo}}. Three quarters is {{ca|tres quarts}}.'},
-        {'type': 'p', 'text': 'When you buy things you can also just say the number: {{ca|Vull un enciam.}} {{ca|Vull sis ous.}} To be polite, add {{ca|si us plau}}. A more polite way to say "I would like" is {{ca|voldria}}: copy it for now.'},
+        {'type': 'p', 'text': 'When you buy things you can also just say the number: {{ca|Vull un enciam.}} {{ca|Vull sis ous.}} To be polite, add {{ca|si us plau}}. A more polite way to say "I would like" is {{ca|voldria}}: learn it as a set phrase for now.'},
         {'type': 'h3', 'text': 'Adverbs of quantity'},
         {'type': 'p', 'text': 'These words say how much or how little. Before an adjective or a verb they never change: {{ca|La jaqueta és massa cara.}} Before a noun, {{ca|molt}} and {{ca|poc}} agree with it like an adjective, while {{ca|massa}}, {{ca|prou}}, {{ca|més}} and {{ca|menys}} stay the same.'},
         {

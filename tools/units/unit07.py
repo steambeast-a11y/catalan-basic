@@ -132,7 +132,7 @@ UNIT = {
         },
         {
             'type': 'phrases', 'title': 'Ordering, offering and permission',
-            'intro': ['Short sentences for the bar. Copy them as they are, then change the drink or the tapa. In the dialogues, {{ca|Per a mi}} (for me), {{ca|Llavors}} (then) and {{ca|Vaja!}} (oh dear!) are chunks to copy for now.'],
+            'intro': ['Short sentences for the bar. Copy them as they are, then change the drink or the tapa. In the dialogues, {{ca|Per a mi}} (for me), {{ca|Llavors}} (then) and {{ca|Vaja!}} (oh dear!) are set phrases to learn as they are.'],
             'items': [
                 {'ca': 'Vull un suc, si us plau.', 'en': 'I want a juice, please.'},
                 {'ca': 'Què voleu?', 'en': 'What do you want? (to several people)'},

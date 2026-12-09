@@ -70,7 +70,7 @@ UNIT = {
     'dialogues': [
         {
             'id': 'd1', 'title': 'On vius?',
-            'setting': 'Alba asks Jordi about his neighbourhood on the way back from lunch. Copy for now: {{ca|vius}} and {{ca|visc}} (from viure, to live) and {{ca|busco}} (I am looking for).',
+            'setting': 'Alba asks Jordi about his neighbourhood on the way back from lunch. Learn as set phrases (explained later): {{ca|vius}} and {{ca|visc}} (from viure, to live) and {{ca|busco}} (I am looking for).',
             'translations': [
                 "Jordi, where do you live?",
                 "I live in Gràcia, on Verdi Street.",
@@ -84,7 +84,7 @@ UNIT = {
         },
         {
             'id': 'd2', 'title': 'Aquest és el pis',
-            'setting': "Marta shows Alba a flat that is free in Gràcia. Copy for now: {{ca|Quin pis tan bonic!}} (What a pretty flat!).",
+            'setting': "Marta shows Alba a flat that is free in Gràcia. Learn as set phrases (explained later): {{ca|Quin pis tan bonic!}} (What a pretty flat!).",
             'translations': [
                 "This is the flat. There are two bedrooms, a kitchen and a living room.",
                 "Is there a bathroom?",
@@ -99,7 +99,7 @@ UNIT = {
         },
         {
             'id': 'd3', 'title': "L'adreça",
-            'setting': "A few days later, Alba has found a flat. Copy for now: {{ca|Quina sort!}} (Lucky you! / What luck!) and {{ca|per aquí}} (around here).",
+            'setting': "A few days later, Alba has found a flat. Learn as set phrases (explained later): {{ca|Quina sort!}} (Lucky you! / What luck!) and {{ca|per aquí}} (around here).",
             'translations': [
                 "Alba, do you have a flat yet?",
                 "Yes! Now I live in Gràcia, on Torrijos Street.",
@@ -136,7 +136,7 @@ UNIT = {
     'vocabularyExtras': [
         {
             'type': 'phrases', 'title': 'Conversation tools',
-            'intro': ['Useful when you are looking at flats and the other person talks too fast. Click a phrase to hear it. {{ca|Pots repetir?}} uses {{ca|pots}} from the verb {{ca|poder}} (Unit 6), so just copy it for now.'],
+            'intro': ['Useful when you are looking at flats and the other person talks too fast. Click a phrase to hear it. {{ca|Pots repetir?}} uses {{ca|pots}} from the verb {{ca|poder}} (Unit 6), so learn it as a set phrase (explained later).'],
             'items': [
                 {'ca': 'Pots repetir, si us plau?', 'en': 'Can you repeat that, please?'},
                 {'ca': 'Més a poc a poc, si us plau.', 'en': 'More slowly, please.'},
