@@ -47,3 +47,16 @@ test('sections panel open: no horizontal overflow at 320px and every link reacha
   expect(r.bottom).toBeLessThanOrEqual(vh);
   expect(r.top).toBeGreaterThanOrEqual(0);
 });
+
+// Back-to-top button visible.
+for (const scheme of ['light', 'dark'] as const) {
+  test(`axe with the back-to-top button showing (${scheme})`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme });
+    await page.goto('unit-01/');
+    // Scroll past one screen, to the Culture section (no form controls under the sticky bar there).
+    await page.evaluate(() => window.scrollTo(0, Math.max(window.innerHeight + 50, (document.getElementById('culture') as HTMLElement).offsetTop - 100)));
+    await expect(page.getByRole('button', { name: 'Back to top' })).toBeVisible();
+    const res = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
+    expect(res.violations.map((v) => `${v.id}: ${v.nodes[0].target}`)).toEqual([]);
+  });
+}

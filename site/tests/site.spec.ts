@@ -657,3 +657,39 @@ test('the Sections button shows the section being read', async ({ page }) => {
   await goSection(page, 'Exercises');
   await expect(btn).toHaveText('Sections · Exercises');
 });
+
+// Floating back-to-top button
+for (const path of ['', 'unit-01/']) {
+  test(`back to top button appears after scrolling and returns to the top: /${path}`, async ({ page }) => {
+    await open(page, path);
+    const btn = page.getByRole('button', { name: 'Back to top' });
+    await expect(btn).toBeHidden();
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await expect(btn).toBeVisible();
+    const box = (await btn.boundingBox())!;
+    expect(box.width).toBeGreaterThanOrEqual(44);
+    expect(box.height).toBeGreaterThanOrEqual(44);
+    await btn.click();
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
+    await expect(btn).toBeHidden();
+    await expect(page.locator('a.brand')).toBeFocused(); // focus must not be lost when the button hides
+  });
+}
+
+test('back to top button works from the keyboard', async ({ page }) => {
+  await open(page);
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  const btn = page.getByRole('button', { name: 'Back to top' });
+  await expect(btn).toBeVisible();
+  await btn.focus();
+  await page.keyboard.press('Enter');
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
+});
+
+test('back to top button is not shown without JavaScript', async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false, baseURL: 'http://localhost:4322/catalan-basic/' });
+  const page = await ctx.newPage();
+  await page.goto('unit-01/');
+  await expect(page.locator('#to-top')).toBeHidden();
+  await ctx.close();
+});

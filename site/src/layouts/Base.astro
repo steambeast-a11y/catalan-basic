@@ -58,8 +58,12 @@ const path = Astro.url.pathname;
         </nav>
       </div>
     </footer>
+    <button type="button" id="to-top" class="to-top needs-js" hidden aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
     <script>
       import '../scripts/theme';
+      import '../scripts/totop';
     </script>
   </body>
 </html>
