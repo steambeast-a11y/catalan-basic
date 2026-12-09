@@ -1,11 +1,9 @@
-Suggested alt text (already in site/src/data/unit-02.json via tools/units/unit02.py):
-"A friendly office worker filling in a form at a desk beside a laptop, in a bright Barcelona design studio."
-Better once the image exists (edit imageAlt in tools/units/unit02.py, then run python3 tools/units/unit02.py):
-"Alba fills in a form at her desk while Marta points to a line and Jordi looks on with a coffee, in the bright Poblenou studio."
+Alt text (in tools/units/unit02.py or site/src/data/unit-02.json, culture.imageAlt):
+"Alba fills in a form at her desk while Marta points to a line and Jordi looks on with a coffee, in a bright Barcelona design studio."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
 Save the final file as:  site/public/images/unit-02-culture.webp
-The site picks it up on the next build.
+The site picks it up on the next build. It is also used on the homepage card for this unit (cropped to the middle two thirds).
 
 Convert with ffmpeg (a PNG that is about 3:1):
   ffmpeg -i input.png -vf "scale=1800:600:flags=lanczos" -c:v libwebp -quality 82 site/public/images/unit-02-culture.webp

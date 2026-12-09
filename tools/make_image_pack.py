@@ -82,6 +82,7 @@ Aim for: a calm, slightly artistic look, closer to a travel-magazine illustratio
 """
 
 SCENES = {
+    2: ("The same bright design studio in Poblenou, Barcelona, on a sunny morning, a day after Alba's first day. In the centre, Alba sits at a desk filling in a paper form with a pen, concentrating. Marta leans over beside her and points to a line on the form to help. Jordi stands a little behind them holding a coffee in a red mug, looking on. On the desk: the form, a laptop, a pen pot. The form shows only neat unreadable lines and boxes, no legible text. On a cork board behind: a small senyera postcard, a few sketches, and three small desk name tags reading Alba, Marta and Jordi in simple hand lettering. Large industrial windows with plane trees, exposed brick, plants, an espresso machine.",),
     1: ("A bright design studio in Poblenou, Barcelona, on a sunny morning, Alba's first day. In the middle, Alba (the newcomer) is greeted by Marta with the traditional two kisses on the cheek, a light, polite touch of cheeks. Jordi stands beside them, relaxed, offering his hand for a handshake. Large industrial windows show plane trees and a glimpse of the Torre Glòries tower. Exposed brick, a long shared desk with laptops and sketches, a coffee machine, plants. A small senyera (red and yellow stripes) postcard and a tiny hand-lettered note reading Hola! are pinned on a cork board, both small and in the background.",),
 }
 
@@ -113,7 +114,9 @@ def load(n):
     if f.exists():
         spec = importlib.util.spec_from_file_location(f'unit{n:02d}', f)
         m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-        return m.UNIT
+        u = m.UNIT
+        u.setdefault('imageScene', SCENES.get(n, ('',))[0])
+        return u
     import json  # units built before the authoring tools (Unit 1) only exist as site data; their scene is in SCENES
     u = json.loads((ROOT / f'site/src/data/unit-{n:02d}.json').read_text(encoding='utf-8'))
     u['imageScene'] = SCENES[n][0]
