@@ -173,7 +173,7 @@ UNIT = {
         {
             'type': 'table', 'id': 'reduced', 'title': 'Weak a and e',
             'intro': [
-                'In Central Catalan, the vowels {{ca|a}} and {{ca|e}} are only pronounced clearly when they carry the stress. When they are unstressed they become a short, weak sound, like the "a" in English "about" (written /ə/). This happens all the time, especially at the end of words: {{ca|casa}} sounds like "CA-zuh", not "CA-za".',
+                'In Central Catalan, the vowels {{ca|a}} and {{ca|e}} are only pronounced clearly when they carry the stress. When they are unstressed they become a short, weak sound, like the "a" in English "about" (written /ə/). This happens all the time, especially at the end of words: {{ca|casa}} sounds like "CA-zuh", not "CA-za". Standard Central Catalan, which this course teaches, uses this weak sound: {{ca|Barcelona}} is /bəɾsəˈlonə/. Many people in the city itself say a plain {{ca|a}} instead, as in Spanish, so you may hear "bar-sa-LO-na". Both are understood; copy the weak sound for now.',
                 'Listen for the stressed syllable, then let the other {{ca|a}} and {{ca|e}} sounds relax.',
             ],
             'prompt': 'Click a row to hear that word, or play them all:',
