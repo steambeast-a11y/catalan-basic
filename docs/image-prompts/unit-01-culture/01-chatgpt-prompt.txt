@@ -1,20 +1,31 @@
-Create a wide panoramic illustration for the "Culture" section of an adult Catalan language course website. Unit 1 is about greetings in Barcelona.
+Create a wide panoramic illustration for the "Culture" section of an adult Catalan language course website. Unit 1 is "Hola! First day at the studio".
 
 SCENE
-A bright, welcoming design studio in Poblenou, Barcelona, on a sunny morning. In the middle of the picture, a newcomer (a woman in her late 20s with shoulder-length dark hair, casual smart clothes) is being welcomed by two colleagues: a woman in her 30s greeting her with the traditional two kisses on the cheek, and a man in his 30s with a beard standing beside them, smiling and about to shake her hand. Their body language is warm and relaxed.
-Background: large industrial-style windows with a glimpse of a Poblenou street and plane trees, exposed brick, a long shared desk with laptops, a coffee machine, plants, sketches and posters pinned on a wall. Include one or two quiet Catalan touches: a small senyera (red and yellow stripes) postcard or pennant pinned on a board, and a tiny hand-lettered "Hola!" on a notice. Do not make the flag large.
+A bright design studio in Poblenou, Barcelona, on a sunny morning, Alba's first day. In the middle, Alba (the newcomer) is greeted by Marta with the traditional two kisses on the cheek, a light, polite touch of cheeks. Jordi stands beside them, relaxed, offering his hand for a handshake. Large industrial windows show plane trees and a glimpse of the Torre Glòries tower. Exposed brick, a long shared desk with laptops and sketches, a coffee machine, plants. A small senyera (red and yellow stripes) postcard and a tiny hand-lettered note reading Hola! are pinned on a cork board, both small and in the background.
 
-STYLE
-Modern flat editorial illustration with soft shading and clean shapes, friendly and slightly stylised (not photorealistic, no 3D render look). Warm, calm palette that matches the website:
-- warm off-white background tones (#fffdf8, #d9d2c8)
-- deep Catalan red as the main accent (#9a1c1c), used on clothing, a mug, a poster
-- muted gold (#8a6a00 / #e6c15a) for small highlights
-- dark warm charcoal (#1d1b1a) for outlines and shadows
-- soft sky blue only through the windows
-Gentle morning light. Slightly muted, not neon. Diverse, kind faces. Consistent character design that can be reused in later units (the three main characters are Alba the newcomer, Marta, and Jordi).
+CHARACTERS (only include those the scene names; keep their clothes and hair consistent)
+- Alba: the newcomer, late 20s, shoulder-length dark wavy hair, dark red jacket, a dark bag over one shoulder. Realistic adult face, calm and friendly.
+- Marta: early 30s, wavy brown hair in a loose bun, mustard-yellow shirt, small gold hoop earrings, a wristwatch. Realistic adult face, composed and warm.
+- Jordi: early 30s, short dark curly hair, short beard, dark open overshirt over a cream t-shirt. Realistic adult face, relaxed and good-humoured.
+
+STYLE (important: this is for adult learners, so keep it grown-up)
+A contemporary editorial or travel-magazine illustration painted in gouache or watercolour with fine ink linework and a little paper grain. Slightly artistic and painterly: visible brush texture, soft edges, natural light and shadow. Realistic proportions and realistic faces, quietly warm and observed.
+Faces and expressions must be natural and understated:
+- normal-sized eyes with a calm gaze (no huge, sparkling or round cartoon eyes);
+- small, closed-mouth or slight smiles, or a neutral attentive look (no wide grins, no open laughing mouths, no teeth-baring smiles);
+- no heavy blush circles, no exaggerated eyebrows, no exaggerated emotion of any kind.
+Do NOT make it cartoon, anime, Pixar, 3D, flat vector, clip-art or children's-book style.
+Palette: slightly muted, built on the website colours:
+- warm off-white tones (#fffdf8, #d9d2c8)
+- deep Catalan red as the main accent (#9a1c1c)
+- muted gold / mustard (#8a6a00 / #e6c15a)
+- dark warm charcoal (#1d1b1a) for lines and shadows
+- soft sky blue where sky or windows show
+Gentle natural light, not neon. Real places may be suggested but keep them generic and recognisable by feel, not by exact detail.
+(If you attach an earlier banner, use it only for the characters' clothes, hair and the composition. Ignore its cartoon rendering and repaint everything in the style described here.)
 
 COMPOSITION AND FORMAT
-- Wide 3:1 banner (target 1800 x 600 px). If you can only make 3:2 (1536 x 1024), compose it so the top 17% and bottom 17% can be cropped off without losing anything important.
-- Put the three people in the centre third. Keep the left and right thirds simpler (desks, windows, plants), because the banner is cropped differently on phones.
-- No text anywhere except the tiny "Hola!" notice. No logos. No watermark. No borders or frames.
-- People must have natural hands and faces. Do not show any real person's likeness.
+- Wide 3:1 banner (target 2172 x 724 px or 1800 x 600 px). If you can only make 3:2, compose so the top 17% and bottom 17% can be cropped off without losing anything important.
+- Put the main characters and the main action in the centre third. Keep the left and right thirds simpler, because the banner is cropped differently on phones and on the homepage card (which shows the middle two thirds).
+- IMPORTANT: no title, caption, heading, banner label or words like "Unit" or "Culture" anywhere in the picture (the website adds its own headings). No text at all except any tiny hand-lettered signs the scene names. No logos. No watermark. No borders or frames. No legible personal data.
+- Natural hands. Do not show any real person's likeness.
