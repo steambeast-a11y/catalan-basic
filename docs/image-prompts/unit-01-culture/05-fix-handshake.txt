@@ -1,0 +1,6 @@
+Fix for the Unit 1 image: the man must hold out his hand, not shake hands.
+Send this in the same ChatGPT conversation, attaching the image it just made:
+
+"Keep everything exactly the same (style, colours, faces, studio, the two women kissing on the cheek, the cork board). Change only the man on the right. He must stand a little apart and hold his right arm out with his open hand extended, palm sideways, as an offer to shake hands. His hand is alone in the air and does NOT touch or hold anyone's hand. Remove the handshake between him and the woman in the red jacket: her hands should be with the other woman (one resting on her arm, the other on her bag strap), not reaching toward him. Do not change anything else."
+
+If it still draws a handshake, add: "There is a visible gap of about 30 cm between his open hand and the nearest woman. Nobody is touching his hand."

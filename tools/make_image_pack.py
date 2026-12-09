@@ -81,9 +81,19 @@ If the people look too stiff, ask: "Give them relaxed natural body language, but
 Aim for: a calm, slightly artistic look, closer to a travel-magazine illustration than to an animated film.
 """
 
+FIXES = {
+    1: """Fix for the Unit 1 image: the man must hold out his hand, not shake hands.
+Send this in the same ChatGPT conversation, attaching the image it just made:
+
+"Keep everything exactly the same (style, colours, faces, studio, the two women kissing on the cheek, the cork board). Change only the man on the right. He must stand a little apart and hold his right arm out with his open hand extended, palm sideways, as an offer to shake hands. His hand is alone in the air and does NOT touch or hold anyone's hand. Remove the handshake between him and the woman in the red jacket: her hands should be with the other woman (one resting on her arm, the other on her bag strap), not reaching toward him. Do not change anything else."
+
+If it still draws a handshake, add: "There is a visible gap of about 30 cm between his open hand and the nearest woman. Nobody is touching his hand."
+""",
+}
+
 SCENES = {
     2: ("The same bright design studio in Poblenou, Barcelona, on a sunny morning, a day after Alba's first day. In the centre, Alba sits at a desk filling in a paper form with a pen, concentrating. Marta leans over beside her and points to a line on the form to help. Jordi stands a little behind them holding a coffee in a red mug, looking on. On the desk: the form, a laptop, a pen pot. The form shows only neat unreadable lines and boxes, no legible text. On a cork board behind: a small senyera postcard, a few sketches, and three small desk name tags reading Alba, Marta and Jordi in simple hand lettering. Large industrial windows with plane trees, exposed brick, plants, an espresso machine.",),
-    1: ("A bright design studio in Poblenou, Barcelona, on a sunny morning, Alba's first day. In the middle, Alba (the newcomer) is greeted by Marta with the traditional two kisses on the cheek, a light, polite touch of cheeks. Jordi stands beside them, relaxed, offering his hand for a handshake. Large industrial windows show plane trees and a glimpse of the Torre Glòries tower. Exposed brick, a long shared desk with laptops and sketches, a coffee machine, plants. A small senyera (red and yellow stripes) postcard and a tiny hand-lettered note reading Hola! are pinned on a cork board, both small and in the background.",),
+    1: ("A bright design studio in Poblenou, Barcelona, on a sunny morning, Alba's first day. In the middle, Alba (the newcomer) is greeted by Marta with the traditional two kisses on the cheek, a light, polite touch of cheeks. Alba's hands are free of Jordi: one rests lightly on Marta's arm. Jordi stands a step apart on the right, relaxed, with his right arm extended and his hand held open, palm sideways, waiting to be shaken. His hand is in the air and is NOT touching anyone's hand: nobody is shaking hands yet. He looks at Alba with a friendly, patient expression. Large industrial windows show plane trees and a glimpse of the Torre Glòries tower. Exposed brick, a long shared desk with laptops and sketches, a coffee machine, plants. A small senyera (red and yellow stripes) postcard and a tiny hand-lettered note reading Hola! are pinned on a cork board, both small and in the background.",),
 }
 
 
@@ -130,6 +140,7 @@ def pack(n):
     (d / '02-alt-text-and-placement.txt').write_text(PLACEMENT.format(nn=nn, alt=u['culture']['imageAlt']), encoding='utf-8')
     (d / '03-style-guide.txt').write_text(STYLE, encoding='utf-8')
     (d / '04-if-still-too-cartoony.txt').write_text(TWEAKS, encoding='utf-8')
+    if n in FIXES: (d / '05-fix-handshake.txt').write_text(FIXES[n], encoding='utf-8')
     (d / 'README.txt').write_text(README.format(n=n, nn=nn), encoding='utf-8')
     z = OUT / f'unit-{nn}-culture-image-prompt.zip'
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
