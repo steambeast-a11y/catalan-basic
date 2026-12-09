@@ -514,3 +514,15 @@ test('exercise progress is kept per unit: finishing one in unit 1 does not mark 
   await page.goto('unit-01/');
   await expect(page.locator('.exercise[data-id=e1] .feedback')).toContainText('Completed earlier');
 });
+
+test('page is 1120px wide at most and the homepage shows 3 units per row on wide screens', async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 0) < 1200, 'needs a wide viewport');
+  await open(page, '');
+  const wrap = await page.locator('main .wrap').evaluate((e) => e.getBoundingClientRect().width);
+  expect(wrap).toBeLessThanOrEqual(1120);
+  const tops = await page.locator('ol[aria-label="Course units"] > li').evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top)));
+  expect(tops.filter((t) => t === tops[0])).toHaveLength(3);
+  await page.setViewportSize({ width: 1600, height: 900 });
+  const w2 = await page.locator('header.site .wrap').evaluate((e) => e.getBoundingClientRect().width);
+  expect(w2).toBe(1120);
+});
