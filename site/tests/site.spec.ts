@@ -265,9 +265,12 @@ test('mobile header does not take over the screen', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 640 });
   await open(page);
   await page.evaluate(() => window.scrollTo(0, 1500));
-  const bb = (await page.locator('.subnav').boundingBox())!;
+  // The brand row and the section bar stick together at the top; together they must stay small.
+  const bb = (await page.locator('.topbar').boundingBox())!;
   expect(bb.y).toBe(0);
-  expect(bb.height).toBeLessThan(100);
+  expect(bb.height).toBeLessThan(110);
+  await expect(page.locator('a.brand')).toBeInViewport();
+  await expect(page.locator('.subnav')).toBeInViewport();
 });
 
 test('vocabulary rows are individually clickable and play their own clip', async ({ page }) => {

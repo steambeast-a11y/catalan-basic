@@ -146,6 +146,14 @@ legend { font-weight: 600; padding: 0 0.4rem; }
   .subnav { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
   html { scroll-padding-top: 4.5rem; }
 }
+/* Narrow unit pages: the brand row sticks too, compact, so the site name stays at the top with the Sections bar under it. */
+@media (max-width: 40rem) and (min-height: 32.01rem) {
+  body:has(.subnav) .topbar { display: block; position: sticky; top: 0; z-index: 20; background: var(--bg); }
+  body:has(.subnav) header.site { border-bottom: 0; }
+  body:has(.subnav) header.site .wrap { padding-block: 0.25rem; }
+  html { scroll-padding-top: 6.5rem; }
+  html.js .subnav #sections-panel { max-height: calc(100dvh - 6.5rem); }
+}
 /* Clickable vocabulary rows */
 tr[data-audio], tr[data-start] { cursor: pointer; }
 tr[data-audio]:hover, tr[data-start]:hover { background: var(--card); }
