@@ -406,42 +406,52 @@ test('culture sits between goals and dialogues and has a 3:1 image slot', async 
   expect(box.width / box.height).toBeLessThan(3.05);
 });
 
-test('header: the three controls share one height; the two links share one width', async ({ page }) => {
+test('header controls are borderless and big enough to hit', async ({ page }) => {
   await open(page);
-  const wide = (page.viewportSize()?.width ?? 0) > 640; // phones lay the three controls out as equal thirds instead
   const nav = page.getByRole('navigation', { name: 'Main' });
-  const [units, about, sw] = (await Promise.all([
-    nav.getByRole('link', { name: 'All units' }).boundingBox(),
-    nav.getByRole('link', { name: 'About' }).boundingBox(),
-    nav.getByRole('switch', { name: 'Dark mode' }).boundingBox(),
-  ])).map((b) => b!);
-  for (const b of [units, about, sw]) {
-    expect(Math.abs(b.height - units.height)).toBeLessThanOrEqual(1);
+  for (const loc of [nav.getByRole('link', { name: 'All units' }), nav.getByRole('link', { name: 'About' }), nav.getByRole('switch', { name: 'Dark mode' })]) {
+    const b = (await loc.boundingBox())!;
     expect(b.height).toBeGreaterThanOrEqual(24); // WCAG 2.2 target size (minimum)
-    expect(b.height).toBeLessThanOrEqual(40);    // compact
+    const border = await loc.evaluate((e) => ['Top', 'Right', 'Bottom', 'Left'].map((k) => parseFloat((getComputedStyle(e) as any)[`border${k}Width`])));
+    expect(border, 'no border').toEqual([0, 0, 0, 0]);
   }
-  expect(Math.abs(units.width - about.width)).toBeLessThanOrEqual(1);
-  if (wide) {
-    expect(units.width).toBeLessThan(sw.width);
-    expect(sw.width).toBeLessThanOrEqual(150);
-  } else {
-    expect(Math.abs(units.width - sw.width)).toBeLessThanOrEqual(2);
-  }
-  await expect(nav.getByRole('switch', { name: 'Dark mode' })).toHaveAttribute('role', 'switch');
 });
 
-test('header links have little space between the text and the button edge', async ({ page }) => {
-  test.skip((page.viewportSize()?.width ?? 0) <= 640, 'phones use equal-width thirds');
+test('header links underline on hover and not otherwise', async ({ page, browserName }) => {
+  test.skip(test.info().project.use.hasTouch === true, 'no hover on touch devices');
   await open(page);
-  const nav = page.getByRole('navigation', { name: 'Main' });
-  for (const name of ['All units', 'About']) {
-    const gap = await nav.getByRole('link', { name }).evaluate((a) => {
-      const range = document.createRange(); range.selectNodeContents(a);
-      const t = range.getBoundingClientRect(), b = a.getBoundingClientRect();
-      return Math.min(t.left - b.left, b.right - t.right);
-    });
-    expect(gap).toBeLessThanOrEqual(20); // border + padding, was about 40px
-  }
+  const link = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'About' });
+  const underline = () => link.evaluate((e) => getComputedStyle(e).textDecorationLine);
+  expect(await underline()).toBe('none');
+  await link.hover();
+  await expect.poll(underline).toBe('underline');
+  await page.mouse.move(5, 400);
+  await expect.poll(underline).toBe('none');
+});
+
+test('theme switch is a bare sun/moon slider: sun on the left, moon on the right, thumb under the active one', async ({ page }) => {
+  await open(page);
+  const sw = page.getByRole('switch', { name: 'Dark mode' });
+  await page.emulateMedia({ colorScheme: 'light' });
+  const pos = () => page.evaluate(() => {
+    const r = (q: string) => document.querySelector(q)!.getBoundingClientRect();
+    const sun = r('#theme-toggle .sun'), moon = r('#theme-toggle .moon'), thumb = r('#theme-toggle .thumb'), track = r('#theme-toggle .track');
+    const mid = (x: DOMRect) => x.left + x.width / 2;
+    return { sun: mid(sun), moon: mid(moon), thumb: mid(thumb), tl: track.left, tr: track.right, thl: thumb.left, thr: thumb.right };
+  });
+  if ((await sw.getAttribute('aria-checked')) === 'true') await sw.click();
+  await expect(sw).toHaveAttribute('aria-checked', 'false');
+  await page.waitForTimeout(250);
+  let m = await pos();
+  expect(m.sun).toBeLessThan(m.moon);
+  expect(Math.abs(m.thumb - m.sun)).toBeLessThanOrEqual(3);     // light: thumb behind the sun
+  await sw.click();
+  await expect(sw).toHaveAttribute('aria-checked', 'true');
+  await page.waitForTimeout(250);
+  m = await pos();
+  expect(Math.abs(m.thumb - m.moon)).toBeLessThanOrEqual(3);    // dark: thumb behind the moon
+  expect(m.thl).toBeGreaterThanOrEqual(m.tl);
+  expect(m.thr).toBeLessThanOrEqual(m.tr);
 });
 
 test('switch can be operated with the keyboard', async ({ page, browserName }) => {
@@ -455,38 +465,6 @@ test('switch can be operated with the keyboard', async ({ page, browserName }) =
   await page.keyboard.press('Enter');
   await expect(sw).toHaveAttribute('aria-checked', before!);
 });
-
-test('header: All units and About are rectangular, Dark mode stays a pill', async ({ page }) => {
-  await open(page);
-  const nav = page.getByRole('navigation', { name: 'Main' });
-  const radius = (loc: ReturnType<Page['locator']>) => loc.evaluate((e) => parseFloat(getComputedStyle(e).borderTopLeftRadius));
-  const r1 = await radius(nav.getByRole('link', { name: 'All units' }));
-  const r2 = await radius(nav.getByRole('link', { name: 'About' }));
-  const r3 = await radius(nav.getByRole('switch', { name: 'Dark mode' }));
-  expect(r1).toBeLessThanOrEqual(8);
-  expect(r2).toBeLessThanOrEqual(8);
-  expect(r1).toBeGreaterThan(0);
-  expect(r3).toBeGreaterThanOrEqual(100);
-});
-
-for (const width of [1100, 360, 320]) {
-  test(`dark mode slider stays inside its pill at ${width}px, on and off`, async ({ page }) => {
-    await page.setViewportSize({ width, height: 300 });
-    await open(page);
-    for (let i = 0; i < 2; i++) {
-      const m = await page.evaluate(() => {
-        const b = document.querySelector('#theme-toggle')!.getBoundingClientRect();
-        const t = document.querySelector('#theme-toggle .track')!.getBoundingClientRect();
-        const l = document.querySelector('#theme-toggle .switch-label')!.getBoundingClientRect();
-        return { pillR: b.right, trackR: t.right, trackL: t.left, labelR: l.right };
-      });
-      expect(m.trackR).toBeLessThanOrEqual(m.pillR - 2);
-      expect(m.labelR).toBeLessThanOrEqual(m.trackL);
-      await page.getByRole('switch', { name: 'Dark mode' }).click();
-      await page.waitForTimeout(200);
-    }
-  });
-}
 
 test('clicking an earlier letter right after a later one still plays its own slice', async ({ page }) => {
   await open(page);
