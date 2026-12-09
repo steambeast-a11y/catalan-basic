@@ -1,4 +1,4 @@
-Alt text (in tools/units/unit12.py, culture.imageAlt):
+Alt text (in tools/units/unit12.py or site/src/data/unit-12.json, culture.imageAlt):
 "Alba, Marta and Jordi sit at a terrace table in Gràcia, chatting over juice and coffee, with a bookshop and a few Catalan signs behind them."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.

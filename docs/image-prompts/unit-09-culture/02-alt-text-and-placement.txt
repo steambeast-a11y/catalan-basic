@@ -1,4 +1,4 @@
-Alt text (in tools/units/unit09.py, culture.imageAlt):
+Alt text (in tools/units/unit09.py or site/src/data/unit-09.json, culture.imageAlt):
 "Alba, Marta and Jordi share a tasting flight of beers at a wooden table in a small taproom with shiny brewing tanks behind them."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.

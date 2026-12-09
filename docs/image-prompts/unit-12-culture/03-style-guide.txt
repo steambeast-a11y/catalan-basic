@@ -1,18 +1,25 @@
-Style guide for every image in the course (reuse for Units 2-12)
+Style guide for every image in the course (v2: adult, painterly, understated)
 
-Website theme
+Look
+  A contemporary editorial / travel-magazine illustration in gouache or watercolour with fine ink linework and a little paper grain.
+  Slightly artistic and painterly, with visible brush texture, soft edges and natural light. Realistic proportions and realistic faces.
+  Quietly warm, calm and observed. Not cartoon, not anime, not Pixar, not flat vector, not clip-art, not children's-book.
+
+Faces and expressions (the most important rule)
+  Natural, adult, understated. Eyes normal size, with a calm direction of gaze. Small closed-mouth or slight smiles, or a neutral attentive look.
+  No exaggerated grins, no wide-open laughing mouths, no huge sparkling eyes, no heavy blush circles, no big eyebrows. Hands natural.
+
+Website theme colours (use as the dominant palette, slightly muted)
   Light: background #fffdf8, text #1d1b1a, lines #d9d2c8, accent red #9a1c1c, gold #8a6a00
   Dark:  background #151413, text #f3efe9, accent coral #ff8a80, gold #e6c15a
-  Images must read well on both the light and the dark page, so avoid pure white edges and avoid large flat black areas.
+  Images must read well on both the light and the dark page: avoid pure white edges and large flat black areas.
 
-Look: flat editorial illustration, soft shading, warm and calm, Barcelona light. Not photoreal. No text in images.
-
-Recurring characters (keep consistent)
-  Alba   - newcomer, late 20s, shoulder-length dark hair, programmer
-  Marta  - early 30s, project manager, confident and kind
-  Jordi  - early 30s, beard, designer, friendly and a bit jokey
-Setting: small design studio in Poblenou, Barcelona; bars and brewery taps after work.
+Recurring characters (keep consistent from picture to picture)
+  Alba   - newcomer, late 20s, shoulder-length dark wavy hair, dark red jacket, dark bag over one shoulder, programmer
+  Marta  - early 30s, wavy brown hair in a loose bun, mustard-yellow shirt, small gold hoop earrings, wristwatch, project manager
+  Jordi  - early 30s, short dark curly hair, short beard, dark open overshirt over a cream t-shirt, designer
+Setting: a small design studio in Poblenou, Barcelona; bars, markets and squares around the city.
 
 Formats used on the site
   Culture banner  3:1   1800 x 600   site/public/images/unit-NN-culture.webp
-  Unit card       16:10 (landing page)
+  Homepage card   shows the middle two thirds of the banner (2:1)

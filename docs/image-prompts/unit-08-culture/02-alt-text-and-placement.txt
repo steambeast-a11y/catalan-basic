@@ -1,4 +1,4 @@
-Alt text (in tools/units/unit08.py, culture.imageAlt):
+Alt text (in tools/units/unit08.py or site/src/data/unit-08.json, culture.imageAlt):
 "Alba, Marta and Jordi at a busy fruit and vegetable stall in a covered Barcelona market, with Marta weighing tomatoes behind the counter."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.

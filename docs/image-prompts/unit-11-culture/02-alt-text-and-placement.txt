@@ -1,4 +1,4 @@
-Alt text (in tools/units/unit11.py, culture.imageAlt):
+Alt text (in tools/units/unit11.py or site/src/data/unit-11.json, culture.imageAlt):
 "Alba, Marta and Jordi walk through a narrow Gràcia street full of handmade paper decorations, with a bookstall and roses nearby."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.

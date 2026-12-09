@@ -119,6 +119,21 @@ README = """Unit {n} culture image (style v2: adult, painterly): how to use this
 """
 
 
+SOFTEN = [  # the v2 style wants understated expressions: calm the scene wording written for the first (cartoon) style
+    ('with a happy smile', 'with a quiet smile'), ('with a big smile', 'with a calm, friendly expression'),
+    ('while Jordi laughs', 'while Jordi smiles slightly'), ('while he laughs', 'with a slight smile'),
+    (', laughing and talking', ', talking quietly'), (', laughing.', ', with a slight smile.'),
+    ('with a curious smile', 'with a curious look'), ('and laughs.', 'with a slight smile.'), ('Jordi cheers with', 'Jordi watches, holding'),
+    ('tilted up, smiling.', 'tilted up, with soft, attentive expressions.'),
+]
+
+
+def soften(text):
+    for a, b in SOFTEN:
+        text = text.replace(a, b)
+    return text
+
+
 def load(n):
     f = ROOT / f'tools/units/unit{n:02d}.py'
     if f.exists():
@@ -136,7 +151,7 @@ def load(n):
 def pack(n):
     u = load(n); nn = f'{n:02d}'
     d = OUT / f'unit-{nn}-culture'; d.mkdir(parents=True, exist_ok=True)
-    (d / '01-chatgpt-prompt.txt').write_text(PROMPT.format(n=n, title=u['title'], scene=u['imageScene'].strip(), characters=CHARACTERS), encoding='utf-8')
+    (d / '01-chatgpt-prompt.txt').write_text(PROMPT.format(n=n, title=u['title'], scene=soften(u['imageScene'].strip()), characters=CHARACTERS), encoding='utf-8')
     (d / '02-alt-text-and-placement.txt').write_text(PLACEMENT.format(nn=nn, alt=u['culture']['imageAlt']), encoding='utf-8')
     (d / '03-style-guide.txt').write_text(STYLE, encoding='utf-8')
     (d / '04-if-still-too-cartoony.txt').write_text(TWEAKS, encoding='utf-8')

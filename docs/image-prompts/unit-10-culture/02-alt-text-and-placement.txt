@@ -1,4 +1,4 @@
-Alt text (in tools/units/unit10.py, culture.imageAlt):
+Alt text (in tools/units/unit10.py or site/src/data/unit-10.json, culture.imageAlt):
 "Alba, Marta and Jordi watch a colla build a human tower in a sunlit square in Barcelona while a small child climbs towards the top."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.

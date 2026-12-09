@@ -1,0 +1,8 @@
+If the first result is still too cartoony, reply with one of these (in ChatGPT, keep the same conversation):
+
+1. "Repaint this in a more painterly, editorial style: gouache texture, fine ink lines, realistic adult faces. Reduce the eye size, close the mouths into subtle smiles, remove all exaggerated expressions."
+2. "The faces are still too stylised. Make them look like quiet observational illustration: natural proportions, small eyes, calm neutral or slightly smiling expressions, as in a contemporary magazine illustration."
+3. "Keep the composition and colours exactly, but change the rendering to look hand-painted in watercolour and ink on textured paper."
+
+If the people look too stiff, ask: "Give them relaxed natural body language, but keep the faces understated."
+Aim for: a calm, slightly artistic look, closer to a travel-magazine illustration than to an animated film.

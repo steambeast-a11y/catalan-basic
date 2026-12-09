@@ -1,4 +1,4 @@
-Alt text (in tools/units/unit05.py, culture.imageAlt):
+Alt text (in tools/units/unit05.py or site/src/data/unit-05.json, culture.imageAlt):
 "Alba talks on the phone at her desk with a notepad while Marta checks a laptop and Jordi types a message on his phone, in a bright studio in Poblenou."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
