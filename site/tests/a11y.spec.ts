@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const pages = ['', 'unit-01/', 'unit-02/', 'about/', 'accessibility/'];
+const pages = ['', ...Array.from({ length: 12 }, (_, i) => `unit-${String(i + 1).padStart(2, '0')}/`), 'about/', 'accessibility/'];
 for (const p of pages) {
   test(`axe WCAG 2.2 AA: /${p}`, async ({ page }) => {
     await page.goto(p);
@@ -15,11 +15,11 @@ for (const p of pages) {
     expect(overflow).toBeLessThanOrEqual(0);
   });
 }
-test('axe in dark mode', async ({ page }) => {
-  await page.emulateMedia({ colorScheme: 'dark' });
-  for (const p of pages) {
+for (const p of pages) {
+  test(`axe in dark mode: /${p}`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'dark' });
     await page.goto(p);
     const res = await new AxeBuilder({ page }).withTags(['wcag2aa']).analyze();
-    expect(res.violations.map((v) => `${p} ${v.id}`)).toEqual([]);
-  }
-});
+    expect(res.violations.map((v) => `${p} ${v.id}: ${v.nodes[0].target}`)).toEqual([]);
+  });
+}

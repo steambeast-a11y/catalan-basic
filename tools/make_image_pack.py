@@ -36,7 +36,7 @@ Gentle natural light, slightly muted, not neon. Diverse, kind faces. Real places
 COMPOSITION AND FORMAT
 - Wide 3:1 banner (target 2172 x 724 px or 1800 x 600 px). If you can only make 3:2, compose so the top 17% and bottom 17% can be cropped off without losing anything important.
 - Put the main characters and the main action in the centre third. Keep the left and right thirds simpler, because the banner is cropped differently on phones and on the homepage card (which shows the middle two thirds).
-- No text anywhere except any tiny hand-lettered signs the scene names. No logos. No watermark. No borders or frames. No legible personal data.
+- IMPORTANT: no title, caption, heading, banner label or words like "Unit" or "Culture" anywhere in the picture (the website adds its own headings). No text at all except any tiny hand-lettered signs the scene names. No logos. No watermark. No borders or frames. No legible personal data.
 - Natural hands and faces. Do not show any real person's likeness.
 """
 

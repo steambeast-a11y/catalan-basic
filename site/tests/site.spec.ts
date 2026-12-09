@@ -55,10 +55,10 @@ async function open(page: Page, path = 'unit-01/') {
   });
 }
 
-test('landing: 12 unit cards, only built units are links', async ({ page }) => {
+test('landing: 12 unit cards, every built unit is a link', async ({ page }) => {
   await open(page, '');
   await expect(page.getByRole('list', { name: 'Course units' }).getByRole('listitem')).toHaveCount(12);
-  await expect(page.getByRole('list', { name: 'Course units' }).getByRole('link')).toHaveCount(2);
+  await expect(page.getByRole('list', { name: 'Course units' }).getByRole('link')).toHaveCount(12);
   await page.getByRole('link', { name: /Hola! First day/ }).click();
   await expect(page).toHaveURL(/unit-01\/$/);
 });
@@ -515,7 +515,7 @@ test('unit 2 grammar: tenir table is complete and the pager links back to unit 1
   await expect(row).toHaveCount(7);
   await expect(page.getByRole('table', { name: 'Present tense of tenir' })).toContainText('tinc');
   await expect(page.locator('.pager').getByRole('link', { name: /Unit 1/ })).toBeVisible();
-  await expect(page.locator('.pager')).toContainText('Unit 3 (coming soon)');
+  await expect(page.locator('.pager').getByRole('link', { name: /Unit 3/ })).toBeVisible();
 });
 
 test('unit 2 open/closed vowel rows and names play slices of their main files', async ({ page }) => {

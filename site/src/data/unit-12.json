@@ -1,0 +1,746 @@
+{
+  "number": 12,
+  "slug": "unit-12",
+  "title": "Com ha anat? Looking back, looking ahead",
+  "week": "Week 12",
+  "goal": "Review, retell and say goodbye.",
+  "objectives": [
+    "Retell what happened using the present, vaig + infinitive and a little imperfect",
+    "Describe how things were with era, tenia and hi havia",
+    "Paraphrase, correct yourself and ask for repetition",
+    "Say goodbye and look ahead with anar a + infinitive",
+    "Recognise the reduced vowels in everyday speech",
+    "Know where to keep learning Catalan"
+  ],
+  "minutes": {
+    "dialogues": 15,
+    "vocabulary": 10,
+    "pronunciation": 8,
+    "grammar": 12,
+    "exercises": 12,
+    "culture": 3
+  },
+  "story": "Alba has been at the studio for a while. Marta asks how it has all gone, Jordi tells her about the festa major (and corrects himself), and the first project ends with a round of farewells and a glass of juice.",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Com ha anat?",
+      "setting": "Marta asks Alba how her first month in Barcelona has gone.",
+      "translations": [
+        "Alba, how has this first month gone?",
+        "Very well! On the first day I was very scared. Everything was new!",
+        "And now?",
+        "Now I have a flat in Gràcia. At first I didn't have a flat, and the metro was a mystery.",
+        "Now you know how to get everywhere!",
+        "Almost! On Saturday I went to the market and bought fruit.",
+        "Perfect. That's speaking Catalan!"
+      ],
+      "check": {
+        "question": "What did Alba do on Saturday?",
+        "options": [
+          "She moved flat",
+          "She went to the market",
+          "She took the metro to work"
+        ],
+        "answer": 1
+      },
+      "audio": "unit12-d1.mp3"
+    },
+    {
+      "id": "d2",
+      "title": "Pots repetir?",
+      "setting": "Jordi tells Alba about the festa major, and Alba asks him to slow down.",
+      "translations": [
+        "Alba, on Saturday I went to the festa major with my brother. There were lots of people!",
+        "Sorry, can you repeat that? More slowly, please.",
+        "Yes, of course. I went to the festival with my brother. No, sorry, with my brothers, Pau and Joan.",
+        "Do you mean there were lots of people in the streets?",
+        "Yes! I mean everything was full of people and colours.",
+        "Got it! And did you dance?",
+        "No, we ate an ice cream and we talked with the neighbours."
+      ],
+      "check": {
+        "question": "Who did Jordi go to the festa with?",
+        "options": [
+          "With Marta",
+          "With his brother only",
+          "With his two brothers"
+        ],
+        "answer": 2
+      },
+      "audio": "unit12-d2.mp3"
+    },
+    {
+      "id": "d3",
+      "title": "Fins aviat!",
+      "setting": "The first project is finished. The three colleagues say goodbye over a drink.",
+      "translations": [
+        "Well, Alba, the first project is finished!",
+        "Yes! At first I had no friends in the city. Now I have two very good colleagues.",
+        "A piece of advice from me: keep speaking Catalan!",
+        "Yes! Every day I speak Catalan at the bakery.",
+        "Very good. Shall we have a juice or a coffee?",
+        "A juice, please. Thanks for everything, Marta and Jordi!",
+        "You're welcome! A hug, Alba. See you soon!",
+        "See you tomorrow at the office!"
+      ],
+      "check": {
+        "question": "What is Jordi's advice?",
+        "options": [
+          "Keep speaking Catalan",
+          "Go back to Girona",
+          "Drink more coffee"
+        ],
+        "answer": 0
+      },
+      "audio": "unit12-d3.mp3"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ca": "al principi",
+      "en": "at first, at the beginning",
+      "example": "Al principi no tenia amics.",
+      "audio": "unit12-v01.mp3"
+    },
+    {
+      "ca": "abans",
+      "en": "before, earlier",
+      "example": "Abans no tenia pis.",
+      "audio": "unit12-v02.mp3"
+    },
+    {
+      "ca": "ara",
+      "en": "now",
+      "example": "Ara tinc un pis a Gràcia.",
+      "audio": "unit12-v03.mp3"
+    },
+    {
+      "ca": "després",
+      "en": "afterwards, then",
+      "example": "Després anem a fer un cafè.",
+      "audio": "unit12-v04.mp3"
+    },
+    {
+      "ca": "fa un mes",
+      "en": "a month ago",
+      "example": "Fa un mes vaig arribar a Barcelona.",
+      "audio": "unit12-v05.mp3"
+    },
+    {
+      "ca": "l'any",
+      "en": "the year",
+      "example": "Aquest any parlo més català.",
+      "audio": "unit12-v06.mp3"
+    },
+    {
+      "ca": "aprendre",
+      "en": "to learn",
+      "example": "Vull aprendre més català.",
+      "audio": "unit12-v07.mp3"
+    },
+    {
+      "ca": "recordar",
+      "en": "to remember",
+      "example": "Recordo el primer dia.",
+      "audio": "unit12-v08.mp3"
+    },
+    {
+      "ca": "explicar",
+      "en": "to explain, to tell",
+      "example": "Et vull explicar una cosa.",
+      "audio": "unit12-v09.mp3"
+    },
+    {
+      "ca": "continuar",
+      "en": "to continue, to keep on",
+      "example": "Continua parlant català!",
+      "audio": "unit12-v10.mp3"
+    },
+    {
+      "ca": "ajudar",
+      "en": "to help",
+      "example": "La Marta ajuda l'Alba.",
+      "audio": "unit12-v11.mp3"
+    },
+    {
+      "ca": "el consell",
+      "en": "advice, a piece of advice",
+      "example": "Tens un consell meu.",
+      "audio": "unit12-v12.mp3"
+    },
+    {
+      "ca": "l'amic / l'amiga",
+      "en": "friend",
+      "example": "Tinc un amic nou.",
+      "audio": "unit12-v13.mp3"
+    },
+    {
+      "ca": "la ciutat",
+      "en": "the city",
+      "example": "Barcelona és una ciutat molt gran.",
+      "audio": "unit12-v14.mp3"
+    },
+    {
+      "ca": "el projecte",
+      "en": "the project",
+      "example": "El projecte ja està acabat.",
+      "audio": "unit12-v15.mp3"
+    },
+    {
+      "ca": "nou / nova",
+      "en": "new",
+      "example": "Tot era nou.",
+      "audio": "unit12-v16.mp3"
+    },
+    {
+      "ca": "la por",
+      "en": "fear",
+      "example": "Tenia molta por.",
+      "audio": "unit12-v17.mp3"
+    }
+  ],
+  "vocabularyExtras": [
+    {
+      "type": "phrases",
+      "title": "Conversation tools",
+      "intro": [
+        "Five tools for when a conversation gets difficult: asking for repetition, paraphrasing and correcting yourself. Click a phrase to hear it. The title question {{ca|Com ha anat?}} (How has it gone?) is a set phrase in the past: copy it for now."
+      ],
+      "items": [
+        {
+          "ca": "Pots repetir, si us plau?",
+          "en": "Can you repeat that, please?",
+          "audio": "unit12-t01.mp3"
+        },
+        {
+          "ca": "Més a poc a poc, si us plau.",
+          "en": "More slowly, please.",
+          "audio": "unit12-t02.mp3"
+        },
+        {
+          "ca": "Vull dir que...",
+          "en": "I mean that...",
+          "audio": "unit12-t03.mp3"
+        },
+        {
+          "ca": "És a dir...",
+          "en": "That is to say...",
+          "audio": "unit12-t04.mp3"
+        },
+        {
+          "ca": "Perdona, vull dir...",
+          "en": "Sorry, I mean...",
+          "audio": "unit12-t05.mp3"
+        },
+        {
+          "ca": "Què vol dir?",
+          "en": "What does it mean?",
+          "audio": "unit12-t06.mp3"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "id": "farewells",
+      "title": "Saying goodbye",
+      "intro": [
+        "A few ways to take your leave, from a quick goodbye to a warm one. Click one to hear it."
+      ],
+      "prompt": "Click a phrase to hear it, or play them all:",
+      "audioLabel": "Farewell phrases, spoken",
+      "items": [
+        [
+          "Fins aviat",
+          "see you soon",
+          0,
+          1.42
+        ],
+        [
+          "Fins demà",
+          "see you tomorrow",
+          1.85,
+          2.91
+        ],
+        [
+          "Una abraçada",
+          "a hug, a warm way to end a message or a goodbye",
+          3.34,
+          4.72
+        ],
+        [
+          "Molta sort",
+          "good luck",
+          5.15,
+          6.54
+        ],
+        [
+          "Bon cap de setmana",
+          "have a good weekend",
+          6.97,
+          8.83
+        ],
+        [
+          "Bona nit",
+          "good night",
+          9.26,
+          10.76
+        ]
+      ],
+      "audio": "unit12-farewells.mp3"
+    }
+  ],
+  "pronunciation": {
+    "blocks": [
+      {
+        "type": "table",
+        "id": "reduced",
+        "title": "Reduced vowels: a review",
+        "intro": [
+          "In Central Catalan, an unstressed {{ca|a}} or {{ca|e}} becomes a short, quiet \"uh\" sound, /ə/. An unstressed {{ca|o}} sounds like {{ca|u}}. Only the stressed vowel keeps its full sound, so listen for the one syllable that is louder and clearer. The rest of the word is much quieter."
+        ],
+        "prompt": "Click a row to hear that word, or play them all:",
+        "audioLabel": "Words with reduced vowels, spoken",
+        "caption": "Reduced vowels",
+        "columns": [
+          "Word",
+          "Sounds like",
+          "Meaning"
+        ],
+        "items": [
+          [
+            "casa",
+            "/ˈkazə/",
+            "house",
+            0,
+            0.79
+          ],
+          [
+            "parlar",
+            "/pəɾˈla/",
+            "to speak",
+            1.22,
+            1.93
+          ],
+          [
+            "mercat",
+            "/məɾˈkat/",
+            "market",
+            2.36,
+            3.38
+          ],
+          [
+            "Barcelona",
+            "/bəɾsəˈlonə/",
+            "Barcelona",
+            3.81,
+            5.05
+          ],
+          [
+            "tomàquet",
+            "/tuˈmakət/",
+            "tomato",
+            5.48,
+            6.49
+          ],
+          [
+            "professor",
+            "/pɾufəˈso/",
+            "teacher",
+            6.92,
+            8.16
+          ]
+        ],
+        "audio": "unit12-reduced.mp3"
+      },
+      {
+        "type": "list",
+        "id": "listen",
+        "title": "Listening for reduced vowels",
+        "intro": [
+          "Phrases from the whole course. Listen once without reading, then say each one aloud. Where does the voice get louder, and which syllables go quiet?"
+        ],
+        "prompt": "Click a phrase to hear it, or play them all:",
+        "audioLabel": "Phrases from the course, spoken",
+        "items": [
+          [
+            "Bona tarda",
+            "the final a of each word is a quiet uh",
+            0,
+            1.4
+          ],
+          [
+            "Molt de gust",
+            "de is very short",
+            1.83,
+            3.05
+          ],
+          [
+            "Em dic Alba",
+            "the first syllable of Alba is loud, the a at the end is quiet",
+            3.48,
+            4.84
+          ],
+          [
+            "Pots repetir",
+            "the stressed syllable is the last one, the rest is quiet",
+            5.27,
+            6.61
+          ],
+          [
+            "Gràcies per tot",
+            "per is quick and quiet",
+            7.04,
+            8.67
+          ],
+          [
+            "Bon cap de setmana",
+            "the unstressed vowels are quick and quiet",
+            9.1,
+            11.27
+          ]
+        ],
+        "audio": "unit12-listen.mp3"
+      }
+    ]
+  },
+  "grammar": {
+    "blocks": [
+      {
+        "type": "h3",
+        "text": "Review: the verbs you know"
+      },
+      {
+        "type": "p",
+        "text": "You have now met the main tenses of everyday Catalan. Here they are together, with examples from the course."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Present tense of common verbs",
+        "columns": [
+          "Pronoun",
+          "ser",
+          "tenir",
+          "parlar",
+          "anar"
+        ],
+        "rows": [
+          [
+            "jo",
+            "sóc",
+            "tinc",
+            "parlo",
+            "vaig"
+          ],
+          [
+            "tu",
+            "ets",
+            "tens",
+            "parles",
+            "vas"
+          ],
+          [
+            "ell / ella",
+            "és",
+            "té",
+            "parla",
+            "va"
+          ],
+          [
+            "nosaltres",
+            "som",
+            "tenim",
+            "parlem",
+            "anem"
+          ],
+          [
+            "vosaltres",
+            "sou",
+            "teniu",
+            "parleu",
+            "aneu"
+          ],
+          [
+            "ells / elles",
+            "són",
+            "tenen",
+            "parlen",
+            "van"
+          ]
+        ],
+        "langCols": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Other verbs follow the same patterns: {{ca|viure}} ({{ca|vius}}), {{ca|dormir}} ({{ca|dormo}}), {{ca|voler}} ({{ca|vull}}), {{ca|poder}} ({{ca|puc}}), {{ca|fer}} ({{ca|faig}}). Use {{ca|haver de}} + infinitive for obligation: {{ca|He de treballar.}}"
+      },
+      {
+        "type": "h3",
+        "text": "The past: vaig + infinitive"
+      },
+      {
+        "type": "p",
+        "text": "To say what happened, use the present of {{ca|anar}} plus an infinitive. It does not matter which verb you use: the form of {{ca|anar}} shows who did it. Take the examples straight from this unit: {{ca|Vaig anar al mercat.}} {{ca|Vam menjar un gelat.}}"
+      },
+      {
+        "type": "grammar-table",
+        "caption": "The periphrastic past",
+        "columns": [
+          "Pronoun",
+          "Past",
+          "Example"
+        ],
+        "rows": [
+          [
+            "jo",
+            "vaig",
+            "Vaig comprar fruita."
+          ],
+          [
+            "tu",
+            "vas",
+            "Vas ballar."
+          ],
+          [
+            "ell / ella",
+            "va",
+            "Va anar a la festa."
+          ],
+          [
+            "nosaltres",
+            "vam",
+            "Vam menjar un gelat."
+          ],
+          [
+            "vosaltres",
+            "vau",
+            "Vau ballar."
+          ],
+          [
+            "ells / elles",
+            "van",
+            "Van parlar amb els veïns."
+          ]
+        ],
+        "langCols": [
+          0,
+          1,
+          2
+        ],
+        "boldCols": [
+          1
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For the future, use {{ca|anar a}} + infinitive, as in {{ca|Anem a fer un suc.}} For orders and advice to one person, use the {{ca|tu}} imperative: {{ca|Continua!}} {{ca|Parla català!}}"
+      },
+      {
+        "type": "h3",
+        "text": "New: how things were (era, tenia, hi havia)"
+      },
+      {
+        "type": "p",
+        "text": "The imperfect describes how things were, not single events. For now you only need three forms, which Alba and Jordi used in the dialogues. Learn them as whole phrases."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Three imperfect forms",
+        "columns": [
+          "Now",
+          "Then",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "{{ca|Tot és nou.}}",
+            "{{ca|Tot era nou.}}",
+            "Everything was new."
+          ],
+          [
+            "{{ca|Tinc por.}}",
+            "{{ca|Tenia por.}}",
+            "I was afraid."
+          ],
+          [
+            "{{ca|Hi ha molta gent.}}",
+            "{{ca|Hi havia molta gent.}}",
+            "There were lots of people."
+          ]
+        ],
+        "langCols": []
+      },
+      {
+        "type": "p",
+        "text": "Use the past with {{ca|vaig}} for what happened ({{ca|Vaig anar a la festa.}}) and the imperfect for the scene around it ({{ca|Hi havia molta gent.}}). The forms of {{ca|era}} and {{ca|tenia}} are the same for {{ca|jo}} and {{ca|ell}} or {{ca|ella}}; you will learn the others later."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Choose the right form: Dissabte el Jordi ___ a la festa major.",
+      "options": [
+        "vaig anar",
+        "va anar",
+        "vam anar"
+      ],
+      "answer": 1,
+      "explain": "For ell or ella, use va + infinitive: va anar."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Choose the right form: El primer dia, tot ___ nou.",
+      "options": [
+        "és",
+        "sóc",
+        "era"
+      ],
+      "answer": 2,
+      "explain": "We are describing how things were then, so era."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Complete: El primer dia, jo ___ molta por. (tenir, imperfect)",
+      "answers": [
+        "tenia"
+      ],
+      "explain": "Jo tenia: I had."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Complete: Ara jo ___ un pis a Gràcia.",
+      "answers": [
+        "tinc"
+      ],
+      "explain": "Ara is now, so the present: tinc."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Choose the right form: Dissabte a la festa ___ molta gent.",
+      "options": [
+        "hi ha",
+        "hi havia",
+        "hi van"
+      ],
+      "answer": 1,
+      "explain": "Dissabte is in the past, and we are describing the scene: hi havia."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "You said a wrong word. Which phrase corrects yourself?",
+      "options": [
+        "Fins aviat",
+        "Perdona, vull dir...",
+        "Molt de gust"
+      ],
+      "answer": 1,
+      "explain": "Perdona, vull dir... means \"Sorry, I mean...\"."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "Fins aviat",
+          "See you soon"
+        ],
+        [
+          "Una abraçada",
+          "A hug"
+        ],
+        [
+          "Pots repetir?",
+          "Can you repeat?"
+        ],
+        [
+          "És a dir...",
+          "That is to say..."
+        ],
+        [
+          "Molta sort",
+          "Good luck"
+        ]
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Match each pronoun with the right form for the past (before the infinitive).",
+      "pairs": [
+        [
+          "jo",
+          "vaig"
+        ],
+        [
+          "tu",
+          "vas"
+        ],
+        [
+          "ell",
+          "va"
+        ],
+        [
+          "nosaltres",
+          "vam"
+        ],
+        [
+          "vosaltres",
+          "vau"
+        ],
+        [
+          "ells",
+          "van"
+        ]
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Advice to a friend: ___ català cada dia!",
+      "options": [
+        "Parlo",
+        "Parla",
+        "Parles"
+      ],
+      "answer": 1,
+      "explain": "The tu imperative of parlar is parla."
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "audio": "unit12-d3.mp3",
+      "prompt": "Listen to Dialogue 3 again. What does Alba say about the first days in the city?",
+      "options": [
+        "She had no friends",
+        "She had a big flat",
+        "She had a new job"
+      ],
+      "answer": 0,
+      "explain": "Alba says: Al principi no tenia amics a la ciutat."
+    }
+  ],
+  "culture": {
+    "title": "The Catalan language today, and where to keep learning",
+    "paragraphs": [
+      "Catalan is spoken by millions of people, in Catalonia, the Balearic Islands, the Valencian Community (where the language is usually called {{ca|valencià}}), Andorra and parts of southern France, as well as in the Sardinian town of l'Alguer. In Catalonia it is co-official with Spanish, and in the Val d'Aran also with Aranese. Its standard written form is set by the {{ca|Institut d'Estudis Catalans}}, which is the form you have learned in this course.",
+      "Catalan is all around you in Barcelona: on street signs, in shops, on public transport, on the radio and on television channels such as {{ca|TV3}}. In daily life many people move easily between Catalan and Spanish, so you may hear both in one conversation. Sometimes people will answer a learner in Spanish out of politeness. It is fine to say, with a smile, {{ca|Pots parlar-me en català, si us plau?}} and carry on.",
+      "To keep learning, you have good options. The {{ca|Consorci per a la Normalització Lingüística}} offers Catalan courses for adults at many levels in towns across Catalonia. The programme {{ca|Voluntariat per la llengua}} puts learners in touch with a volunteer who speaks Catalan, so you can practise real conversation each week. And the best habit is the simplest: read signs, listen to radio and television, and use Catalan every day, like Alba at the bakery."
+    ],
+    "imageAlt": "Alba, Marta and Jordi sit at a terrace table in Gràcia, chatting over juice and coffee, with a bookshop and a few Catalan signs behind them."
+  },
+  "vocabularyAudio": "unit12-vocab.mp3"
+}

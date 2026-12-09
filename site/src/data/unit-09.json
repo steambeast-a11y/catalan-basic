@@ -1,0 +1,715 @@
+{
+  "number": 9,
+  "slug": "unit-09",
+  "title": "La cervesera artesana",
+  "week": "Week 9",
+  "goal": "Recommend, give opinions, agree and disagree.",
+  "objectives": [
+    "Recommend something and ask for a recommendation",
+    "Give an opinion and say whether you agree or disagree",
+    "Replace a noun with el, la, els, les or l' (direct-object pronouns)",
+    "Explain and contrast with perquè and però",
+    "Compare things with més ... que, menys ... que and tan ... com",
+    "Describe the taste of a drink and read a simple beer label",
+    "Hear the difference between a statement, a question and an exclamation"
+  ],
+  "minutes": {
+    "dialogues": 15,
+    "vocabulary": 10,
+    "pronunciation": 8,
+    "grammar": 12,
+    "exercises": 12,
+    "culture": 3
+  },
+  "story": "On Friday Jordi takes Alba and Marta to his favourite craft-brewery taproom. Alba tastes her first Catalan craft beer, learns to read a label, and gives her first opinions in Catalan. She chooses a non-alcoholic beer when she needs a clear head the next morning.",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Quina cervesa recomanes?",
+      "setting": "Jordi welcomes Alba and Marta to his favourite taproom, and they choose a beer.",
+      "translations": [
+        "Welcome to the brewery, Alba! Everything here is craft-made.",
+        "Which beer do you recommend?",
+        "I recommend the pale one. It's light and very fresh.",
+        "And you, Marta? Do you recommend it?",
+        "Yes, I recommend it. But I prefer the dark one.",
+        "The dark one? Is it very bitter?",
+        "A little. It's stronger than the pale one.",
+        "Well, the dark one then! I'll try it now."
+      ],
+      "check": {
+        "question": "Which beer does Marta prefer?",
+        "options": [
+          "The dark one",
+          "The pale one",
+          "The non-alcoholic one"
+        ],
+        "answer": 0
+      },
+      "audio": "unit09-d1.mp3"
+    },
+    {
+      "id": "d2",
+      "title": "Massa amarga?",
+      "setting": "Alba tastes a bitter IPA, and the friends disagree about it.",
+      "translations": [
+        "Ugh, this beer is very bitter!",
+        "It's an IPA. Do you find it too bitter?",
+        "A little. But it's interesting.",
+        "I don't agree. I think it's very good.",
+        "Alba, are you thirsty? They have a non-alcoholic beer here.",
+        "Yes, I want it! I don't want alcohol today.",
+        "Why?",
+        "Because I have an early meeting tomorrow."
+      ],
+      "check": {
+        "question": "Why doesn't Alba want alcohol today?",
+        "options": [
+          "She doesn't like beer",
+          "She has an early meeting tomorrow",
+          "She is very tired"
+        ],
+        "answer": 1
+      },
+      "audio": "unit09-d2.mp3"
+    },
+    {
+      "id": "d3",
+      "title": "L'etiqueta",
+      "setting": "Alba cannot read a beer label, and the three friends decide which bottle to buy.",
+      "translations": [
+        "Jordi, I don't understand the label. What does llúpol mean?",
+        "It means hops. Hops are bitter and malt is sweet.",
+        "Ah, now I understand it!",
+        "This bottle is more expensive than the other one, but it's very good.",
+        "I agree. I recommend it.",
+        "I don't agree. It's too expensive!",
+        "You're right. The other ones are cheaper.",
+        "Well, we'll buy those. Cheers!"
+      ],
+      "check": {
+        "question": "Why does Alba disagree about buying the first bottle?",
+        "options": [
+          "It's too bitter",
+          "It's too sweet",
+          "It's too expensive"
+        ],
+        "answer": 2
+      },
+      "audio": "unit09-d3.mp3"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ca": "la cervesa artesana",
+      "en": "craft beer",
+      "example": "Aquesta cervesa artesana és molt bona.",
+      "audio": "unit09-v01.mp3"
+    },
+    {
+      "ca": "la cervesera",
+      "en": "brewery",
+      "example": "Aquesta cervesera és petita.",
+      "audio": "unit09-v02.mp3"
+    },
+    {
+      "ca": "la rossa",
+      "en": "the pale (blonde) beer",
+      "example": "La rossa és lleugera.",
+      "audio": "unit09-v03.mp3"
+    },
+    {
+      "ca": "la negra",
+      "en": "the dark beer",
+      "example": "La negra és forta.",
+      "audio": "unit09-v04.mp3"
+    },
+    {
+      "ca": "la cervesa sense alcohol",
+      "en": "non-alcoholic beer",
+      "example": "Vull una cervesa sense alcohol.",
+      "audio": "unit09-v05.mp3"
+    },
+    {
+      "ca": "l'ampolla",
+      "en": "the bottle",
+      "example": "L'ampolla és cara.",
+      "audio": "unit09-v06.mp3"
+    },
+    {
+      "ca": "la canya",
+      "en": "small glass of draught beer",
+      "example": "Una canya, si us plau.",
+      "audio": "unit09-v07.mp3"
+    },
+    {
+      "ca": "la barra",
+      "en": "the bar (counter)",
+      "example": "El Jordi està a la barra.",
+      "audio": "unit09-v08.mp3"
+    },
+    {
+      "ca": "el llúpol",
+      "en": "hops",
+      "example": "El llúpol és amarg.",
+      "audio": "unit09-v09.mp3"
+    },
+    {
+      "ca": "el malt",
+      "en": "malt",
+      "example": "El malt és dolç.",
+      "audio": "unit09-v10.mp3"
+    },
+    {
+      "ca": "l'etiqueta",
+      "en": "the label",
+      "example": "L'etiqueta és en català.",
+      "audio": "unit09-v11.mp3"
+    },
+    {
+      "ca": "el gust",
+      "en": "taste, flavour",
+      "example": "Aquest gust és interessant.",
+      "audio": "unit09-v12.mp3"
+    },
+    {
+      "ca": "amarg / amarga",
+      "en": "bitter",
+      "example": "La negra és una mica amarga.",
+      "audio": "unit09-v13.mp3"
+    },
+    {
+      "ca": "dolç / dolça",
+      "en": "sweet",
+      "example": "Aquesta cervesa és dolça.",
+      "audio": "unit09-v14.mp3"
+    },
+    {
+      "ca": "àcid / àcida",
+      "en": "sour, acidic",
+      "example": "Aquesta cervesa és àcida.",
+      "audio": "unit09-v15.mp3"
+    },
+    {
+      "ca": "suau",
+      "en": "smooth, mild (m. and f.)",
+      "example": "La rossa és suau.",
+      "audio": "unit09-v16.mp3"
+    },
+    {
+      "ca": "fort / forta",
+      "en": "strong",
+      "example": "La negra és forta.",
+      "audio": "unit09-v17.mp3"
+    },
+    {
+      "ca": "lleuger / lleugera",
+      "en": "light",
+      "example": "La rossa és lleugera.",
+      "audio": "unit09-v18.mp3"
+    }
+  ],
+  "vocabularyExtras": [
+    {
+      "type": "phrases",
+      "title": "Conversation tools",
+      "intro": [
+        "Phrases for understanding and being understood. Click a phrase to hear it. In Dialogue 1, {{ca|prefereixo}} (I prefer) is a verb you will meet later, so just copy it for now. {{ca|Tens set?}} (Are you thirsty?) and {{ca|d'hora}} (early) are also chunks to copy."
+      ],
+      "items": [
+        {
+          "ca": "Què vol dir llúpol?",
+          "en": "What does llúpol mean?",
+          "audio": "unit09-t01.mp3"
+        },
+        {
+          "ca": "Vol dir hops.",
+          "en": "It means hops.",
+          "audio": "unit09-t02.mp3"
+        },
+        {
+          "ca": "Pots repetir, si us plau?",
+          "en": "Can you repeat that, please?",
+          "audio": "unit09-t03.mp3"
+        },
+        {
+          "ca": "O sigui, és massa cara.",
+          "en": "In other words, it is too expensive. (paraphrasing)",
+          "audio": "unit09-t04.mp3"
+        },
+        {
+          "ca": "Vull dir, és molt amarga.",
+          "en": "I mean, it is very bitter. (self-correcting)",
+          "audio": "unit09-t05.mp3"
+        }
+      ]
+    },
+    {
+      "type": "phrases",
+      "title": "Opinions and recommendations",
+      "intro": [
+        "Use these to say what you think, to agree and to disagree politely. After {{ca|Penso que}}, {{ca|Crec que}} and {{ca|Trobo que}} you add a full sentence."
+      ],
+      "items": [
+        {
+          "ca": "Recomano la rossa.",
+          "en": "I recommend the pale one.",
+          "audio": "unit09-t06.mp3"
+        },
+        {
+          "ca": "Què recomanes?",
+          "en": "What do you recommend?",
+          "audio": "unit09-t07.mp3"
+        },
+        {
+          "ca": "Penso que és molt bona.",
+          "en": "I think it is very good.",
+          "audio": "unit09-t08.mp3"
+        },
+        {
+          "ca": "Trobo que és massa dolça.",
+          "en": "I find it too sweet.",
+          "audio": "unit09-t09.mp3"
+        },
+        {
+          "ca": "Estic d'acord.",
+          "en": "I agree.",
+          "audio": "unit09-t10.mp3"
+        },
+        {
+          "ca": "No estic d'acord.",
+          "en": "I don't agree.",
+          "audio": "unit09-t11.mp3"
+        }
+      ]
+    }
+  ],
+  "pronunciation": {
+    "blocks": [
+      {
+        "type": "table",
+        "id": "tunes",
+        "title": "One sentence, three tunes",
+        "intro": [
+          "In Catalan the same words can be a statement, a question or an exclamation. Only the melody changes. A statement falls at the end. A yes or no question rises at the end. An exclamation starts higher and is more energetic, then falls. Listen to {{ca|És amarga}} three times."
+        ],
+        "prompt": "Click a row to hear that sentence, or play them all:",
+        "audioLabel": "The same sentence as a statement, a question and an exclamation, spoken",
+        "caption": "Statement, question, exclamation",
+        "columns": [
+          "Tune",
+          "Sentence",
+          "Meaning"
+        ],
+        "items": [
+          [
+            "statement: falls",
+            "És amarga",
+            "It is bitter.",
+            0,
+            1.34
+          ],
+          [
+            "question: rises",
+            "És amarga?",
+            "Is it bitter?",
+            1.77,
+            2.92
+          ],
+          [
+            "exclamation: high, then falls",
+            "És amarga!",
+            "It is bitter!",
+            3.35,
+            4.49
+          ],
+          [
+            "statement: falls",
+            "Ella la recomana",
+            "She recommends it.",
+            4.92,
+            6.55
+          ],
+          [
+            "question: rises",
+            "Ella la recomana?",
+            "Does she recommend it?",
+            6.98,
+            8.65
+          ],
+          [
+            "exclamation: high, then falls",
+            "Ella la recomana!",
+            "She recommends it!",
+            9.07,
+            11.02
+          ]
+        ],
+        "audio": "unit09-tunes.mp3"
+      },
+      {
+        "type": "list",
+        "id": "questions",
+        "title": "Questions: two melodies",
+        "intro": [
+          "A yes or no question rises at the end. A question with a question word ({{ca|quin}}, {{ca|què}}, {{ca|per què}}) usually starts high and falls at the end, a bit like a statement. Say each one after the speaker."
+        ],
+        "prompt": "Click a question to hear it, or play them all:",
+        "audioLabel": "Questions from the unit, spoken",
+        "items": [
+          [
+            "La recomanes?",
+            "yes or no question: rises at the end",
+            0,
+            1.7
+          ],
+          [
+            "És molt amarga?",
+            "yes or no question: rises at the end",
+            2.13,
+            3.69
+          ],
+          [
+            "Tens set?",
+            "yes or no question: rises at the end",
+            4.12,
+            5.1
+          ],
+          [
+            "Quina cervesa recomanes?",
+            "question word: high at the start, falls at the end",
+            5.53,
+            7.91
+          ],
+          [
+            "Què vol dir llúpol?",
+            "question word: high at the start, falls at the end",
+            8.34,
+            9.85
+          ],
+          [
+            "Per què?",
+            "two words: stress què, falls at the end",
+            10.28,
+            11.32
+          ]
+        ],
+        "audio": "unit09-questions.mp3"
+      },
+      {
+        "type": "list",
+        "id": "exclamations",
+        "title": "Exclamations",
+        "intro": [
+          "Exclamations show surprise or feeling. Start higher than usual, stress the key word and let your voice fall. Say each one with feeling."
+        ],
+        "prompt": "Click an exclamation to hear it, or play them all:",
+        "audioLabel": "Exclamations from the unit, spoken",
+        "items": [
+          [
+            "Aquesta cervesa és molt amarga!",
+            "stress amarga, surprised",
+            0,
+            3.09
+          ],
+          [
+            "Ara l'entenc!",
+            "pleased: now I understand it",
+            3.52,
+            4.77
+          ],
+          [
+            "És massa cara!",
+            "stress massa, complaining",
+            5.2,
+            6.72
+          ],
+          [
+            "Quina cervesa més bona!",
+            "What a good beer!",
+            7.15,
+            9.35
+          ],
+          [
+            "Salut!",
+            "cheers: two syllables, stress the second",
+            9.78,
+            11.03
+          ]
+        ],
+        "audio": "unit09-exclamations.mp3"
+      }
+    ]
+  },
+  "grammar": {
+    "blocks": [
+      {
+        "type": "h3",
+        "text": "Direct-object pronouns: el, la, els, les, l'"
+      },
+      {
+        "type": "p",
+        "text": "In English you say \"I recommend it\" and the word \"it\" replaces a noun. Catalan does the same with a small word that goes before the verb. It matches the noun it replaces in gender and number. Compare: {{ca|Recomano la rossa.}} and {{ca|La recomano.}}"
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Direct-object pronouns (third person)",
+        "columns": [
+          "Pronoun",
+          "Replaces",
+          "Example"
+        ],
+        "rows": [
+          [
+            "el",
+            "masculine singular (el malt)",
+            "El trobo dolç."
+          ],
+          [
+            "la",
+            "feminine singular (la rossa)",
+            "La recomano."
+          ],
+          [
+            "l'",
+            "singular before a vowel (l'etiqueta)",
+            "Ara l'entenc!"
+          ],
+          [
+            "els",
+            "masculine plural (els malts)",
+            "Els trobo dolços."
+          ],
+          [
+            "les",
+            "feminine plural (les ampolles)",
+            "Les comprem."
+          ]
+        ],
+        "langCols": [
+          0,
+          2
+        ],
+        "boldCols": [
+          0
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Where does it go? Always right before the verb, even in a question or a negative sentence: {{ca|La recomanes?}} {{ca|No la recomano.}} {{ca|Les comprem.}}"
+      },
+      {
+        "type": "p",
+        "text": "You already know two more small words of the same family: {{ca|em}} and {{ca|et}} in {{ca|Em dic Alba}} and {{ca|Com et dius?}}. For now, use only the five in the table. Longer \"strong\" forms such as {{ca|a mi}} or {{ca|a ell}} are for emphasis, and you do not need them yet."
+      },
+      {
+        "type": "h3",
+        "text": "perquè and però"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "**{{ca|Perquè}}** (one word) means \"because\" and gives a reason: {{ca|Perquè demà tinc una reunió d'hora.}}",
+          "**{{ca|Per què?}}** (two words) means \"why?\" and asks for a reason: {{ca|Per què?}}",
+          "**{{ca|Però}}** means \"but\" and adds a contrast: {{ca|Una mica, però és interessant.}} Note the accent: {{ca|però}}."
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Comparisons"
+      },
+      {
+        "type": "p",
+        "text": "To compare two things, put {{ca|més}} (more) or {{ca|menys}} (less) before the adjective, and {{ca|que}} before the second thing. For \"as ... as\" use {{ca|tan ... com}}. The adjective still agrees with the first noun."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Comparing",
+        "columns": [
+          "Pattern",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "més ... que",
+            "more ... than",
+            "La negra és més forta que la rossa."
+          ],
+          [
+            "menys ... que",
+            "less ... than",
+            "La rossa és menys forta que la negra."
+          ],
+          [
+            "tan ... com",
+            "as ... as",
+            "Aquesta cervesa és tan cara com l'altra."
+          ]
+        ],
+        "langCols": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The adjective {{ca|bo}} (good) is special. \"Better\" is {{ca|millor}}, not {{ca|més bo}}: {{ca|La negra és millor que la rossa.}} The plural is {{ca|millors}}."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Replace the noun: Recomano la rossa. = ___ recomano.",
+      "options": [
+        "El",
+        "La",
+        "Les"
+      ],
+      "answer": 1,
+      "explain": "La rossa is feminine singular, so the pronoun is la: La recomano."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Les cerveses? ___ comprem.",
+      "options": [
+        "Els",
+        "La",
+        "Les"
+      ],
+      "answer": 2,
+      "explain": "Cerveses is feminine plural, so the pronoun is les: Les comprem."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "L'etiqueta? Ara ___ entenc.",
+      "options": [
+        "la",
+        "l'",
+        "el"
+      ],
+      "answer": 1,
+      "explain": "Before a vowel, la becomes l': Ara l'entenc."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "El llúpol? Jo ___ trobo amarg. (it, masculine)",
+      "answers": [
+        "el"
+      ],
+      "explain": "Llúpol is masculine singular, so the pronoun is el: El trobo amarg."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "La negra és ___ forta que la rossa. (more)",
+      "answers": [
+        "més"
+      ],
+      "explain": "més ... que means more ... than: més forta que."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Alba no vol alcohol ___ demà té una reunió. (because)",
+      "answers": [
+        "perquè"
+      ],
+      "explain": "Perquè (one word, accent on the e) means because."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "La rossa és lleugera, ___ la negra és forta.",
+      "options": [
+        "perquè",
+        "però",
+        "per què"
+      ],
+      "answer": 1,
+      "explain": "Però means but and marks the contrast between the two beers."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Match each taste word with its meaning.",
+      "pairs": [
+        [
+          "amarg",
+          "bitter"
+        ],
+        [
+          "dolç",
+          "sweet"
+        ],
+        [
+          "àcid",
+          "sour"
+        ],
+        [
+          "lleuger",
+          "light"
+        ],
+        [
+          "afruitat",
+          "fruity"
+        ]
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "Estic d'acord.",
+          "I agree."
+        ],
+        [
+          "No estic d'acord.",
+          "I don't agree."
+        ],
+        [
+          "Tens raó.",
+          "You're right."
+        ],
+        [
+          "Què vol dir llúpol?",
+          "What does llúpol mean?"
+        ],
+        [
+          "Recomano la rossa.",
+          "I recommend the pale one."
+        ]
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "audio": "unit09-d3.mp3",
+      "prompt": "Listen to Dialogue 3 again. What does Jordi say about hops (llúpol) and malt?",
+      "options": [
+        "Both are sour",
+        "Hops are sweet and malt is bitter",
+        "Hops are bitter and malt is sweet"
+      ],
+      "answer": 2,
+      "explain": "Jordi says: El llúpol és amarg i el malt és dolç."
+    }
+  ],
+  "culture": {
+    "title": "Craft beer, taprooms and labels in Catalan",
+    "paragraphs": [
+      "Craft beer, {{ca|cervesa artesana}}, is made in small batches by independent brewers. In recent years Catalonia has seen many small breweries open, and Barcelona has taprooms and specialist bars where you can taste several styles. Some breweries have their own bar next to the tanks, which is why a visit to a {{ca|cervesera}} is a popular plan with friends.",
+      "Many small producers write their beer names and labels in Catalan, so a shelf of bottles is good reading practice. A label usually shows the style, the ingredients such as {{ca|aigua}} (water), {{ca|malt}}, {{ca|llúpol}} (hops) and {{ca|llevat}} (yeast), and the alcohol content. Style names such as IPA or stout are often used in English.",
+      "Non-alcoholic beer, {{ca|cervesa sense alcohol}}, is easy to find in bars and many taprooms, and nobody will mind if you choose it. If you are unsure what to order, ask the staff: {{ca|Què recomaneu?}} (What do you recommend?). A small draught beer is often called a {{ca|canya}}."
+    ],
+    "imageAlt": "Alba, Marta and Jordi share a tasting flight of beers at a wooden table in a small taproom with shiny brewing tanks behind them."
+  },
+  "vocabularyAudio": "unit09-vocab.mp3"
+}

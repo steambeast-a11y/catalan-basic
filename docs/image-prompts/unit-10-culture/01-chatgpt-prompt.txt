@@ -1,0 +1,25 @@
+Create a wide panoramic illustration for the "Culture" section of an adult Catalan language course website. Unit 10 is "Temps lliure i la universitat".
+
+SCENE
+A sunny Saturday morning in a lively square in Gràcia, Barcelona. A colla of castellers in matching white shirts and black sashes is building a human tower, with a dense crowd packed at the base and a small child in a helmet climbing near the top. In the foreground Alba, Marta and Jordi stand among the spectators: Alba holds her hand over her mouth in amazement, Marta points up and explains something, and Jordi cheers with a paper cup of coffee in his hand. Balconies with plants and hanging laundry frame the square. No legible text is needed.
+
+CHARACTERS (only include those the scene names; keep them exactly consistent with the Unit 1 and Unit 2 banners)
+- Alba: the newcomer, late 20s, shoulder-length dark wavy hair, dark red jacket, a dark bag over one shoulder.
+- Marta: early 30s, wavy brown hair in a loose bun, mustard-yellow shirt, gold hoop earrings, a wristwatch.
+- Jordi: early 30s, short dark curly hair, short beard, dark open overshirt over a cream t-shirt.
+
+STYLE
+Match the existing Unit 1 and Unit 2 banners exactly: modern flat editorial illustration with soft shading and clean shapes, friendly and slightly stylised (not photorealistic, no 3D look). Warm, calm palette:
+- warm off-white background tones (#fffdf8, #d9d2c8)
+- deep Catalan red as the main accent (#9a1c1c)
+- muted gold / mustard (#8a6a00 / #e6c15a)
+- dark warm charcoal (#1d1b1a) for outlines and shadows
+- soft sky blue where sky or windows show
+Gentle natural light, slightly muted, not neon. Diverse, kind faces. Real places may be suggested but keep them generic and recognisable by feel, not by exact detail.
+(If you can, attach the Unit 1 banner as a style and character reference.)
+
+COMPOSITION AND FORMAT
+- Wide 3:1 banner (target 2172 x 724 px or 1800 x 600 px). If you can only make 3:2, compose so the top 17% and bottom 17% can be cropped off without losing anything important.
+- Put the main characters and the main action in the centre third. Keep the left and right thirds simpler, because the banner is cropped differently on phones and on the homepage card (which shows the middle two thirds).
+- IMPORTANT: no title, caption, heading, banner label or words like "Unit" or "Culture" anywhere in the picture (the website adds its own headings). No text at all except any tiny hand-lettered signs the scene names. No logos. No watermark. No borders or frames. No legible personal data.
+- Natural hands and faces. Do not show any real person's likeness.

@@ -1,0 +1,11 @@
+Alt text (in tools/units/unit06.py, culture.imageAlt):
+"Alba, Marta and Jordi at a metro entrance in Barcelona; Jordi points at a map while Marta holds up a transport card."
+
+Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
+Save the final file as:  site/public/images/unit-06-culture.webp
+The site picks it up on the next build. It is also used on the homepage card for this unit (cropped to the middle two thirds).
+
+Convert with ffmpeg (a PNG that is about 3:1):
+  ffmpeg -i input.png -vf "scale=1800:600:flags=lanczos" -c:v libwebp -quality 82 site/public/images/unit-06-culture.webp
+If ChatGPT gives 3:2 (1536 x 1024), crop first:
+  ffmpeg -i input.png -vf "crop=1536:512,scale=1800:600:flags=lanczos" -c:v libwebp -quality 82 site/public/images/unit-06-culture.webp

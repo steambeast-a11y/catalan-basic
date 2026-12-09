@@ -1,0 +1,862 @@
+{
+  "number": 8,
+  "slug": "unit-08",
+  "title": "Al mercat",
+  "week": "Week 8",
+  "goal": "Shop for food, ask prices and quantities.",
+  "objectives": [
+    "Say what you want to buy with vull and a quantity",
+    "Use de after words of quantity: un quilo de, una ampolla de, mig quilo de",
+    "Use adverbs of quantity: molt, poc, massa, prou, gens",
+    "Read and say numbers beyond 100 and prices in euros",
+    "Ask how much something costs with quant val, quant costa and quant és",
+    "Pronounce x, tx and final -ig, and hear the final-consonant devoicing"
+  ],
+  "minutes": {
+    "dialogues": 15,
+    "vocabulary": 10,
+    "pronunciation": 8,
+    "grammar": 12,
+    "exercises": 12,
+    "culture": 3
+  },
+  "story": "Alba wants to cook for her new colleagues on Saturday. She plans the dinner with Marta and Jordi, buys fruit and vegetables at the stall of Marta's family, and then tries on clothes at a market stall that Jordi is minding for a cousin.",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Un sopar dissabte",
+      "setting": "At the studio, Alba plans a dinner for Saturday and the three colleagues decide who brings what. Copy for now: {{ca|Jo porto}} (I bring), {{ca|tenen}} (they have) and {{ca|vull fer}} (I want to make). You will meet the verbs properly in Units 4 and 7.",
+      "translations": [
+        "On Saturday I want to have a dinner at my place.",
+        "Good idea! What do you want to prepare?",
+        "I want to make bread with tomato and a salad.",
+        "I'll bring the drinks: water, juice and alcohol-free beer.",
+        "Very good. On Saturday morning shall we go to the market?",
+        "Yes! I want to buy tomatoes, lettuce and fruit.",
+        "Perfect. At my family's stall they have very good fruit.",
+        "I can't go to the market. I'll bring the drinks!"
+      ],
+      "check": {
+        "question": "What will Jordi do for the dinner?",
+        "options": [
+          "Buy the fruit",
+          "Bring the drinks",
+          "Make the bread"
+        ],
+        "answer": 1
+      },
+      "audio": "unit08-d1.mp3"
+    },
+    {
+      "id": "d2",
+      "title": "A la parada de fruita",
+      "setting": "On Saturday morning Marta helps at her family's fruit stall and Alba is the customer. Copy for now: {{ca|Aquí tens}} (here you are) and {{ca|si us plau}} (please).",
+      "translations": [
+        "Good morning! What would you like?",
+        "Good morning! I want half a kilo of tomatoes, please.",
+        "Here you are. Anything else?",
+        "Yes, a lettuce and a kilo of oranges.",
+        "The oranges are two euros fifty a kilo.",
+        "Perfect. How much is it?",
+        "The tomatoes, one euro twenty. The lettuce, one euro thirty. And the oranges, two euros fifty.",
+        "In total it is five euros.",
+        "Here you are. Thank you!"
+      ],
+      "check": {
+        "question": "How much does Alba pay in total?",
+        "options": [
+          "Four euros",
+          "Two euros fifty",
+          "Five euros"
+        ],
+        "answer": 2
+      },
+      "audio": "unit08-d2.mp3"
+    },
+    {
+      "id": "d3",
+      "title": "La parada de roba",
+      "setting": "Jordi is minding his cousin's clothes stall for ten minutes. Alba and Marta stop to look. Copy for now: {{ca|per a mi}} (for me) and {{ca|la vull}} (I want it).",
+      "translations": [
+        "Jordi, how much is this jacket?",
+        "A hundred and twenty euros.",
+        "A hundred and twenty euros! It is too expensive for me.",
+        "And the blue T-shirt? It is very pretty.",
+        "The T-shirt is twenty euros.",
+        "This one, yes! I want it. Do you have the medium size?",
+        "Yes, here you are. Twenty euros, please.",
+        "Here is fifty euros.",
+        "Thanks! And here is your change: thirty euros."
+      ],
+      "check": {
+        "question": "Why doesn't Alba buy the jacket?",
+        "options": [
+          "It is too expensive",
+          "It is too big",
+          "It is not blue"
+        ],
+        "answer": 0
+      },
+      "audio": "unit08-d3.mp3"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ca": "el mercat",
+      "en": "the market",
+      "example": "Dissabte anem al mercat.",
+      "audio": "unit08-v01.mp3"
+    },
+    {
+      "ca": "la parada",
+      "en": "the stall",
+      "example": "La parada de fruita és aquí.",
+      "audio": "unit08-v02.mp3"
+    },
+    {
+      "ca": "el quilo",
+      "en": "the kilo",
+      "example": "Vull un quilo de pomes.",
+      "audio": "unit08-v03.mp3"
+    },
+    {
+      "ca": "el tomàquet",
+      "en": "the tomato",
+      "example": "Vull mig quilo de tomàquets.",
+      "audio": "unit08-v04.mp3"
+    },
+    {
+      "ca": "la taronja",
+      "en": "the orange",
+      "example": "Les taronges són a dos euros el quilo.",
+      "audio": "unit08-v05.mp3"
+    },
+    {
+      "ca": "la fruita",
+      "en": "the fruit",
+      "example": "La fruita és molt bona.",
+      "audio": "unit08-v06.mp3"
+    },
+    {
+      "ca": "l'enciam",
+      "en": "the lettuce",
+      "example": "Vull un enciam, si us plau.",
+      "audio": "unit08-v07.mp3"
+    },
+    {
+      "ca": "el pa",
+      "en": "the bread",
+      "example": "Vull pa amb tomàquet.",
+      "audio": "unit08-v08.mp3"
+    },
+    {
+      "ca": "l'ou",
+      "en": "the egg",
+      "example": "Vull sis ous.",
+      "audio": "unit08-v09.mp3"
+    },
+    {
+      "ca": "la llet",
+      "en": "the milk",
+      "example": "Tinc llet a casa.",
+      "audio": "unit08-v10.mp3"
+    },
+    {
+      "ca": "l'aigua",
+      "en": "the water",
+      "example": "Vull aigua, si us plau.",
+      "audio": "unit08-v11.mp3"
+    },
+    {
+      "ca": "el preu",
+      "en": "the price",
+      "example": "El preu és molt bo.",
+      "audio": "unit08-v12.mp3"
+    },
+    {
+      "ca": "el canvi",
+      "en": "the change (money)",
+      "example": "Aquí tens el canvi.",
+      "audio": "unit08-v13.mp3"
+    },
+    {
+      "ca": "la samarreta",
+      "en": "the T-shirt",
+      "example": "La samarreta és blava.",
+      "audio": "unit08-v14.mp3"
+    },
+    {
+      "ca": "la jaqueta",
+      "en": "the jacket",
+      "example": "La jaqueta és massa cara.",
+      "audio": "unit08-v15.mp3"
+    },
+    {
+      "ca": "els pantalons",
+      "en": "the trousers",
+      "example": "Els pantalons són blaus.",
+      "audio": "unit08-v16.mp3"
+    },
+    {
+      "ca": "car / cara",
+      "en": "expensive",
+      "example": "La jaqueta és cara.",
+      "audio": "unit08-v17.mp3"
+    },
+    {
+      "ca": "barat / barata",
+      "en": "cheap",
+      "example": "La fruita és barata.",
+      "audio": "unit08-v18.mp3"
+    }
+  ],
+  "vocabularyExtras": [
+    {
+      "type": "phrases",
+      "title": "Conversation tools",
+      "intro": [
+        "Shopping is full of numbers, so you will often need to check what you heard. Click a phrase to hear it."
+      ],
+      "items": [
+        {
+          "ca": "Pots repetir el preu, si us plau?",
+          "en": "Can you repeat the price, please?",
+          "audio": "unit08-t01.mp3"
+        },
+        {
+          "ca": "Vull dir dos-cents, no tres-cents.",
+          "en": "I mean two hundred, not three hundred. (correcting yourself)",
+          "audio": "unit08-t02.mp3"
+        },
+        {
+          "ca": "Què vol dir «prou»?",
+          "en": "What does \"prou\" mean?",
+          "audio": "unit08-t03.mp3"
+        },
+        {
+          "ca": "És a dir, mig quilo.",
+          "en": "That is to say, half a kilo. (rephrasing)",
+          "audio": "unit08-t04.mp3"
+        },
+        {
+          "ca": "Un moment, si us plau.",
+          "en": "One moment, please. (taking your turn)",
+          "audio": "unit08-t05.mp3"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "id": "hundreds",
+      "title": "Numbers beyond 100",
+      "intro": [
+        "After 100 the pattern is easy: {{ca|cent}} stays the same, then you add the number you already know. The hundreds from 200 to 900 are the number plus {{ca|-cents}} ({{ca|dos-cents}}, {{ca|tres-cents}}) and end in an {{ca|s}}. Catalan does not use {{ca|i}} after {{ca|cent}}: {{ca|cent vint}}, {{ca|cent trenta-cinc}}. A thousand is {{ca|mil}} and it never changes: {{ca|dos mil}}."
+      ],
+      "prompt": "Click a number to hear it, or play the whole list:",
+      "audioLabel": "Numbers beyond 100, spoken",
+      "ariaLabel": "Numbers beyond 100",
+      "items": [
+        [
+          "100",
+          "cent",
+          0,
+          0.78
+        ],
+        [
+          "200",
+          "dos-cents",
+          1.21,
+          2.51
+        ],
+        [
+          "300",
+          "tres-cents",
+          2.94,
+          4.13
+        ],
+        [
+          "400",
+          "quatre-cents",
+          4.56,
+          5.93
+        ],
+        [
+          "500",
+          "cinc-cents",
+          6.36,
+          7.64
+        ],
+        [
+          "600",
+          "sis-cents",
+          8.07,
+          9.33
+        ],
+        [
+          "700",
+          "set-cents",
+          9.76,
+          11.03
+        ],
+        [
+          "800",
+          "vuit-cents",
+          11.46,
+          12.76
+        ],
+        [
+          "900",
+          "nou-cents",
+          13.19,
+          14.45
+        ],
+        [
+          "1000",
+          "mil",
+          14.88,
+          15.5
+        ],
+        [
+          "120",
+          "cent vint",
+          15.93,
+          16.95
+        ],
+        [
+          "135",
+          "cent trenta-cinc",
+          17.38,
+          18.99
+        ],
+        [
+          "250",
+          "dos-cents cinquanta",
+          19.42,
+          21.24
+        ],
+        [
+          "2000",
+          "dos mil",
+          21.67,
+          22.93
+        ]
+      ],
+      "audio": "unit08-hundreds.mp3"
+    },
+    {
+      "type": "table",
+      "id": "prices",
+      "title": "Saying prices",
+      "intro": [
+        "Say the euros first, then the cents as a plain number: {{ca|un euro vint}} for 1,20 €. Under one euro, use {{ca|cèntims}}. Notice {{ca|un euro}} is singular and {{ca|dos euros}} is plural. In writing, Catalan uses a comma for the decimals: 2,50 €."
+      ],
+      "prompt": "Click a row to hear the price, or play them all:",
+      "audioLabel": "Prices, spoken",
+      "caption": "Prices",
+      "columns": [
+        "Written",
+        "Said aloud",
+        "Example"
+      ],
+      "items": [
+        [
+          "1,20 €",
+          "un euro vint",
+          "half a kilo of tomatoes",
+          0,
+          1.54
+        ],
+        [
+          "1,30 €",
+          "un euro trenta",
+          "a lettuce",
+          1.97,
+          3.63
+        ],
+        [
+          "2,50 €",
+          "dos euros cinquanta",
+          "a kilo of oranges",
+          4.06,
+          6.17
+        ],
+        [
+          "0,80 €",
+          "vuitanta cèntims",
+          "a bread roll",
+          6.6,
+          8.51
+        ],
+        [
+          "20 €",
+          "vint euros",
+          "a T-shirt",
+          8.94,
+          10.36
+        ],
+        [
+          "120 €",
+          "cent vint euros",
+          "a jacket",
+          10.79,
+          12.98
+        ]
+      ],
+      "audio": "unit08-prices.mp3"
+    }
+  ],
+  "pronunciation": {
+    "blocks": [
+      {
+        "type": "table",
+        "id": "xtx",
+        "title": "x and tx",
+        "intro": [
+          "At the start of a word and between vowels, the letter {{ca|x}} sounds like English \"sh\". The letters {{ca|tx}} together sound like English \"ch\". At the end of a word {{ca|x}} is also \"sh\", as in {{ca|peix}}. In a few learned words, such as {{ca|taxi}}, {{ca|x}} is pronounced like {{ca|ks}}."
+        ],
+        "prompt": "Click a row to hear that word, or play them all:",
+        "audioLabel": "x and tx in example words, spoken",
+        "caption": "x and tx",
+        "columns": [
+          "Sound",
+          "Word",
+          "Meaning"
+        ],
+        "items": [
+          [
+            "x = sh",
+            "xocolata",
+            "chocolate",
+            0,
+            1.36
+          ],
+          [
+            "x = sh",
+            "caixa",
+            "box, checkout",
+            1.79,
+            2.45
+          ],
+          [
+            "x = sh",
+            "peix",
+            "fish",
+            2.88,
+            3.5
+          ],
+          [
+            "tx = ch",
+            "cotxe",
+            "car",
+            3.93,
+            4.58
+          ],
+          [
+            "tx = ch",
+            "butxaca",
+            "pocket",
+            5.01,
+            6.03
+          ],
+          [
+            "tx = ch",
+            "despatx",
+            "office",
+            6.46,
+            7.88
+          ]
+        ],
+        "audio": "unit08-xtx.mp3"
+      },
+      {
+        "type": "list",
+        "id": "ig",
+        "title": "The ending -ig",
+        "intro": [
+          "At the end of a word, {{ca|ig}} after a vowel sounds like {{ca|tx}}, that is \"ch\". You already met this in the surname {{ca|Puig}}. You will need it for {{ca|mig}} (half), as in {{ca|mig quilo}}. Its feminine form is {{ca|mitja}}."
+        ],
+        "prompt": "Click a word to hear it, or play them all:",
+        "audioLabel": "Words ending in -ig, spoken",
+        "items": [
+          [
+            "mig",
+            "half: sounds like mitch",
+            0,
+            0.9
+          ],
+          [
+            "maig",
+            "May: sounds like mahtch",
+            1.33,
+            2.1
+          ],
+          [
+            "puig",
+            "hill, and Alba's surname: sounds like pootch",
+            2.53,
+            3.15
+          ],
+          [
+            "passeig",
+            "walk, avenue: pa-SETCH",
+            3.58,
+            4.51
+          ],
+          [
+            "vaig",
+            "I go: sounds like vahtch",
+            4.94,
+            6.01
+          ]
+        ],
+        "audio": "unit08-ig.mp3"
+      },
+      {
+        "type": "table",
+        "id": "voice",
+        "title": "Voicing at the end of a word",
+        "intro": [
+          "At the end of a word, {{ca|d}} sounds like {{ca|t}} and {{ca|g}} sounds like {{ca|k}}. The written letter comes back in the feminine form, where the consonant is no longer last. So {{ca|barat}} ends in the same sound as {{ca|verd}}. Spelling is your clue: the feminine tells you the real letter."
+        ],
+        "prompt": "Click a row to hear that word, or play them all:",
+        "audioLabel": "Final consonants in example words, spoken",
+        "caption": "Final d and g",
+        "columns": [
+          "Rule",
+          "Word",
+          "Meaning"
+        ],
+        "items": [
+          [
+            "final d sounds like t",
+            "verd",
+            "green",
+            0,
+            0.96
+          ],
+          [
+            "the d comes back",
+            "verda",
+            "green (feminine)",
+            1.39,
+            2.18
+          ],
+          [
+            "final d sounds like t",
+            "fred",
+            "cold",
+            2.61,
+            3.34
+          ],
+          [
+            "the d comes back",
+            "freda",
+            "cold (feminine)",
+            3.77,
+            4.51
+          ],
+          [
+            "final g sounds like k",
+            "llarg",
+            "long",
+            4.94,
+            5.73
+          ],
+          [
+            "the g comes back",
+            "llarga",
+            "long (feminine)",
+            6.16,
+            7.25
+          ]
+        ],
+        "audio": "unit08-voice.mp3"
+      }
+    ]
+  },
+  "grammar": {
+    "blocks": [
+      {
+        "type": "h3",
+        "text": "Saying how much: quantity words and de"
+      },
+      {
+        "type": "p",
+        "text": "In the market you say what you want with {{ca|vull}} (from {{ca|voler}}, Unit 7) and a quantity. When a word of measure or container comes before the thing, put {{ca|de}} between them. Before a vowel, {{ca|de}} becomes {{ca|d'}}."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Quantity + de",
+        "columns": [
+          "Quantity",
+          "Example",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "un quilo de",
+            "un quilo de taronges",
+            "a kilo of oranges"
+          ],
+          [
+            "mig quilo de",
+            "mig quilo de tomàquets",
+            "half a kilo of tomatoes"
+          ],
+          [
+            "una ampolla de",
+            "una ampolla d'aigua",
+            "a bottle of water"
+          ],
+          [
+            "un litre de",
+            "un litre de llet",
+            "a litre of milk"
+          ],
+          [
+            "una dotzena de",
+            "una dotzena d'ous",
+            "a dozen eggs"
+          ],
+          [
+            "un paquet de",
+            "un paquet de pasta",
+            "a packet of pasta"
+          ]
+        ],
+        "langCols": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Words for parts come from the numerals. {{ca|mig}} is \"half\" before a masculine word ({{ca|mig quilo}}), and {{ca|mitja}} before a feminine word ({{ca|mitja ampolla}}). A quarter is {{ca|un quart}}, a third is {{ca|un terç}}: {{ca|un quart de quilo}}. Three quarters is {{ca|tres quarts}}."
+      },
+      {
+        "type": "p",
+        "text": "When you buy things you can also just say the number: {{ca|Vull un enciam.}} {{ca|Vull sis ous.}} To be polite, add {{ca|si us plau}}. A more polite way to say \"I would like\" is {{ca|voldria}}: copy it for now."
+      },
+      {
+        "type": "h3",
+        "text": "Adverbs of quantity"
+      },
+      {
+        "type": "p",
+        "text": "These words say how much or how little. Before an adjective or a verb they never change: {{ca|La jaqueta és massa cara.}} Before a noun, {{ca|molt}} and {{ca|poc}} agree with it like an adjective, while {{ca|massa}}, {{ca|prou}}, {{ca|més}} and {{ca|menys}} stay the same."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Adverbs of quantity",
+        "columns": [
+          "Word",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "molt (molta, molts, moltes)",
+            "very, a lot of",
+            "molta fruita, molts tomàquets"
+          ],
+          [
+            "poc (poca, pocs, poques)",
+            "little, few",
+            "poca llet, pocs ous"
+          ],
+          [
+            "massa",
+            "too, too much",
+            "massa cara, massa pa"
+          ],
+          [
+            "prou",
+            "enough",
+            "Prou pa?"
+          ],
+          [
+            "una mica (de)",
+            "a little, a bit of",
+            "una mica de sal"
+          ],
+          [
+            "més / menys",
+            "more / less",
+            "més fruita, menys sucre"
+          ],
+          [
+            "gens (de)",
+            "none at all (with no)",
+            "No tinc gens de pa."
+          ]
+        ],
+        "langCols": [
+          0,
+          2
+        ]
+      },
+      {
+        "type": "h3",
+        "text": "Asking the price"
+      },
+      {
+        "type": "p",
+        "text": "Use {{ca|Quant val?}} or {{ca|Quant costa?}} for one thing, and {{ca|Quant valen?}} or {{ca|Quant costen?}} for several: {{ca|Quant val aquesta jaqueta?}} {{ca|Quant valen els pantalons?}} To ask for the total, say {{ca|Quant és?}} The answer is {{ca|Són cinc euros.}} or just the number, as in the dialogue: {{ca|Cent vint euros.}}"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "What does \"mig quilo de tomàquets\" mean?",
+      "options": [
+        "A kilo of tomatoes",
+        "Half a kilo of tomatoes",
+        "A quarter of a kilo of tomatoes"
+      ],
+      "answer": 1,
+      "explain": "Mig means half: mig quilo is half a kilo."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Complete: Vull un quilo ___ pomes.",
+      "answers": [
+        "de"
+      ],
+      "explain": "After a quantity word you use de: un quilo de pomes."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Choose: una ampolla ___ aigua",
+      "options": [
+        "de",
+        "d'",
+        "del"
+      ],
+      "answer": 1,
+      "explain": "Aigua starts with a vowel, so de becomes d': una ampolla d'aigua."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "La jaqueta és ___ cara. (too expensive)",
+      "options": [
+        "massa",
+        "prou",
+        "gens"
+      ],
+      "answer": 0,
+      "explain": "Massa means \"too\": massa cara."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Choose the right form: Vull ___ fruita. (a lot of)",
+      "options": [
+        "molt",
+        "molts",
+        "molta"
+      ],
+      "answer": 2,
+      "explain": "Fruita is feminine singular, so molta fruita."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Match each number with its name.",
+      "pairs": [
+        [
+          "100",
+          "cent"
+        ],
+        [
+          "200",
+          "dos-cents"
+        ],
+        [
+          "300",
+          "tres-cents"
+        ],
+        [
+          "500",
+          "cinc-cents"
+        ],
+        [
+          "1000",
+          "mil"
+        ]
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Complete: Quant ___ aquests pantalons?",
+      "answers": [
+        "valen",
+        "costen"
+      ],
+      "explain": "Pantalons is plural, so you use valen (or costen)."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Match each price with the words.",
+      "pairs": [
+        [
+          "1,20 €",
+          "un euro vint"
+        ],
+        [
+          "2,50 €",
+          "dos euros cinquanta"
+        ],
+        [
+          "0,80 €",
+          "vuitanta cèntims"
+        ],
+        [
+          "120 €",
+          "cent vint euros"
+        ]
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Which question asks for the total at the stall?",
+      "options": [
+        "Alguna cosa més?",
+        "Què vols?",
+        "Quant és?"
+      ],
+      "answer": 2,
+      "explain": "Quant és? asks how much you must pay. Alguna cosa més? means \"Anything else?\""
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "audio": "unit08-d3.mp3",
+      "prompt": "Listen to Dialogue 3 again. How much is the T-shirt?",
+      "options": [
+        "Setze euros",
+        "Vint euros",
+        "Cent vint euros"
+      ],
+      "answer": 1,
+      "explain": "Jordi says: La samarreta val vint euros. The jacket is the one that costs cent vint euros."
+    }
+  ],
+  "culture": {
+    "title": "Markets, pa amb tomàquet and the seasons",
+    "paragraphs": [
+      "Barcelona has dozens of municipal markets, usually in covered buildings in the middle of a neighbourhood. The most famous is {{ca|La Boqueria}}, just off La Rambla, which is full of visitors. Many people prefer their local {{ca|mercat}}, such as Santa Caterina, near the Born, with its colourful wavy roof. Markets are busiest in the morning, and opening hours vary from market to market.",
+      "The classic Catalan snack is {{ca|pa amb tomàquet}}: a slice of bread rubbed with a ripe tomato, then a little olive oil and salt. People eat it with cheese or cured meats, or on its own. Some people toast the bread first, and some rub it with a little garlic. It is also what Alba will serve at her dinner.",
+      "Catalan cooking follows the seasons, and market stalls show it. In late winter and early spring there are {{ca|calçots}}, a kind of long spring onion that is grilled and eaten with a sauce called {{ca|romesco}} at a gathering called a {{ca|calçotada}}. In autumn the stalls fill with mushrooms, {{ca|bolets}}, and in summer with fruit. Asking the stallholder what is good this week is a very normal thing to do."
+    ],
+    "imageAlt": "Alba, Marta and Jordi at a busy fruit and vegetable stall in a covered Barcelona market, with Marta weighing tomatoes behind the counter."
+  },
+  "vocabularyAudio": "unit08-vocab.mp3"
+}

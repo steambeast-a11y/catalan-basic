@@ -1,0 +1,18 @@
+Style guide for every image in the course (reuse for Units 2-12)
+
+Website theme
+  Light: background #fffdf8, text #1d1b1a, lines #d9d2c8, accent red #9a1c1c, gold #8a6a00
+  Dark:  background #151413, text #f3efe9, accent coral #ff8a80, gold #e6c15a
+  Images must read well on both the light and the dark page, so avoid pure white edges and avoid large flat black areas.
+
+Look: flat editorial illustration, soft shading, warm and calm, Barcelona light. Not photoreal. No text in images.
+
+Recurring characters (keep consistent)
+  Alba   - newcomer, late 20s, shoulder-length dark hair, programmer
+  Marta  - early 30s, project manager, confident and kind
+  Jordi  - early 30s, beard, designer, friendly and a bit jokey
+Setting: small design studio in Poblenou, Barcelona; bars and brewery taps after work.
+
+Formats used on the site
+  Culture banner  3:1   1800 x 600   site/public/images/unit-NN-culture.webp
+  Unit card       16:10 (landing page)

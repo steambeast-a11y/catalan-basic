@@ -1,0 +1,287 @@
+#!/usr/bin/env python3
+"""Unit 11: La festa major.  Run: python3 tools/units/unit11.py"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from unitlib import build
+
+DIALOGUES = {
+    'd1': [
+        ('Marta', "Alba, enhorabona pel projecte!"),
+        ('Jordi', "Sí, felicitats! Ahir vas fer una presentació fantàstica."),
+        ('Alba', "Moltes gràcies! Vaig estar molt nerviosa."),
+        ('Marta', "Vas parlar molt bé. El client va estar content."),
+        ('Alba', "De debò? Quina alegria!"),
+        ('Jordi', "Hem de celebrar-ho! Un cafè o un suc per a tothom?"),
+        ('Alba', "Un suc de taronja per a mi, gràcies!"),
+    ],
+    'd2': [
+        ('Jordi', "Alba, què vas fer el cap de setmana passat?"),
+        ('Alba', "Dissabte vaig anar a la Festa Major de Gràcia amb la Marta."),
+        ('Marta', "Vam veure uns carrers decorats preciosos!"),
+        ('Jordi', "Quina sort! Jo vaig dormir tot el dia."),
+        ('Alba', "Vam ballar a la plaça fins a la una de la nit."),
+        ('Jordi', "I va fer bon temps?"),
+        ('Marta', "Sí, va fer molta calor! Vam beure molta aigua."),
+    ],
+    'd3': [
+        ('Marta', "Alba, estàs mullada! Què va passar?"),
+        ('Alba', "Vaig sortir de casa sense paraigua i va ploure molt."),
+        ('Jordi', "Ahir també va ploure. Jo vaig portar el paraigua i la jaqueta."),
+        ('Marta', "Avui fa fred i fa vent. Tinc un jersei a l'oficina. El vols?"),
+        ('Alba', "Sí, moltes gràcies! Quin canvi de temps!"),
+        ('Jordi', "Fa dos dies va fer calor i vam anar a la platja. Avui fa fred!"),
+        ('Marta', "Així és el temps a Barcelona!"),
+    ],
+}
+
+UNIT = {
+    'number': 11,
+    'slug': 'unit-11',
+    'title': 'La festa major',
+    'week': 'Week 11',
+    'goal': 'Congratulate people and tell what happened.',
+    'objectives': [
+        'Congratulate people and answer when someone congratulates you',
+        'Tell what happened with the past tense vaig + infinitive',
+        'Use time expressions of the past: ahir, la setmana passada, fa dos dies',
+        'Talk about the weather and about clothes',
+        'Make a story sound natural with the right sentence intonation',
+    ],
+    'minutes': {'dialogues': 15, 'vocabulary': 10, 'pronunciation': 8, 'grammar': 12, 'exercises': 12, 'culture': 3},
+    'story': "Alba's first big presentation goes well and her colleagues congratulate her. On Monday she tells Jordi about the weekend at the Festa Major de Gràcia, and a rainy morning ends with a borrowed jumper. In these dialogues you will meet the past tense in use. Some forms, like 'Hem de celebrar-ho' and 'El vols?', are only there to sound natural, so just copy them for now.",
+    'dialogues': [
+        {
+            'id': 'd1', 'title': 'Enhorabona!',
+            'setting': "Alba's colleagues congratulate her on her presentation, and they celebrate at the coffee machine.",
+            'translations': [
+                "Alba, congratulations on the project!",
+                "Yes, congratulations! Yesterday you gave a fantastic presentation.",
+                "Thank you very much! I was very nervous.",
+                "You spoke very well. The client was happy.",
+                "Really? What a joy!",
+                "We have to celebrate! A coffee or a juice for everyone?",
+                "An orange juice for me, thanks!",
+            ],
+            'check': {'question': 'What does Alba want to drink?', 'options': ['Orange juice', 'Coffee', 'Alcohol-free beer'], 'answer': 0},
+        },
+        {
+            'id': 'd2', 'title': 'El cap de setmana',
+            'setting': 'On Monday morning Jordi asks what the others did at the weekend.',
+            'translations': [
+                "Alba, what did you do last weekend?",
+                "On Saturday I went to the Festa Major de Gràcia with Marta.",
+                "We saw some beautiful decorated streets!",
+                "Lucky you! I slept all day.",
+                "We danced in the square until one in the morning.",
+                "And was the weather good?",
+                "Yes, it was very hot! We drank a lot of water.",
+            ],
+            'check': {'question': 'Where did Alba and Marta dance?', 'options': ['On the beach', 'In the square', 'At the office'], 'answer': 1},
+        },
+        {
+            'id': 'd3', 'title': 'Quin canvi de temps!',
+            'setting': 'Alba arrives at the office wet from the rain.',
+            'translations': [
+                "Alba, you're wet! What happened?",
+                "I left home without an umbrella and it rained a lot.",
+                "It rained yesterday too. I brought my umbrella and my jacket.",
+                "Today it's cold and windy. I have a jumper at the office. Do you want it?",
+                "Yes, thank you very much! What a change in the weather!",
+                "Two days ago it was hot and we went to the beach. Today it's cold!",
+                "That's the weather in Barcelona!",
+            ],
+            'check': {'question': 'Why is Alba wet?', 'options': ['She went to the beach', 'She forgot her jacket', 'She went out without an umbrella'], 'answer': 2},
+        },
+    ],
+    'vocabulary': [
+        {'ca': 'la festa', 'en': 'party, festival', 'example': 'La festa és a la plaça.'},
+        {'ca': 'la festa major', 'en': "a town or neighbourhood's main festival", 'example': "La Festa Major de Gràcia és a l'agost."},
+        {'ca': 'el cap de setmana', 'en': 'the weekend', 'example': 'El cap de setmana vaig dormir molt.'},
+        {'ca': 'ahir', 'en': 'yesterday', 'example': 'Ahir vaig treballar.'},
+        {'ca': "abans-d'ahir", 'say': "abans d'ahir", 'en': 'the day before yesterday', 'example': "Abans-d'ahir vaig anar al cinema."},
+        {'ca': 'la setmana passada', 'en': 'last week', 'example': 'La setmana passada va fer sol.'},
+        {'ca': 'fa dos dies', 'en': 'two days ago', 'example': 'Fa dos dies vam anar a la platja.'},
+        {'ca': 'el temps', 'en': 'the weather (also: time)', 'example': 'Quin temps fa avui?'},
+        {'ca': 'fa calor', 'en': "it's hot", 'example': "A l'agost fa molta calor."},
+        {'ca': 'fa fred', 'en': "it's cold", 'example': 'Avui fa fred.'},
+        {'ca': 'fa sol', 'en': "it's sunny", 'example': 'Diumenge va fer sol.'},
+        {'ca': 'fa vent', 'en': "it's windy", 'example': 'Avui fa vent.'},
+        {'ca': 'ploure', 'en': 'to rain (it rains: plou)', 'example': 'Ahir va ploure molt.'},
+        {'ca': 'el paraigua', 'en': 'the umbrella', 'example': 'Porto el paraigua.'},
+        {'ca': 'la jaqueta', 'en': 'the jacket', 'example': 'La jaqueta és a la cadira.'},
+        {'ca': 'el jersei', 'en': 'the jumper, sweater', 'example': 'Tinc un jersei a casa.'},
+        {'ca': 'la samarreta', 'en': 'the T-shirt', 'example': 'Tinc calor amb la samarreta.'},
+        {'ca': 'les sabates', 'en': 'the shoes', 'example': 'Les sabates són mullades.'},
+    ],
+    'vocabularyExtras': [
+        {
+            'type': 'phrases', 'title': 'Congratulating',
+            'intro': ['Catalan has a few set phrases for good news and celebrations. Click a phrase to hear it.'],
+            'items': [
+                {'ca': 'Felicitats!', 'en': 'Congratulations! (also: happy birthday)'},
+                {'ca': 'Enhorabona!', 'en': 'Congratulations! (for an achievement)'},
+                {'ca': 'Bon aniversari!', 'en': 'Happy birthday!'},
+                {'ca': 'Bona Festa Major!', 'en': 'Have a good festival!'},
+                {'ca': 'Moltes gràcies!', 'en': 'Thank you very much!'},
+                {'ca': 'Igualment!', 'en': 'Likewise! The same to you!'},
+            ],
+        },
+        {
+            'type': 'phrases', 'title': 'Conversation tools',
+            'intro': ['Phrases for telling a story. Click a phrase to hear it. {{ca|Deixa\'m acabar}} contains small words you will meet later, so just copy it for now.'],
+            'items': [
+                {'ca': 'I després, què va passar?', 'en': 'And then, what happened?'},
+                {'ca': "Un moment, deixa'm acabar!", 'en': 'One moment, let me finish! (keeping your turn)'},
+                {'ca': 'Vull dir dissabte.', 'en': 'I mean Saturday. (correcting yourself)'},
+                {'ca': 'És a dir, ahir.', 'en': 'That is, yesterday. (rephrasing)'},
+                {'ca': 'Vols dir que va ploure?', 'en': 'Do you mean it rained? (checking what you understood)'},
+            ],
+        },
+        {
+            'type': 'list', 'id': 'when', 'title': 'More ways to say when',
+            'intro': ['Time expressions help you place a story in the past. Click one to hear it.'],
+            'prompt': 'Click an expression to hear it, or play them all:',
+            'audioLabel': 'Time expressions of the past, spoken',
+            'items': [
+                ['aquest matí', 'this morning'],
+                ['fa una hora', 'an hour ago'],
+                ['dilluns passat', 'last Monday'],
+                ['el mes passat', 'last month'],
+                ["l'any passat", 'last year'],
+                ['fa dos anys', 'two years ago'],
+            ],
+            'say': ['aquest matí', 'fa una hora', 'dilluns passat', 'el mes passat', "l'any passat", 'fa dos anys'],
+        },
+    ],
+    'pronunciation': {'blocks': [
+        {
+            'type': 'grid', 'id': 'vaig', 'title': 'The helper forms: vaig, vas, va, vam, vau, van',
+            'intro': [
+                'In Central Catalan the letter {{ca|v}} sounds like {{ca|b}}, so {{ca|va}} sounds like {{ca|ba}}. The {{ca|ig}} at the end of {{ca|vaig}} sounds like {{ca|tx}}, as in English "church". Say the six forms aloud.',
+            ],
+            'prompt': 'Click a form to hear it, or play them all:',
+            'audioLabel': 'The six forms of the past helper, spoken',
+            'ariaLabel': 'Past helper forms',
+            'items': [
+                ['jo', 'vaig', '/ˈbatʃ/'], ['tu', 'vas', '/ˈbas/'], ['ell, ella', 'va', '/ˈba/'],
+                ['nosaltres', 'vam', '/ˈbam/'], ['vosaltres', 'vau', '/ˈbaw/'], ['ells, elles', 'van', '/ˈban/'],
+            ],
+            'say': ['vaig', 'vas', 'va', 'vam', 'vau', 'van'],
+        },
+        {
+            'type': 'table', 'id': 'story', 'title': 'The melody of a story',
+            'intro': [
+                'When you tell a story you speak in short groups of words. In a statement, the voice usually goes down at the very end. In the middle of the story, when more is coming, the voice stays level or rises a little. Listen to a short story in three parts and copy the melody.',
+            ],
+            'prompt': 'Click a row to hear that sentence, or play them all:',
+            'audioLabel': 'A short story in three parts, spoken',
+            'caption': 'A story in three parts', 'columns': ['Part', 'Sentence', 'Melody'],
+            'items': [
+                ['First', 'Dissabte vaig anar a la plaça', 'level or a small rise: more to come'],
+                ['Next', 'Vaig ballar amb la Marta', 'level or a small rise: more to come'],
+                ['Last', 'Vam tornar a casa molt tard', 'falls at the end: the story is finished'],
+            ],
+            'say': ['Dissabte vaig anar a la plaça', 'Vaig ballar amb la Marta', 'Vam tornar a casa molt tard'],
+        },
+        {
+            'type': 'list', 'id': 'excl', 'title': 'Exclamations and congratulations',
+            'intro': ['Exclamations are full of feeling, so the voice is a little higher and lively on the stressed word. Say them with a smile.'],
+            'prompt': 'Click an expression to hear it, or play them all:',
+            'audioLabel': 'Exclamations and congratulations, spoken',
+            'items': [
+                ['Felicitats', 'stress on the second syllable: fe-li-ci-TATS'],
+                ['Enhorabona', 'the h is silent: en-o-ra-BO-na'],
+                ['Quina sort', 'what luck: lively on SOR'],
+                ['Quin canvi de temps', 'what a change in the weather'],
+                ['Quina alegria', 'what a joy'],
+                ['Bona Festa Major', 'stress the last word: MA-jor'],
+            ],
+            'say': ['Felicitats', 'Enhorabona', 'Quina sort', 'Quin canvi de temps', 'Quina alegria', 'Bona Festa Major'],
+        },
+    ]},
+    'grammar': {'blocks': [
+        {'type': 'h3', 'text': 'Telling what happened: vaig + infinitive'},
+        {'type': 'p', 'text': 'You know {{ca|anar}} (to go) from Unit 6: {{ca|vaig}}, {{ca|vas}}, {{ca|va}}. In Catalan the same little word also builds a past tense. Put a form of {{ca|anar}} first, then the infinitive of the verb that tells what happened. This is called the periphrastic past, and it is the most common way to say what happened in Catalan.'},
+        {
+            'type': 'grammar-table', 'caption': 'The past tense: helper + infinitive', 'columns': ['Pronoun', 'Helper', 'Example'],
+            'rows': [
+                ['jo', 'vaig', 'vaig dormir'], ['tu', 'vas', 'vas fer'], ['ell / ella', 'va', 'va ploure'],
+                ['nosaltres', 'vam', 'vam ballar'], ['vosaltres', 'vau', 'vau veure'], ['ells / elles', 'van', 'van sortir'],
+            ],
+            'langCols': [0, 1, 2], 'boldCols': [1],
+        },
+        {'type': 'p', 'text': 'Only the helper changes with the person. The infinitive stays the same: {{ca|vaig ballar}}, {{ca|vam ballar}}. Four forms are the same as in the present of {{ca|anar}}, but for {{ca|nosaltres}} and {{ca|vosaltres}} the past uses {{ca|vam}} and {{ca|vau}}, not {{ca|anem}} and {{ca|aneu}}.'},
+        {'type': 'p', 'text': 'Compare {{ca|Vaig a la festa.}} (I am going to the festival: present) with {{ca|Vaig anar a la festa.}} (I went to the festival: past). When the infinitive follows {{ca|vaig}}, it is the past. Both parts can be {{ca|anar}}: {{ca|vaig anar}}, {{ca|vam anar}}.'},
+        {'type': 'p', 'text': 'For a negative sentence put {{ca|no}} before the helper: {{ca|No vaig dormir.}} For a question, use a question word or a rising voice: {{ca|Què vas fer?}} {{ca|Vas anar a la festa?}}'},
+        {'type': 'h3', 'text': 'Time expressions of the past'},
+        {
+            'type': 'grammar-table', 'caption': 'When it happened', 'columns': ['Expression', 'Meaning', 'Example'],
+            'rows': [
+                ['ahir', 'yesterday', 'Ahir vas fer una presentació.'],
+                ["abans-d'ahir", 'the day before yesterday', "Abans-d'ahir vaig treballar."],
+                ['aquest matí', 'this morning', 'Aquest matí va ploure.'],
+                ['la setmana passada', 'last week', 'La setmana passada va fer sol.'],
+                ['el cap de setmana passat', 'last weekend', 'El cap de setmana passat vam ballar.'],
+                ['fa dos dies', 'two days ago', 'Fa dos dies vam anar a la platja.'],
+                ['dissabte', 'on Saturday', 'Dissabte vaig anar a la festa.'],
+            ],
+            'langCols': [0, 2],
+        },
+        {'type': 'p', 'text': '{{ca|fa}} plus a time means "ago", and it can go at the start or at the end: {{ca|Fa dos dies vam anar a la platja.}} or {{ca|Vam anar a la platja fa dos dies.}} A day of the week has no article: {{ca|dissabte}}, {{ca|diumenge}}.'},
+        {'type': 'h3', 'text': 'The weather'},
+        {'type': 'p', 'text': 'Most weather phrases use {{ca|fer}} (to do, make): {{ca|fa calor}}, {{ca|fa fred}}, {{ca|fa sol}}, {{ca|fa vent}}, {{ca|fa bon temps}}. Rain has its own verb: {{ca|plou}}. To talk about the past, make the weather phrase past with the same pattern: {{ca|Ahir va fer calor.}} {{ca|Ahir va ploure.}}'},
+        {
+            'type': 'grammar-table', 'caption': 'Weather, now and in the past', 'columns': ['Now', 'In the past', 'Meaning'],
+            'rows': [
+                ['Fa calor.', 'Va fer calor.', 'It is hot / It was hot.'],
+                ['Fa fred.', 'Va fer fred.', 'It is cold / It was cold.'],
+                ['Fa sol.', 'Va fer sol.', 'It is sunny / It was sunny.'],
+                ['Fa vent.', 'Va fer vent.', 'It is windy / It was windy.'],
+                ['Plou.', 'Va ploure.', 'It rains / It rained.'],
+            ],
+            'langCols': [0, 1],
+        },
+    ]},
+    'exercises': [
+        {'id': 'e1', 'type': 'choice', 'prompt': 'Complete: Ahir jo ___ ballar a la plaça.', 'options': ['vas', 'vaig', 'vam'], 'answer': 1, 'explain': 'With jo, the helper is vaig: vaig ballar.'},
+        {'id': 'e2', 'type': 'choice', 'prompt': 'Complete: Nosaltres ___ veure els carrers decorats.', 'options': ['vam', 'van', 'vau'], 'answer': 0, 'explain': 'With nosaltres, the helper is vam: vam veure.'},
+        {'id': 'e3', 'type': 'gap', 'prompt': 'Complete: Tu ___ fer una presentació fantàstica.', 'answers': ['vas'], 'explain': 'With tu, the helper is vas: vas fer.'},
+        {'id': 'e4', 'type': 'gap', 'prompt': 'Complete: Ahir ___ ploure molt.', 'answers': ['va'], 'explain': 'Weather has no person, so it uses va: va ploure.'},
+        {'id': 'e5', 'type': 'choice', 'prompt': 'Which sentence tells what happened in the past?', 'options': ['Vaig a la festa.', 'Vaig anar a la festa.', 'Vull anar a la festa.'], 'answer': 1, 'explain': 'Vaig + infinitive (vaig anar) is the past: I went. Vaig a is the present: I am going.'},
+        {'id': 'e6', 'type': 'choice', 'prompt': 'Complete: ___ dos dies vam anar a la platja.', 'options': ['Passat', 'Ahir', 'Fa'], 'answer': 2, 'explain': 'Fa dos dies means two days ago.'},
+        {
+            'id': 'e7', 'type': 'match', 'prompt': 'Match each weather phrase with its meaning.',
+            'pairs': [['fa calor', "it's hot"], ['fa fred', "it's cold"], ['plou', 'it rains'], ['fa vent', "it's windy"]],
+        },
+        {
+            'id': 'e8', 'type': 'match', 'prompt': 'Match each item of clothing with its meaning.',
+            'pairs': [['la jaqueta', 'the jacket'], ['el jersei', 'the jumper'], ['la samarreta', 'the T-shirt'], ['les sabates', 'the shoes']],
+        },
+        {'id': 'e9', 'type': 'choice', 'prompt': 'Your colleague has just finished an important project. What do you say?', 'options': ['Fins demà!', 'Perdona!', 'Enhorabona!'], 'answer': 2, 'explain': 'Enhorabona! congratulates someone on an achievement.'},
+        {'id': 'e10', 'type': 'choice', 'audio': 'unit11-d2.mp3', 'prompt': 'Listen to Dialogue 2 again. What did Jordi do at the weekend?', 'options': ['He danced in the square', 'He slept all day', 'He worked all weekend'], 'answer': 1, 'explain': 'Jordi says: Jo vaig dormir tot el dia.'},
+    ],
+    'culture': {
+        'title': 'Sant Jordi, festes majors and fire',
+        'paragraphs': [
+            'On 23 April Catalonia celebrates {{ca|Sant Jordi}}, Saint George. It is a working day, but the streets fill with stalls selling books and roses. Traditionally a rose is given to a loved one and a book is given in return, and today many people give both to friends and family. You can say {{ca|Bon Sant Jordi!}} to people you meet.',
+            'Many towns and neighbourhoods have a {{ca|festa major}}, a main festival with music, dancing and activities in the streets and squares. In Barcelona, the Festa Major de Gràcia takes place in August: neighbours decorate whole streets with handmade decorations, and the streets then welcome visitors, concerts and dancing. Barcelona\'s big city festival is La Mercè, in September.',
+            'Many festivals include a {{ca|correfoc}}, a "fire run", where people dressed as devils run through the streets with fireworks and drums; spectators wear old cotton clothes and cover their heads. In autumn, around 1 November, families celebrate the {{ca|Castanyada}} with roasted chestnuts, sweet potatoes and small sweets called {{ca|panellets}}.',
+        ],
+        'imageAlt': 'Alba, Marta and Jordi walk through a narrow Gràcia street full of handmade paper decorations, with a bookstall and roses nearby.',
+    },
+    'imageScene': "A narrow street in the Gràcia neighbourhood of Barcelona during the Festa Major, covered from side to side with colourful handmade paper and recycled-material decorations. Alba, Marta and Jordi walk slowly down the middle of the street with their heads tilted up, smiling. Alba holds a single red rose, Marta carries a book, and Jordi holds a paper cup of orange juice. Neighbours sit on small balconies and children play under the decorations. Late afternoon sunshine, warm summer light. No readable text, at most a tiny hand-lettered street sign.",
+    'reviewNotes': [
+        'Periphrastic past forms: vaig, vas, va, vam, vau, van (and the choice not to teach the alternative forms such as "varem" or the longer "vàrem").',
+        'IPA /ˈbatʃ/ for vaig and the other helper forms (Central Catalan: v pronounced b, final -ig as /tʃ/).',
+        'Intonation claims in the pronunciation block (level or slightly rising in non-final parts of a story, falling at the end; lively exclamations) are simplified: please check they are acceptable for a beginner.',
+        'Phrases: "Bona Festa Major!", "Bon Sant Jordi!", "Vols dir que va ploure?", "És a dir, ahir.", "Vull dir dissabte.", "Un moment, deixa\'m acabar!", "Igualment!" as a reply to "Bona Festa Major!".',
+        'Dialogue wording: "Hem de celebrar-ho!", "per a tothom", "Vam veure uns carrers decorats preciosos!", "Quin canvi de temps!", "fins a la una de la nit", "va fer molta calor", "Vaig estar molt nerviosa" (estar with feelings).',
+        'Grammar claim that "fa + time" can go at the start or end of the sentence and that days of the week take no article.',
+        'Culture: Sant Jordi (23 April, books and roses; tradition of exchanging a rose and a book), Festa Major de Gràcia in August with street decorations, La Mercè in September, correfoc description and advice on clothing, Castanyada around 1 November with chestnuts, sweet potatoes and panellets. Please confirm all are accurate and neutrally worded.',
+        'Vocabulary: "abans-d\'ahir" (spelling and hyphen), "el jersei", "la samarreta", "les sabates", "el cap de setmana passat".',
+    ],
+}
+
+if __name__ == '__main__':
+    build(UNIT, DIALOGUES)

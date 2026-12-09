@@ -1,0 +1,983 @@
+{
+  "number": 4,
+  "slug": "unit-04",
+  "title": "Un dia de feina",
+  "week": "Week 4",
+  "goal": "Talk about your routine and tell the time.",
+  "objectives": [
+    "Use the present tense of regular -ar verbs",
+    "Ask and tell the time, and say at what time something happens",
+    "Say the days of the week and the months",
+    "Use adverbs of time such as sempre, mai, avui and després",
+    "Talk about your working day and your week"
+  ],
+  "minutes": {
+    "dialogues": 15,
+    "vocabulary": 10,
+    "pronunciation": 8,
+    "grammar": 12,
+    "exercises": 12,
+    "culture": 3
+  },
+  "story": "Alba is settling into the rhythm of the studio. She compares working hours with Jordi, goes for her first menú del dia with Marta, and talks about her week, including her Catalan class.",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "A quina hora comences?",
+      "setting": "Alba and Jordi compare their working hours at the coffee machine. Copy Que bé! (How nice!) for now.",
+      "translations": [
+        "Alba, what time do you start work?",
+        "I start at nine. And you?",
+        "I start at eight and I finish at four.",
+        "At four! How nice!",
+        "And you, when do you finish?",
+        "I finish at six.",
+        "Do you have breakfast at home?",
+        "Yes, I have breakfast at home, at eight."
+      ],
+      "check": {
+        "question": "At what time does Jordi finish work?",
+        "options": [
+          "At four",
+          "At six",
+          "At nine"
+        ],
+        "answer": 0
+      },
+      "audio": "unit04-d1.mp3"
+    },
+    {
+      "id": "d2",
+      "title": "El menú del dia",
+      "setting": "At two o'clock Marta takes Alba to lunch. Copy fins a (until), Tinc gana (I am hungry) and Anem! (Let's go!) for now.",
+      "translations": [
+        "Alba, it's two o'clock. Shall we have lunch?",
+        "Yes! Where do we eat?",
+        "At the bar on the corner. Today there is a set lunch menu.",
+        "What is the set lunch menu?",
+        "A lunch with three courses, with a drink and a coffee.",
+        "And do we work afterwards?",
+        "Yes, we work until six.",
+        "Perfect. I'm hungry!",
+        "Me too. Let's go!"
+      ],
+      "check": {
+        "question": "What is the menú del dia?",
+        "options": [
+          "A coffee break",
+          "A three-course lunch with a drink",
+          "A type of bar"
+        ],
+        "answer": 1
+      },
+      "audio": "unit04-d2.mp3"
+    },
+    {
+      "id": "d3",
+      "title": "La setmana",
+      "setting": "Jordi and Alba talk about their weeks. Alba is studying Catalan in the evening.",
+      "translations": [
+        "Alba, do you work on Saturday?",
+        "No, never. I work from Monday to Friday.",
+        "Me too. On Tuesdays and Thursdays I study English in the evening.",
+        "And I study Catalan on Wednesday.",
+        "Very good! And on Sunday, do you rest?",
+        "Yes, I rest and I walk around Gràcia."
+      ],
+      "check": {
+        "question": "On which day does Alba study Catalan?",
+        "options": [
+          "Thursday",
+          "Monday",
+          "Wednesday"
+        ],
+        "answer": 2
+      },
+      "audio": "unit04-d3.mp3"
+    }
+  ],
+  "vocabulary": [
+    {
+      "ca": "la feina",
+      "en": "work, job",
+      "example": "La feina comença a les nou.",
+      "audio": "unit04-v01.mp3"
+    },
+    {
+      "ca": "l'horari",
+      "en": "schedule, working hours",
+      "example": "L'horari és de nou a sis.",
+      "audio": "unit04-v02.mp3"
+    },
+    {
+      "ca": "el matí",
+      "en": "the morning",
+      "example": "Al matí treballo a l'estudi.",
+      "audio": "unit04-v03.mp3"
+    },
+    {
+      "ca": "la tarda",
+      "en": "the afternoon",
+      "example": "A la tarda treballem també.",
+      "audio": "unit04-v04.mp3"
+    },
+    {
+      "ca": "el vespre",
+      "en": "the evening",
+      "example": "Al vespre estudio català.",
+      "audio": "unit04-v05.mp3"
+    },
+    {
+      "ca": "el cap de setmana",
+      "en": "the weekend",
+      "example": "El cap de setmana descanso.",
+      "audio": "unit04-v06.mp3"
+    },
+    {
+      "ca": "treballar",
+      "en": "to work",
+      "example": "Treballo a Poblenou.",
+      "audio": "unit04-v07.mp3"
+    },
+    {
+      "ca": "començar",
+      "en": "to start, to begin",
+      "example": "Comencem a les nou.",
+      "audio": "unit04-v08.mp3"
+    },
+    {
+      "ca": "acabar",
+      "en": "to finish, to end",
+      "example": "Acabo a les sis.",
+      "audio": "unit04-v09.mp3"
+    },
+    {
+      "ca": "esmorzar",
+      "en": "to have breakfast",
+      "example": "Esmorzo a casa.",
+      "audio": "unit04-v10.mp3"
+    },
+    {
+      "ca": "dinar",
+      "en": "to have lunch",
+      "example": "Dinem a les dues.",
+      "audio": "unit04-v11.mp3"
+    },
+    {
+      "ca": "sopar",
+      "en": "to have dinner",
+      "example": "Sopem a les nou.",
+      "audio": "unit04-v12.mp3"
+    },
+    {
+      "ca": "estudiar",
+      "en": "to study",
+      "example": "Estudio català.",
+      "audio": "unit04-v13.mp3"
+    },
+    {
+      "ca": "arribar",
+      "en": "to arrive",
+      "example": "Arribo a l'oficina a les nou.",
+      "audio": "unit04-v14.mp3"
+    },
+    {
+      "ca": "descansar",
+      "en": "to rest",
+      "example": "El diumenge descanso.",
+      "audio": "unit04-v15.mp3"
+    },
+    {
+      "ca": "sempre",
+      "en": "always",
+      "example": "Sempre arribo d'hora.",
+      "audio": "unit04-v16.mp3"
+    },
+    {
+      "ca": "mai",
+      "en": "never",
+      "example": "No treballo mai el diumenge.",
+      "audio": "unit04-v17.mp3"
+    },
+    {
+      "ca": "després",
+      "en": "afterwards, then",
+      "example": "Després dinem.",
+      "audio": "unit04-v18.mp3"
+    }
+  ],
+  "vocabularyExtras": [
+    {
+      "type": "phrases",
+      "title": "Conversation tools",
+      "intro": [
+        "Phrases for keeping a conversation going: holding your turn, correcting yourself, explaining and asking for a slower pace. Click a phrase to hear it. {{ca|vull dir}} (I mean) and {{ca|vols dir}} (you mean) come from a verb you will learn later, so just copy them for now."
+      ],
+      "items": [
+        {
+          "ca": "Un moment, si us plau.",
+          "en": "Just a moment, please. (holding your turn)",
+          "audio": "unit04-t01.mp3"
+        },
+        {
+          "ca": "Perdó, vull dir a les deu.",
+          "en": "Sorry, I mean at ten. (correcting yourself)",
+          "audio": "unit04-t02.mp3"
+        },
+        {
+          "ca": "És a dir, a les nou en punt.",
+          "en": "That is, at nine o'clock sharp. (saying it another way)",
+          "audio": "unit04-t03.mp3"
+        },
+        {
+          "ca": "Què vols dir?",
+          "en": "What do you mean?",
+          "audio": "unit04-t04.mp3"
+        },
+        {
+          "ca": "Més a poc a poc, si us plau.",
+          "en": "More slowly, please.",
+          "audio": "unit04-t05.mp3"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "id": "days",
+      "title": "Days of the week",
+      "intro": [
+        "Days and months are written with a small letter in Catalan. The week starts on Monday. Say {{ca|el dilluns}} for \"on Monday\" or \"on Mondays\"."
+      ],
+      "prompt": "Click a day to hear it, or play the whole list:",
+      "audioLabel": "Days of the week, spoken",
+      "ariaLabel": "Days of the week",
+      "items": [
+        [
+          "1",
+          "dilluns",
+          0,
+          1.21
+        ],
+        [
+          "2",
+          "dimarts",
+          1.64,
+          2.64
+        ],
+        [
+          "3",
+          "dimecres",
+          3.07,
+          4.25
+        ],
+        [
+          "4",
+          "dijous",
+          4.68,
+          5.8
+        ],
+        [
+          "5",
+          "divendres",
+          6.23,
+          7.43
+        ],
+        [
+          "6",
+          "dissabte",
+          7.86,
+          8.9
+        ],
+        [
+          "7",
+          "diumenge",
+          9.33,
+          10.73
+        ]
+      ],
+      "audio": "unit04-days.mp3"
+    },
+    {
+      "type": "grid",
+      "id": "months",
+      "title": "Months of the year",
+      "prompt": "Click a month to hear it, or play the whole list:",
+      "audioLabel": "Months of the year, spoken",
+      "ariaLabel": "Months of the year",
+      "items": [
+        [
+          "1",
+          "gener",
+          0,
+          0.87
+        ],
+        [
+          "2",
+          "febrer",
+          1.3,
+          2.0
+        ],
+        [
+          "3",
+          "març",
+          2.43,
+          3.25
+        ],
+        [
+          "4",
+          "abril",
+          3.68,
+          4.38
+        ],
+        [
+          "5",
+          "maig",
+          4.81,
+          5.58
+        ],
+        [
+          "6",
+          "juny",
+          6.01,
+          6.69
+        ],
+        [
+          "7",
+          "juliol",
+          7.12,
+          8.09
+        ],
+        [
+          "8",
+          "agost",
+          8.52,
+          9.29
+        ],
+        [
+          "9",
+          "setembre",
+          9.72,
+          10.78
+        ],
+        [
+          "10",
+          "octubre",
+          11.21,
+          12.17
+        ],
+        [
+          "11",
+          "novembre",
+          12.6,
+          13.61
+        ],
+        [
+          "12",
+          "desembre",
+          14.04,
+          15.38
+        ]
+      ],
+      "audio": "unit04-months.mp3"
+    },
+    {
+      "type": "grid",
+      "id": "clock",
+      "title": "Telling the time",
+      "intro": [
+        "Catalan counts the quarters towards the next hour. So 9:15 is \"a quarter of ten\" and 9:30 is \"two quarters of ten\". Use {{ca|Són les ...}} for every hour except one: {{ca|És la una.}}"
+      ],
+      "prompt": "Click a time to hear it, or play the whole list:",
+      "audioLabel": "Clock times, spoken",
+      "ariaLabel": "Clock times",
+      "items": [
+        [
+          "1:00",
+          "la una en punt",
+          0,
+          1.68
+        ],
+        [
+          "2:00",
+          "les dues en punt",
+          2.11,
+          3.79
+        ],
+        [
+          "9:00",
+          "les nou en punt",
+          4.22,
+          5.82
+        ],
+        [
+          "9:05",
+          "les nou i cinc",
+          6.25,
+          7.78
+        ],
+        [
+          "9:10",
+          "les nou i deu",
+          8.21,
+          9.77
+        ],
+        [
+          "9:15",
+          "un quart de deu",
+          10.2,
+          11.78
+        ],
+        [
+          "9:30",
+          "dos quarts de deu",
+          12.21,
+          13.93
+        ],
+        [
+          "9:45",
+          "tres quarts de deu",
+          14.36,
+          15.99
+        ],
+        [
+          "9:50",
+          "les deu menys deu",
+          16.42,
+          18.24
+        ],
+        [
+          "9:55",
+          "les deu menys cinc",
+          18.67,
+          20.67
+        ]
+      ],
+      "audio": "unit04-clock.mp3"
+    }
+  ],
+  "pronunciation": {
+    "blocks": [
+      {
+        "type": "table",
+        "id": "reduced",
+        "title": "Weak a and e",
+        "intro": [
+          "In Central Catalan, the vowels {{ca|a}} and {{ca|e}} are only pronounced clearly when they carry the stress. When they are unstressed they become a short, weak sound, like the \"a\" in English \"about\" (written /ə/). This happens all the time, especially at the end of words: {{ca|casa}} sounds like \"CA-zuh\", not \"CA-za\".",
+          "Listen for the stressed syllable, then let the other {{ca|a}} and {{ca|e}} sounds relax."
+        ],
+        "prompt": "Click a row to hear that word, or play them all:",
+        "audioLabel": "Weak a and e in example words, spoken",
+        "caption": "Weak a and e",
+        "columns": [
+          "Word",
+          "Sounds like",
+          "Note"
+        ],
+        "items": [
+          [
+            "casa",
+            "/ˈkazə/",
+            "the last a is weak",
+            0,
+            0.79
+          ],
+          [
+            "classe",
+            "/ˈklasə/",
+            "the last e is weak too",
+            1.22,
+            1.95
+          ],
+          [
+            "parla",
+            "/ˈparlə/",
+            "he or she speaks",
+            2.38,
+            3.06
+          ],
+          [
+            "parles",
+            "/ˈparləs/",
+            "you speak",
+            3.49,
+            4.39
+          ],
+          [
+            "treballa",
+            "/trəˈbaʎə/",
+            "the first e and the last a are weak",
+            4.82,
+            5.69
+          ],
+          [
+            "gener",
+            "/ʒəˈne/",
+            "the first e is weak, the last e is stressed",
+            6.12,
+            7.14
+          ]
+        ],
+        "audio": "unit04-reduced.mp3"
+      },
+      {
+        "type": "list",
+        "id": "endings",
+        "title": "Verb endings",
+        "intro": [
+          "Verb endings show the same pattern. In {{ca|parla}}, {{ca|parles}} and {{ca|parlen}} the ending is weak. In {{ca|parlem}} and {{ca|treballeu}} the stress falls on the ending, so the {{ca|e}} is clear."
+        ],
+        "prompt": "Click a verb to hear it, or play them all:",
+        "audioLabel": "Verb forms, spoken",
+        "items": [
+          [
+            "parla",
+            "PAR-la: the final a is weak",
+            0,
+            0.83
+          ],
+          [
+            "parles",
+            "PAR-les: the final e is weak",
+            1.26,
+            2.17
+          ],
+          [
+            "parlen",
+            "PAR-len: the final e is weak",
+            2.6,
+            3.4
+          ],
+          [
+            "parlem",
+            "par-LEM: the stress is on the last syllable",
+            3.83,
+            4.67
+          ],
+          [
+            "treballeu",
+            "tre-ba-LLEU: the stress is on the last syllable",
+            5.1,
+            6.05
+          ],
+          [
+            "acaba",
+            "a-CA-ba: the first and last a are weak",
+            6.48,
+            7.55
+          ]
+        ],
+        "audio": "unit04-endings.mp3"
+      },
+      {
+        "type": "list",
+        "id": "weekdays",
+        "title": "Say the days",
+        "intro": [
+          "Practise the weak vowels on the days of the week. In {{ca|dijous}} and {{ca|diumenge}} the {{ca|j}} and {{ca|g}} sound like the \"s\" in English \"measure\"."
+        ],
+        "prompt": "Click a day to hear it, or play them all:",
+        "audioLabel": "Days of the week, spoken",
+        "items": [
+          [
+            "dilluns",
+            "di-LLUNS: stress on the second syllable",
+            0,
+            1.21
+          ],
+          [
+            "dimarts",
+            "di-MARTS: stress on the second syllable",
+            1.64,
+            2.64
+          ],
+          [
+            "dimecres",
+            "di-ME-cres: the last e is weak",
+            3.07,
+            4.25
+          ],
+          [
+            "dijous",
+            "di-JOUS: the j sounds like the s in measure",
+            4.68,
+            5.8
+          ],
+          [
+            "divendres",
+            "di-VEN-dres: the last e is weak",
+            6.23,
+            7.43
+          ],
+          [
+            "dissabte",
+            "di-SSAB-te: the last e is weak",
+            7.86,
+            8.9
+          ],
+          [
+            "diumenge",
+            "diu-MEN-ge: the g sounds like the s in measure",
+            9.33,
+            10.72
+          ]
+        ],
+        "audio": "unit04-weekdays.mp3"
+      }
+    ]
+  },
+  "grammar": {
+    "blocks": [
+      {
+        "type": "h3",
+        "text": "The present tense of verbs in -ar"
+      },
+      {
+        "type": "p",
+        "text": "The present tense says what you do regularly and what is true now. Most Catalan verbs end in {{ca|-ar}} in the infinitive: {{ca|treballar}}, {{ca|dinar}}, {{ca|estudiar}}. To use them, remove {{ca|-ar}} and add an ending that matches the person."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Present tense of regular -ar verbs",
+        "columns": [
+          "Pronoun",
+          "Ending",
+          "treballar",
+          "dinar"
+        ],
+        "rows": [
+          [
+            "jo",
+            "-o",
+            "treballo",
+            "dino"
+          ],
+          [
+            "tu",
+            "-es",
+            "treballes",
+            "dines"
+          ],
+          [
+            "ell / ella",
+            "-a",
+            "treballa",
+            "dina"
+          ],
+          [
+            "nosaltres",
+            "-em",
+            "treballem",
+            "dinem"
+          ],
+          [
+            "vosaltres",
+            "-eu",
+            "treballeu",
+            "dineu"
+          ],
+          [
+            "ells / elles",
+            "-en",
+            "treballen",
+            "dinen"
+          ]
+        ],
+        "langCols": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "boldCols": [
+          2,
+          3
+        ]
+      },
+      {
+        "type": "p",
+        "text": "As in Unit 1, the verb ending already shows who is speaking, so you can usually leave out the pronoun: {{ca|Treballo a Poblenou.}} Negatives and questions are built as before: {{ca|No treballo el dissabte.}} {{ca|Treballes el dissabte?}} All the verbs in this unit follow the table: {{ca|començar}}, {{ca|acabar}}, {{ca|esmorzar}}, {{ca|sopar}}, {{ca|estudiar}}, {{ca|arribar}} and {{ca|descansar}}."
+      },
+      {
+        "type": "p",
+        "text": "One spelling detail: {{ca|començar}} has a {{ca|ç}} before {{ca|a}} and {{ca|o}} ({{ca|començo}}, {{ca|comença}}) but a plain {{ca|c}} before {{ca|e}} ({{ca|comences}}, {{ca|comencem}})."
+      },
+      {
+        "type": "h3",
+        "text": "Telling the time"
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Asking and telling the time",
+        "columns": [
+          "English",
+          "Catalan"
+        ],
+        "rows": [
+          [
+            "What time is it?",
+            "Quina hora és?"
+          ],
+          [
+            "It's one o'clock.",
+            "És la una."
+          ],
+          [
+            "It's two o'clock.",
+            "Són les dues."
+          ],
+          [
+            "At what time do you start?",
+            "A quina hora comences?"
+          ],
+          [
+            "At one.",
+            "A la una."
+          ],
+          [
+            "At nine.",
+            "A les nou."
+          ]
+        ],
+        "langCols": [
+          1
+        ]
+      },
+      {
+        "type": "p",
+        "text": "For one o'clock the article is singular, {{ca|la una}}. For all other hours it is {{ca|les}}: {{ca|les dues}}, {{ca|les nou}}. Add {{ca|en punt}} for \"exactly\", {{ca|i cinc}} for \"five past\" and {{ca|menys cinc}} for \"five to\". For the quarters, see the clock in the vocabulary section: {{ca|un quart de deu}} (9:15), {{ca|dos quarts de deu}} (9:30), {{ca|tres quarts de deu}} (9:45)."
+      },
+      {
+        "type": "h3",
+        "text": "Days, months and adverbs of time"
+      },
+      {
+        "type": "p",
+        "text": "Put {{ca|el}} before a day to say what happens on that day: {{ca|El dimecres estudio català.}} Use {{ca|de ... a ...}} for a range: {{ca|de dilluns a divendres}}. Adverbs of time say when or how often. They are short words that never change."
+      },
+      {
+        "type": "grammar-table",
+        "caption": "Adverbs of time",
+        "columns": [
+          "Adverb",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "ara",
+            "now",
+            "Ara dinem."
+          ],
+          [
+            "avui",
+            "today",
+            "Avui treballo a casa."
+          ],
+          [
+            "demà",
+            "tomorrow",
+            "Demà començo a les vuit."
+          ],
+          [
+            "sempre",
+            "always",
+            "Sempre dino a les dues."
+          ],
+          [
+            "normalment",
+            "normally",
+            "Normalment esmorzo a casa."
+          ],
+          [
+            "de vegades",
+            "sometimes",
+            "De vegades sopem tard."
+          ],
+          [
+            "mai",
+            "never",
+            "No treballo mai el diumenge."
+          ],
+          [
+            "després",
+            "afterwards",
+            "Després descansem."
+          ]
+        ],
+        "langCols": [
+          0,
+          2
+        ],
+        "boldCols": [
+          0
+        ]
+      },
+      {
+        "type": "p",
+        "text": "With {{ca|mai}} after the verb, keep {{ca|no}} before the verb: {{ca|No treballo mai el diumenge.}} In the short answer you can say just {{ca|Mai.}}"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Choose the right form: Jo ___ a les nou. (començar)",
+      "options": [
+        "començo",
+        "comences",
+        "comença"
+      ],
+      "answer": 0,
+      "explain": "Jo takes -o, and ç stays before o: començo."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Complete: La Marta ___ a les sis. (acabar)",
+      "answers": [
+        "acaba"
+      ],
+      "explain": "Ella takes -a: acaba."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Complete: Nosaltres ___ a les dues. (dinar)",
+      "answers": [
+        "dinem"
+      ],
+      "explain": "Nosaltres takes -em: dinem."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Choose the right form: Tu ___ català el dimecres. (estudiar)",
+      "options": [
+        "estudio",
+        "estudies",
+        "estudia"
+      ],
+      "answer": 1,
+      "explain": "Tu takes -es: estudies."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "How do you say 'It's two o'clock'?",
+      "options": [
+        "És les dues.",
+        "És la una.",
+        "Són les dues."
+      ],
+      "answer": 2,
+      "explain": "Every hour except one uses Són les: Són les dues."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Which means 9:30?",
+      "options": [
+        "dos quarts de deu",
+        "un quart de deu",
+        "tres quarts de deu"
+      ],
+      "answer": 0,
+      "explain": "Two quarters towards ten: dos quarts de deu is 9:30."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Complete: A ___ hora dineu?",
+      "answers": [
+        "quina"
+      ],
+      "explain": "A quina hora...? asks at what time something happens."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Match each pronoun with the right form of estudiar.",
+      "pairs": [
+        [
+          "jo",
+          "estudio"
+        ],
+        [
+          "tu",
+          "estudies"
+        ],
+        [
+          "ell",
+          "estudia"
+        ],
+        [
+          "nosaltres",
+          "estudiem"
+        ],
+        [
+          "vosaltres",
+          "estudieu"
+        ],
+        [
+          "ells",
+          "estudien"
+        ]
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Match each adverb with its meaning.",
+      "pairs": [
+        [
+          "sempre",
+          "always"
+        ],
+        [
+          "mai",
+          "never"
+        ],
+        [
+          "avui",
+          "today"
+        ],
+        [
+          "demà",
+          "tomorrow"
+        ],
+        [
+          "després",
+          "afterwards"
+        ],
+        [
+          "ara",
+          "now"
+        ]
+      ]
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "audio": "unit04-d1.mp3",
+      "prompt": "Listen to Dialogue 1 again. At what time does Alba start work?",
+      "options": [
+        "A les vuit",
+        "A les sis",
+        "A les nou"
+      ],
+      "answer": 2,
+      "explain": "Alba says: Començo a les nou."
+    }
+  ],
+  "culture": {
+    "title": "Working hours and the menú del dia",
+    "paragraphs": [
+      "The working day in Catalonia often runs on a later clock than in northern Europe. Many offices start between eight and nine in the morning, lunch is commonly eaten between about one and three, and dinner is often around nine in the evening. Some workplaces have a shorter lunch break and finish earlier, a pattern known as {{ca|jornada intensiva}}.",
+      "A popular way to have lunch on a working day is the {{ca|menú del dia}}. Many restaurants offer it from Monday to Friday at a fixed price: a starter, a main course and a dessert or coffee, usually with bread and a drink. The drink is often water, a soft drink, wine or beer, so you can choose something without alcohol. People often say {{ca|Bon profit!}} to each other before eating.",
+      "Time itself sounds a little different in Catalan. The traditional way to tell time counts quarters towards the next hour, so 9:15 is {{ca|un quart de deu}}. You will hear this at the office and in the street, alongside simpler forms such as {{ca|les nou i cinc}}."
+    ],
+    "imageAlt": "Alba, Marta and Jordi share a lunch table in a small Poblenou restaurant, with a blackboard menu of the day, plates, a jug of water and a coffee."
+  },
+  "vocabularyAudio": "unit04-vocab.mp3"
+}
