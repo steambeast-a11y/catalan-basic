@@ -172,12 +172,15 @@ test('without JavaScript the unit is still readable', async ({ browser }) => {
   await ctx.close();
 });
 
-test('unit estimated time is about an hour', async ({ page }) => {
-  await open(page);
-  const txt = await page.locator('.badge').first().innerText();
-  const mins = Number(/about (\d+) minutes/.exec(txt)![1]);
-  expect(mins).toBeGreaterThanOrEqual(50);
-  expect(mins).toBeLessThanOrEqual(70);
+test('no timing or week references anywhere in the course chrome', async ({ page }) => {
+  const timing = /\bhours?\b|\bminutes?\b|\d+ min\b|\bweeks?\b|\bweekly\b/i;
+  for (const path of ['', 'about/', 'unit-01/', 'unit-02/']) {
+    await open(page, path);
+    const texts = path.startsWith('unit')
+      ? await page.locator('h1, h2, h3, .badge, .lead').allInnerTexts()
+      : [await page.locator('main').innerText()];
+    for (const t of texts) expect(t, `${path}: ${t}`).not.toMatch(timing);
+  }
 });
 
 test('dialogues are tabs: one visible at a time, arrow keys and audio pause', async ({ page }) => {
@@ -481,10 +484,6 @@ test('unit 2 is built from the same template: sections, 3 dialogues, 17 clickabl
   await expect(page.getByRole('tab')).toHaveCount(3);
   await expect(page.locator('tr[data-audio]')).toHaveCount(17);
   await expect(page.locator('.exercise, [data-exercise]').first()).toBeVisible();
-  const txt = await page.locator('.badge').first().innerText();
-  const mins = Number(/about (\d+) minutes/.exec(txt)![1]);
-  expect(mins).toBeGreaterThanOrEqual(50);
-  expect(mins).toBeLessThanOrEqual(70);
 });
 
 test('unit 2 grammar: tenir table is complete and the pager links back to unit 1', async ({ page }) => {

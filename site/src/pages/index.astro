@@ -10,9 +10,9 @@ const img = (n: number) => existsSync(resolve(process.cwd(), 'public/images', `u
   ? `${import.meta.env.BASE_URL}images/unit-${String(n).padStart(2, '0')}-culture.webp` : undefined;
 const focus: Record<number, string> = { 1: '62%' };
 ---
-<Base title="Catalan Basic: a 12-week course for adults">
-  <h1>Learn Catalan in 12 weeks</h1>
-  <p class="lead">A free beginner course for adults. Follow Alba, Marta and Jordi through a new job in Barcelona, from the first <span lang="ca">bon dia</span> to a night out at the brewery taproom. About one hour a week.</p>
+<Base title="Catalan Basic: a 12-unit course for adults">
+  <h1>Learn Catalan in 12 units</h1>
+  <p class="lead">A free beginner course for adults. Follow Alba, Marta and Jordi through a new job in Barcelona, from the first <span lang="ca">bon dia</span> to a night out at the brewery taproom.</p>
   <p><a href={`${import.meta.env.BASE_URL}unit-01/`}><strong>Start with Unit 1</strong></a></p>
   <h2>The 12 units</h2>
   <ol class="grid" aria-label="Course units">

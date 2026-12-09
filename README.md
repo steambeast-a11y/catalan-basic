@@ -1,6 +1,6 @@
 # Catalan Basic
 
-Free 12-week beginner Catalan course for adults (Astro site in `site/`, audio scripts in `catalan-tts-kit/`).
+Free 12-unit beginner Catalan course for adults (Astro site in `site/`, audio scripts in `catalan-tts-kit/`).
 Design: `docs/superpowers/specs/`. Plan: `docs/superpowers/plans/`.
 
 ## Run

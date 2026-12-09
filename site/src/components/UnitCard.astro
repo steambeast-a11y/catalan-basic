@@ -9,11 +9,11 @@ const id = String(n).padStart(2, '0');
     {image ? <img src={image} alt="" loading="lazy" width="1800" height="600" style={`object-position: ${focus} 50%`} /> : <span>{n}</span>}
   </div>
   <div class="body">
-    <span class="meta">Unit {n} · Week {n}</span>
+    <span class="meta">Unit {n}</span>
     <h3>
       {built ? <a href={`${base}unit-${id}/`}>{title}</a> : <span>{title}</span>}
     </h3>
     <p class="meta">{goal}</p>
-    {built ? <span class="badge">About 1 hour</span> : <span class="badge">Coming soon</span>}
+    {!built && <span class="badge">Coming soon</span>}
   </div>
 </li>

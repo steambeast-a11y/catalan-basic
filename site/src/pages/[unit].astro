@@ -18,7 +18,6 @@ export function getStaticPaths() {
 const { u, built } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const id = String(u.number).padStart(2, '0');
-const total = Object.values(u.minutes).reduce((a: number, b: any) => a + b, 0);
 const prev = u.number > 1 ? outline[u.number - 2] : null;
 const next = u.number < 12 ? outline[u.number] : null;
 const cultureFile = `images/${u.slug}-culture.webp`;
@@ -37,7 +36,6 @@ const { dialogues, vocabulary } = u;
       <li><a href="#exercises">Exercises</a></li>
     </ul>
   </nav>
-  <p class="badge">{u.week} · about {total} minutes</p>
   <h1>Unit {u.number}: {u.title}</h1>
   <p class="lead">{u.story}</p>
 
@@ -46,7 +44,7 @@ const { dialogues, vocabulary } = u;
   <p>By the end of this unit you can:</p>
   <ul>{u.objectives.map((o: string) => <li>{o}</li>)}</ul>
 
-  <h2 id="culture">Culture <span class="section-time">({u.minutes.culture} min)</span></h2>
+  <h2 id="culture">Culture</h2>
   <h3>{u.culture.title}</h3>
   <figure class="figure">
     {cultureImage && <img class="banner" src={cultureImage} alt={u.culture.imageAlt} width="1800" height="600" loading="lazy" decoding="async" />}
@@ -55,7 +53,7 @@ const { dialogues, vocabulary } = u;
   </figure>
   {u.culture.paragraphs.map((t: string) => <p set:html={rich(t)} />)}
 
-  <h2 id="dialogues">Dialogues <span class="section-time">({u.minutes.dialogues} min)</span></h2>
+  <h2 id="dialogues">Dialogues</h2>
   <p>Listen first without reading. Then read along, then reveal the English.</p>
   <div data-tabs data-label="Dialogues">
     {dialogues.map((d: any, i: number) => {
@@ -64,7 +62,7 @@ const { dialogues, vocabulary } = u;
     })}
   </div>
 
-  <h2 id="vocabulary">Vocabulary <span class="section-time">({u.minutes.vocabulary} min)</span></h2>
+  <h2 id="vocabulary">Vocabulary</h2>
   <p>Click any row to hear that word or phrase. Or play the whole list:</p>
   <AudioPlayer src={u.vocabularyAudio} label="All vocabulary, spoken" />
   <p class="visually-hidden" id="audio-status" role="status" aria-live="polite"></p>
@@ -81,13 +79,13 @@ const { dialogues, vocabulary } = u;
   </div>
   {(u.vocabularyExtras ?? []).map((b: any) => <Block b={b} />)}
 
-  <h2 id="pronunciation">Pronunciation <span class="section-time">({u.minutes.pronunciation} min)</span></h2>
+  <h2 id="pronunciation">Pronunciation</h2>
   {u.pronunciation.blocks.map((b: any) => <Block b={b} />)}
 
-  <h2 id="grammar">Grammar <span class="section-time">({u.minutes.grammar} min)</span></h2>
+  <h2 id="grammar">Grammar</h2>
   {u.grammar.blocks.map((b: any) => <Block b={b} />)}
 
-  <h2 id="exercises">Exercises <span class="section-time">({u.minutes.exercises} min)</span></h2>
+  <h2 id="exercises">Exercises</h2>
   <p>Answer each one, then press Check. You can try again as many times as you like.</p>
   <p class="score" id="score" role="status" aria-live="polite"></p>
   {u.exercises.map((ex: any, i: number) => <Exercise ex={ex} n={i + 1} />)}

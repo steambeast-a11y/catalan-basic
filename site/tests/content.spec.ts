@@ -15,9 +15,6 @@ test('all 12 units are built', () => {
 
 for (const { f, u } of units) {
   test(`${f}: structure, timings and audio files`, () => {
-    const mins = Object.values(u.minutes).reduce((a: number, b: any) => a + b, 0) as number;
-    expect(mins, 'about an hour').toBeGreaterThanOrEqual(50);
-    expect(mins).toBeLessThanOrEqual(70);
     expect(u.dialogues).toHaveLength(3);
     for (const d of u.dialogues) {
       expect(audioOk(d.audio), d.audio).toBe(true);

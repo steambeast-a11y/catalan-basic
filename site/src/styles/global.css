@@ -50,7 +50,6 @@ h3 { font-size: 1.15rem; margin: 1.4rem 0 0.4rem; }
 .card .meta { color: var(--muted); font-size: 0.9rem; }
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 1rem 1.2rem; margin: 1rem 0; }
 .toc ol { columns: 2 14rem; margin: 0.4rem 0 0; padding-left: 1.2rem; }
-.section-time { color: var(--muted); font-size: 0.9rem; font-weight: 400; }
 .transcript { list-style: none; padding: 0; margin: 0.8rem 0; }
 .transcript li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.2rem 0.8rem; padding: 0.5rem 0; border-top: 1px solid var(--line); }
 .transcript .who { font-weight: 600; }
