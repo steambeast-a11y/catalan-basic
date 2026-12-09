@@ -17,7 +17,7 @@ const path = Astro.url.pathname;
     <script is:inline>
       // Set the theme before first paint (no flash). Falls back to the system setting.
       try { var t = localStorage.getItem('catalan-basic:theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
-      // Mark that scripts run, so controls that need them stay hidden when they do not (no <noscript> element needed).
+      // Mark that scripts run, so controls that need them stay hidden when they do not.
       document.documentElement.classList.add('js');
     </script>
   </head>
