@@ -525,3 +525,22 @@ test('page is 1120px wide at most and the homepage shows 3 units per row on wide
   const w2 = await page.locator('header.site .wrap').evaluate((e) => e.getBoundingClientRect().width);
   expect(w2).toBe(1120);
 });
+
+test('section bar marks the current section with an underline only, and it follows the scroll', async ({ page }) => {
+  await open(page);
+  const nav = page.getByRole('navigation', { name: 'Sections of this unit' });
+  const style = (name: string) => nav.getByRole('link', { name }).evaluate((e) => { const c = getComputedStyle(e); return { line: c.textDecorationLine, bg: c.backgroundColor, w: e.getBoundingClientRect().width }; });
+  const current = nav.locator('a[aria-current="location"]');
+  await expect(current).toHaveCount(1);
+  const first = await current.innerText();
+  const s1 = await style(first);
+  expect(s1.line).toBe('underline');
+  expect(s1.bg).toBe('rgba(0, 0, 0, 0)'); // no filled box
+  await page.locator('#exercises').scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+  await expect(current).toHaveText('Exercises');
+  expect((await style('Exercises')).line).toBe('underline');
+  expect((await style(first)).line).toBe('none');           // the old one lost its underline
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await expect(current).toHaveText(first);
+});
