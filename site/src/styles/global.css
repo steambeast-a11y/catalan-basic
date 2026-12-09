@@ -122,6 +122,24 @@ legend { font-weight: 600; padding: 0 0.4rem; }
 /* The section being read is shown by an underline only (no box); the script moves it as the page scrolls. */
 .subnav a[aria-current="location"] { color: var(--accent); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 0.45em; }
 
+/* Sections menu: below 40rem the section links sit behind a "Sections" button (needs JS; without JS the scrolling bar stays). */
+.only-narrow, .sections-btn { display: none; }
+@media (max-width: 40rem) {
+  .only-narrow { display: block; }
+  /* All units and About move into the panel on unit pages. */
+  body:has(.subnav) header.site li:has(> .hbtn) { display: none; }
+  body:has(.subnav) header.site nav, body:has(.subnav) header.site nav ul { width: auto; }
+  body:has(.subnav) header.site .wrap { flex-wrap: nowrap; }
+  html.js .subnav { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+  html.js .sections-btn { display: flex; align-items: center; gap: 0.4rem; width: 100%; min-height: 2.75rem; padding: 0 1rem; font: inherit; font-weight: 600; color: var(--fg); background: transparent; border: 0; text-align: left; cursor: pointer; }
+  .sections-btn #sections-current { font-weight: 500; color: var(--accent); }
+  .sections-btn::after { content: ""; margin-left: auto; width: 0.55rem; height: 0.55rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-0.15rem) rotate(45deg); }
+  .sections-btn[aria-expanded="true"]::after { transform: translateY(0.1rem) rotate(-135deg); }
+  html.js .subnav:not(.open) #sections-panel { display: none; }
+  html.js .subnav #sections-panel { position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; max-width: none; margin: 0; padding: 0.2rem 1rem 0.5rem; background: var(--bg); border-bottom: 1px solid var(--line); max-height: calc(100dvh - 3.5rem); overflow-y: auto; }
+  html.js .subnav #sections-panel a { width: 100%; }
+  .only-narrow.sep { margin-top: 0.3rem; padding-top: 0.3rem; border-top: 1px solid var(--line); }
+}
 /* On narrow or short screens a tall sticky header would cover the page (reflow, zoom): only the section bar sticks. */
 @media (max-width: 40rem), (max-height: 32rem) {
   .topbar { display: contents; }

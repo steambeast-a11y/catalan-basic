@@ -47,6 +47,17 @@ async function expectSlice(item: Loc, audio: Loc, click: () => Promise<void>) {
 }
 
 /** Open Unit 1 and wait until every script has attached its handlers (avoids clicking too early on a slow machine). */
+/** On narrow screens the section links live in a panel behind the Sections button; open it when the button is showing. */
+async function openMenu(page: Page) {
+  const b = page.locator('#sections-toggle');
+  if ((await b.isVisible()) && (await b.getAttribute('aria-expanded')) !== 'true') await b.click();
+}
+/** A link of the section nav, whether or not its panel is currently open. */
+const sectionLink = (page: Page, name: string) => page.locator('.subnav a').filter({ hasText: new RegExp(`^${name}$`) });
+async function goSection(page: Page, name: string) {
+  await openMenu(page);
+  await sectionLink(page, name).click();
+}
 async function open(page: Page, path = 'unit-01/') {
   await page.goto(path);
   await page.waitForFunction(() => {
@@ -239,9 +250,9 @@ test('theme follows the system when no choice is saved', async ({ page }) => {
 
 test('sticky section bar stays visible and does not hide the target', async ({ page }) => {
   await open(page);
-  await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' }).click();
+  await goSection(page, 'Exercises');
   const bar = page.locator('.subnav');
-  await expect(page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' })).toHaveAttribute('aria-current', 'location');
+  await expect(sectionLink(page, 'Exercises')).toHaveAttribute('aria-current', 'location');
   const bb = (await bar.boundingBox())!;
   expect(bb.y).toBeGreaterThanOrEqual(0);
   expect(bb.y + bb.height).toBeLessThan(250);
@@ -385,13 +396,13 @@ test('Catalan words and phrases are not heavy bold', async ({ page }) => {
 
 test('jumping to a section does not make the page scroll by itself afterwards', async ({ page }) => {
   await open(page);
-  await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Culture' }).click();
-  await expect(page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Culture' })).toHaveAttribute('aria-current', 'location');
+  await goSection(page, 'Culture');
+  await expect(sectionLink(page, 'Culture')).toHaveAttribute('aria-current', 'location');
   const y1 = await page.evaluate(() => window.scrollY);
   await page.waitForTimeout(500);
   expect(await page.evaluate(() => window.scrollY)).toBe(y1);
-  await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' }).click();
-  await expect(page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link', { name: 'Exercises' })).toHaveAttribute('aria-current', 'location');
+  await goSection(page, 'Exercises');
+  await expect(sectionLink(page, 'Exercises')).toHaveAttribute('aria-current', 'location');
   const y2 = await page.evaluate(() => window.scrollY);
   await page.waitForTimeout(500);
   expect(await page.evaluate(() => window.scrollY)).toBe(y2);
@@ -402,7 +413,7 @@ test('culture sits between goals and dialogues and has a 3:1 image slot', async 
   const heads = await page.locator('main h2').allInnerTexts();
   const names = heads.map((h) => h.replace(/\s*\(.*$/, ''));
   expect(names.slice(0, 3)).toEqual(['Goals', 'Culture', 'Dialogues']);
-  const links = await page.getByRole('navigation', { name: 'Sections of this unit' }).getByRole('link').allInnerTexts();
+  const links = await page.locator('.subnav a').allInnerTexts();
   expect(links.slice(0, 3)).toEqual(['Goals', 'Culture', 'Dialogues']);
   const box = (await page.locator('.figure .banner').boundingBox())!;
   expect(box.width / box.height).toBeGreaterThan(2.95);
@@ -412,7 +423,9 @@ test('culture sits between goals and dialogues and has a 3:1 image slot', async 
 test('header controls are borderless and big enough to hit', async ({ page }) => {
   await open(page);
   const nav = page.getByRole('navigation', { name: 'Main' });
-  for (const loc of [nav.getByRole('link', { name: 'All units' }), nav.getByRole('link', { name: 'About' }), nav.getByRole('switch', { name: 'Dark mode' })]) {
+  // On narrow unit pages All units and About live in the Sections panel instead (checked by the narrow-header test).
+  const wide = !(await page.locator('#sections-toggle').isVisible());
+  for (const loc of [...(wide ? [nav.getByRole('link', { name: 'All units' }), nav.getByRole('link', { name: 'About' })] : []), nav.getByRole('switch', { name: 'Dark mode' })]) {
     const b = (await loc.boundingBox())!;
     expect(b.height).toBeGreaterThanOrEqual(24); // WCAG 2.2 target size (minimum)
     const border = await loc.evaluate((e) => ['Top', 'Right', 'Bottom', 'Left'].map((k) => parseFloat((getComputedStyle(e) as any)[`border${k}Width`])));
@@ -528,8 +541,9 @@ test('page is 1120px wide at most and the homepage shows 3 units per row on wide
 
 test('section bar marks the current section with an underline only, and it follows the scroll', async ({ page }) => {
   await open(page);
+  await openMenu(page);
   const nav = page.getByRole('navigation', { name: 'Sections of this unit' });
-  const style = (name: string) => nav.getByRole('link', { name }).evaluate((e) => { const c = getComputedStyle(e); return { line: c.textDecorationLine, bg: c.backgroundColor, w: e.getBoundingClientRect().width }; });
+  const style = (name: string) => sectionLink(page, name).evaluate((e) => { const c = getComputedStyle(e); return { line: c.textDecorationLine, bg: c.backgroundColor, w: e.getBoundingClientRect().width }; });
   const current = nav.locator('a[aria-current="location"]');
   await expect(current).toHaveCount(1);
   const first = await current.innerText();
@@ -540,7 +554,8 @@ test('section bar marks the current section with an underline only, and it follo
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   await expect(current).toHaveText('Exercises');
   expect((await style('Exercises')).line).toBe('underline');
-  expect((await style(first)).line).toBe('none');           // the old one lost its underline
+  await expect(sectionLink(page, first)).not.toHaveAttribute('aria-current', 'location'); // the old one is no longer current
+  if (!test.info().project.use.hasTouch) expect((await style(first)).line).toBe('none');   // ...and lost its underline (touch keeps a hover state where it was tapped)
   await page.evaluate(() => window.scrollTo(0, 0));
   await expect(current).toHaveText(first);
 });
@@ -556,4 +571,89 @@ test('WAVE alerts: no <noscript>, no two links in a row with the same destinatio
     expect(dup, `${path} adjacent links to one URL`).toEqual([]);
     for (const img of await page.locator('main img[alt]:not([alt=""])').all()) expect((await img.getAttribute('alt'))!.length).toBeLessThanOrEqual(100);
   }
+});
+
+
+// Sections menu: below 40rem the section links sit behind a "Sections" button.
+const NARROW = { width: 390, height: 800 };
+test('sections button opens and closes the panel on narrow screens', async ({ page }) => {
+  await page.setViewportSize(NARROW);
+  await open(page);
+  const btn = page.getByRole('button', { name: /^Sections/ });
+  const panel = page.locator('#sections-panel');
+  await expect(btn).toHaveAttribute('aria-expanded', 'false');
+  await expect(panel).toBeHidden();
+  await btn.click();
+  await expect(btn).toHaveAttribute('aria-expanded', 'true');
+  await expect(panel.getByRole('link')).toHaveText(['Goals', 'Culture', 'Dialogues', 'Vocabulary', 'Pronunciation', 'Grammar', 'Exercises', 'All units', 'About']);
+  await btn.click();
+  await expect(btn).toHaveAttribute('aria-expanded', 'false');
+  await expect(panel).toBeHidden();
+});
+
+test('escape closes the sections panel and returns focus to the button', async ({ page }) => {
+  await page.setViewportSize(NARROW);
+  await open(page);
+  const btn = page.getByRole('button', { name: /^Sections/ });
+  await btn.click();
+  await page.locator('#sections-panel a').first().focus();
+  await page.keyboard.press('Escape');
+  await expect(btn).toHaveAttribute('aria-expanded', 'false');
+  await expect(btn).toBeFocused();
+});
+
+test('choosing a section closes the panel and lands below the bar', async ({ page }) => {
+  await page.setViewportSize(NARROW);
+  await open(page);
+  await goSection(page, 'Exercises');
+  await expect(page.locator('#sections-toggle')).toHaveAttribute('aria-expanded', 'false');
+  await expect(sectionLink(page, 'Exercises')).toHaveAttribute('aria-current', 'location');
+  const bar = (await page.locator('.subnav').boundingBox())!;
+  const h = (await page.getByRole('heading', { level: 2, name: /^Exercises/ }).boundingBox())!;
+  expect(h.y + h.height / 2).toBeGreaterThanOrEqual(bar.y + bar.height);
+});
+
+test('growing the window past 40rem resets the sections panel', async ({ page }) => {
+  await page.setViewportSize(NARROW);
+  await open(page);
+  await page.locator('#sections-toggle').click();
+  await page.setViewportSize({ width: 900, height: 800 });
+  await expect(page.locator('#sections-toggle')).toBeHidden();
+  await expect(page.locator('.subnav').getByRole('link', { name: 'Exercises' })).toBeVisible();
+  await expect(page.locator('.subnav').getByRole('link', { name: 'About' })).toBeHidden();
+});
+
+test('wide screens keep the bar and show no Sections button', async ({ page }) => {
+  await page.setViewportSize({ width: 1100, height: 800 });
+  await open(page);
+  await expect(page.locator('#sections-toggle')).toBeHidden();
+  await expect(page.locator('.subnav').getByRole('link')).toHaveCount(7);
+  await expect(page.locator('header.site').getByRole('link', { name: 'About' })).toBeVisible();
+});
+
+test('narrow header on a unit page keeps only the brand and the theme switch', async ({ page }) => {
+  await page.setViewportSize(NARROW);
+  await open(page);
+  await expect(page.locator('header.site').getByRole('link', { name: 'About' })).toBeHidden();
+  await expect(page.getByRole('switch', { name: 'Dark mode' })).toBeVisible();
+});
+
+test('without JavaScript the section bar still shows and there is no button', async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: NARROW, baseURL: 'http://localhost:4322/catalan-basic/' });
+  const page = await ctx.newPage();
+  await page.goto('unit-01/');
+  await expect(page.locator('#sections-toggle')).toBeHidden();
+  await expect(page.locator('.subnav').getByRole('link', { name: 'Culture' })).toBeVisible();
+  await ctx.close();
+});
+
+test('the Sections button shows the section being read', async ({ page }) => {
+  await page.setViewportSize(NARROW);
+  await open(page);
+  const btn = page.locator('#sections-toggle');
+  await expect(btn).toHaveText('Sections · Goals');
+  await goSection(page, 'Culture');
+  await expect(btn).toHaveText('Sections · Culture');
+  await goSection(page, 'Exercises');
+  await expect(btn).toHaveText('Sections · Exercises');
 });

@@ -66,11 +66,29 @@ document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root, g) => {
   select(0);
 });
 
+// Sections menu (narrow screens): the button shows or hides the panel of section links. A disclosure, so focus stays on the button when it opens.
+const sectionsBtn = document.getElementById('sections-toggle') as HTMLButtonElement | null;
+const sectionsNav = sectionsBtn?.closest<HTMLElement>('.subnav') ?? null;
+if (sectionsBtn && sectionsNav) {
+  const setOpen = (open: boolean, refocus = false) => {
+    sectionsNav.classList.toggle('open', open);
+    sectionsBtn.setAttribute('aria-expanded', String(open));
+    if (!open && refocus) sectionsBtn.focus();
+  };
+  const isOpen = () => sectionsBtn.getAttribute('aria-expanded') === 'true';
+  sectionsBtn.addEventListener('click', () => setOpen(!isOpen()));
+  sectionsNav.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen()) { e.stopPropagation(); setOpen(false, true); } });
+  sectionsNav.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('click', (e) => { if (isOpen() && !sectionsNav.contains(e.target as Node)) setOpen(false); });
+  window.matchMedia('(min-width: 40.01rem)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+}
+
 // Mark the section currently in view in the sticky section bar (scroll position, so it also works for the last sections and on small screens).
 const subnavLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('.subnav a'));
 if (subnavLinks.length) {
   const targets = subnavLinks.map((a) => ({ a, el: document.getElementById(a.hash.slice(1)) })).filter((t): t is { a: HTMLAnchorElement; el: HTMLElement } => !!t.el);
   let ticking = false;
+  const sectionLabel = document.getElementById('sections-current');
   /** Scroll only the bar sideways so the current link is visible. Never scrollIntoView(): it would also scroll the page (scroll-padding) and fight the reader. */
   const revealInBar = (a: HTMLElement) => {
     const bar = a.closest('ul');
@@ -86,7 +104,7 @@ if (subnavLinks.length) {
     for (const t of targets) if (t.el.getBoundingClientRect().top <= line) current = t;
     if (atBottom) current = targets[targets.length - 1];
     for (const t of targets) {
-      if (t === current) { if (t.a.getAttribute('aria-current') !== 'location') { t.a.setAttribute('aria-current', 'location'); revealInBar(t.a); } }
+      if (t === current) { if (t.a.getAttribute('aria-current') !== 'location') { t.a.setAttribute('aria-current', 'location'); revealInBar(t.a); if (sectionLabel) sectionLabel.textContent = ' · ' + (t.a.textContent ?? ''); } }
       else t.a.removeAttribute('aria-current');
     }
   };

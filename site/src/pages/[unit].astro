@@ -26,7 +26,8 @@ const { dialogues, vocabulary } = u;
 ---
 <Base title={`Unit ${u.number}: ${u.title} | Catalan Basic`} description={u.goal}>
   <nav slot="subnav" class="subnav" aria-label="Sections of this unit">
-    <ul>
+    <button type="button" id="sections-toggle" class="sections-btn needs-js" aria-expanded="false" aria-controls="sections-panel">Sections<span id="sections-current"></span></button>
+    <ul id="sections-panel">
       <li><a href="#goals">Goals</a></li>
       <li><a href="#culture">Culture</a></li>
       <li><a href="#dialogues">Dialogues</a></li>
@@ -34,6 +35,8 @@ const { dialogues, vocabulary } = u;
       <li><a href="#pronunciation">Pronunciation</a></li>
       <li><a href="#grammar">Grammar</a></li>
       <li><a href="#exercises">Exercises</a></li>
+      <li class="only-narrow sep"><a href={`${base}#units`}>All units</a></li>
+      <li class="only-narrow"><a href={`${base}about/`}>About</a></li>
     </ul>
   </nav>
   <h1>Unit {u.number}: {u.title}</h1>
