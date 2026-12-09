@@ -35,10 +35,12 @@ def build(unit, dialogues):
     # vocabulary: one clip per word plus one combined clip
     for i, v in enumerate(unit['vocabulary'], 1):
         v['audio'] = f"unit{n}-v{i:02d}.mp3"
-        rows.append((v['audio'], 'vocab-word', 'Teacher', v.pop('say', _plain(v['ca'])), ''))
+        ipa = v.get('ipa')                        # optional IPA override for a word the voice mispronounces
+        rows.append((v['audio'], 'vocab-word', 'Teacher', v.pop('say', _plain(v['ca'])), f'ipa:{ipa}' if ipa else ''))
     unit['vocabularyAudio'] = f"unit{n}-vocab.mp3"
     for v in unit['vocabulary']:
-        rows.append((unit['vocabularyAudio'], 'vocab', 'Teacher', _plain(v['ca']), ''))
+        ipa = v.pop('ipa', None)                  # not shipped to the site
+        rows.append((unit['vocabularyAudio'], 'vocab', 'Teacher', _plain(v['ca']), f'ipa:{ipa}' if ipa else ''))
 
     blocks = list(unit.get('vocabularyExtras', [])) + list(unit['pronunciation']['blocks'])
     t = 0

@@ -114,7 +114,7 @@ UNIT = {
         {'ca': 'la fruita', 'en': 'the fruit', 'example': 'La fruita és molt bona.'},
         {'ca': 'l\'enciam', 'en': 'the lettuce', 'example': "Vull un enciam, si us plau."},
         {'ca': 'el pa', 'en': 'the bread', 'example': 'Vull pa amb tomàquet.'},
-        {'ca': "l'ou", 'en': 'the egg', 'example': 'Vull sis ous.'},
+        {'ca': "l'ou", 'en': 'the egg', 'example': 'Vull sis ous.', 'ipa': 'ˈlɔw'},
         {'ca': 'la llet', 'en': 'the milk', 'example': 'Tinc llet a casa.'},
         {'ca': "l'aigua", 'en': 'the water', 'example': "Vull aigua, si us plau."},
         {'ca': 'el preu', 'en': 'the price', 'example': 'El preu és molt bo.'},
