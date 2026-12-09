@@ -225,7 +225,7 @@ UNIT = {
             'Official forms in Catalonia are usually available in both Catalan and Spanish. Spanish citizens have a national identity card, the {{ca|DNI}}. People who come from abroad to live in Spain receive an {{ca|NIE}}, an identification number for foreigners, and you will be asked for it on many forms, from a gym membership to a work contract.',
             'In many workplaces, especially creative and technology companies, colleagues use first names and {{ca|tu}} with each other. Job titles come in masculine and feminine forms, so choose the one that matches the person.',
         ],
-        'imageAlt': 'A friendly office worker filling in a form at a desk beside a laptop, in a bright Barcelona design studio.',
+        'imageAlt': 'Alba fills in a form at her desk while Marta points to a line and Jordi looks on with a coffee, in a bright Barcelona design studio.',
     },
 }
 

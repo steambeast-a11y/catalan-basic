@@ -1,12 +1,12 @@
 ---
-interface Props { n: number; title: string; goal: string; built: boolean; image?: string }
-const { n, title, goal, built, image } = Astro.props;
+interface Props { n: number; title: string; goal: string; built: boolean; image?: string; focus?: string }
+const { n, title, goal, built, image, focus = '50%' } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const id = String(n).padStart(2, '0');
 ---
 <li class:list={['card', { soon: !built }]}>
   <div class="pic" aria-hidden="true">
-    {image ? <img src={image} alt="" loading="lazy" width="640" height="400" /> : <span>{n}</span>}
+    {image ? <img src={image} alt="" loading="lazy" width="1800" height="600" style={`object-position: ${focus} 50%`} /> : <span>{n}</span>}
   </div>
   <div class="body">
     <span class="meta">Unit {n} · Week {n}</span>

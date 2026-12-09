@@ -21,6 +21,8 @@ def _plain(s):
 def build(unit, dialogues):
     n = f"{unit['number']:02d}"
     unit = json.loads(json.dumps(unit))          # work on a copy
+    unit.pop('imageScene', None)                 # authoring-only: used by make_image_pack.py, not shipped to the site
+    unit.pop('reviewNotes', None)                # authoring-only: questions for the native reviewer
     rows = []                                    # (file, kind, speaker, say, note)
 
     # dialogues: the CSV is the source of truth for transcripts (translations live in the unit JSON)

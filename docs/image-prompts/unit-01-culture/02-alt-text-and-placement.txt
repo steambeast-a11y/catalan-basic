@@ -1,0 +1,9 @@
+Alt text (already in the site, site/src/data/unit-01.json):
+"Colleagues greeting each other with a handshake and a kiss in a bright Barcelona design studio."
+
+Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
+Save the final file as:  site/public/images/unit-01-culture.webp
+The site picks it up automatically on the next build; the grey placeholder disappears.
+
+Cropping tip if ChatGPT gives you a 3:2 image (1536 x 1024): crop to 1536 x 512 from the vertical middle, then resize to 1800 x 600.
+  e.g. with ImageMagick:  magick input.png -gravity center -crop 1536x512+0+0 +repage -resize 1800x600 -quality 85 unit-01-culture.webp
