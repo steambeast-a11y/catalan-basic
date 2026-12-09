@@ -100,7 +100,7 @@ UNIT = {
         {'ca': 'el cap de setmana', 'en': 'the weekend', 'example': 'El cap de setmana vaig dormir molt.'},
         {'ca': 'ahir', 'en': 'yesterday', 'example': 'Ahir vaig treballar.'},
         {'ca': "abans-d'ahir", 'say': "abans d'ahir", 'en': 'the day before yesterday', 'example': "Abans-d'ahir vaig anar al cinema."},
-        {'ca': 'la setmana passada', 'en': 'last week', 'example': 'La setmana passada va fer sol.', 'ipa': 'lə sədˈmanə pəˈsa.ðə'},
+        {'ca': 'la setmana passada', 'en': 'last week', 'example': 'La setmana passada va fer sol.', 'ipa': 'lə sədˈmanə paˈsa.ðə'},
         {'ca': 'fa dos dies', 'en': 'two days ago', 'example': 'Fa dos dies vam anar a la platja.'},
         {'ca': 'el temps', 'en': 'the weather (also: time)', 'example': 'Quin temps fa avui?'},
         {'ca': 'fa calor', 'en': "it's hot", 'example': "A l'agost fa molta calor."},
