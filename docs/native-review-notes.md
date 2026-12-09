@@ -156,3 +156,4 @@ Applied already: al Poblenou (units 4 and 6), the confirmed errors and the likel
 - Unit 6: "Vaig amb l'autobús" versus "Vaig en autobús".
 - Prices: "dos euros cinquanta" versus "dos euros amb cinquanta".
 - Unit 4 (Weak a and e): added that many Barcelona speakers say a plain /a/ for unstressed a and e (Barcelona as /baɾsaˈlona/) while the standard is /ə/ (/bəɾsəˈlonə/). Check the wording and whether the reduction is also common for unstressed e in other positions.
+- Unit 11 'la setmana passada' audio uses /lə sədˈmanə paˈsa.ðə/ (clear /a/ in pa, as owner confirmed by ear). Unit 4 teaches the weak /ə/ as standard: check whether this one-word difference needs a note.
