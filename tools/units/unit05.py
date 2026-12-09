@@ -296,7 +296,7 @@ UNIT = {
             'Telephone calls at work are often answered with {{ca|Digui?}}, and the caller then says who they are before asking for someone: {{ca|Bon dia, sóc l\'Alba Puig.}} Titles such as {{ca|senyor}} and {{ca|senyora}} go with the surname in formal contexts. {{ca|Si us plau}} and {{ca|gràcies}} are used generously, and asking someone to repeat is normal and polite, so never be shy about it.',
             'Many people also arrange meetings by text and messaging apps, but work emails still follow a more formal style. A formal email often ends with {{ca|Cordialment}}, and a quick message to a colleague you know can be as short as {{ca|Bon dia! Ens veiem dimarts?}}',
         ],
-        'imageAlt': 'Alba talks on the phone at her desk with a notepad while Marta checks a laptop and Jordi types a message on his phone, in a bright studio in Poblenou.',
+        'imageAlt': "Alba takes notes on a phone call while Marta checks a laptop and Jordi texts, in the studio.",
     },
     'imageScene': "A bright design studio in a converted factory in Poblenou, Barcelona, with tall windows and a brick chimney visible outside. Alba sits at her desk with a phone at her ear and a notepad in front of her, writing carefully and looking polite and focused. Marta, next to her, checks a laptop and gives an encouraging nod. Jordi is on a sofa nearby typing a message on his mobile phone with both thumbs. A small hand-lettered sign on a desk reads 'Roca'. Warm morning light, plants and coffee cups on the desks.",
     'reviewNotes': [

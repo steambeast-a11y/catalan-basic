@@ -288,7 +288,7 @@ UNIT = {
             "{{ca|Rodalies}} is the name of the commuter train network around Barcelona. It links the city with towns in the area, and other regional trains reach cities such as Girona, Alba's home town. {{ca|Bicing}} is the city's public bike-share service: you register, and then you can take a bike from a docking station and leave it at another. Check the current conditions for registration on the official website.",
             "In the street, Catalan is the main language of signs: {{ca|carrer}}, {{ca|plaça}}, {{ca|passeig}} and {{ca|avinguda}} are the words you will see on corners, and in the metro you will find {{ca|Sortida}}, {{ca|Andana}} and {{ca|Correspondència}}. The central district of the Eixample was designed on a regular grid, which is why directions such as the second street on the left are so easy to give there.",
         ],
-        'imageAlt': 'Alba, Marta and Jordi at a metro entrance in Barcelona; Jordi points at a map while Marta holds up a transport card.',
+        'imageAlt': "Alba, Marta and Jordi at a metro entrance: Marta shows a travel card and Jordi points at a map.",
     },
     'imageScene': "Late morning at the entrance of a metro station in Gràcia, Barcelona, with the green staircase going down and plane trees overhead. Jordi points at a street map on a pillar and explains something with a big smile. Marta holds up a blue transport card to show Alba, who looks at it with curiosity and holds her phone in the other hand. Behind them a row of Bicing bikes stands in a docking station, and a small hand-lettered sign above the stairs reads \"Sortida\". The light is warm, with a few people passing in the background.",
     'reviewNotes': [

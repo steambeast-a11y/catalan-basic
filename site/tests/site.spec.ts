@@ -544,3 +544,16 @@ test('section bar marks the current section with an underline only, and it follo
   await page.evaluate(() => window.scrollTo(0, 0));
   await expect(current).toHaveText(first);
 });
+
+test('WAVE alerts: no <noscript>, no two links in a row with the same destination, alt text short', async ({ page }) => {
+  for (const path of ['', 'unit-02/', 'unit-05/', 'about/']) {
+    await open(page, path);
+    expect(await page.locator('noscript').count(), `${path} noscript`).toBe(0);
+    const dup = await page.evaluate(() => {
+      const links = [...document.querySelectorAll('a[href]')] as HTMLAnchorElement[];
+      return links.filter((a, i) => i > 0 && links[i - 1].href === a.href).map((a) => a.textContent);
+    });
+    expect(dup, `${path} adjacent links to one URL`).toEqual([]);
+    for (const img of await page.locator('main img[alt]:not([alt=""])').all()) expect((await img.getAttribute('alt'))!.length).toBeLessThanOrEqual(100);
+  }
+});

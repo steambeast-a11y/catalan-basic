@@ -1,5 +1,5 @@
 Alt text (in tools/units/unit04.py or site/src/data/unit-04.json, culture.imageAlt):
-"Alba, Marta and Jordi share a lunch table in a small Poblenou restaurant, with a blackboard menu of the day, plates, a jug of water and a coffee."
+"Alba, Marta and Jordi share a menú del dia at a sunny restaurant table, a blackboard menu behind."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
 Save the final file as:  site/public/images/unit-04-culture.webp

@@ -295,7 +295,7 @@ UNIT = {
             'A popular way to have lunch on a working day is the {{ca|menú del dia}}. Many restaurants offer it from Monday to Friday at a fixed price: a starter, a main course and a dessert or coffee, usually with bread and a drink. The drink is often water, a soft drink, wine or beer, so you can choose something without alcohol. People often say {{ca|Bon profit!}} to each other before eating.',
             'Time itself sounds a little different in Catalan. The traditional way to tell time counts quarters towards the next hour, so 9:15 is {{ca|un quart de deu}}. You will hear this at the office and in the street, alongside simpler forms such as {{ca|les nou i cinc}}.',
         ],
-        'imageAlt': 'Alba, Marta and Jordi share a lunch table in a small Poblenou restaurant, with a blackboard menu of the day, plates, a jug of water and a coffee.',
+        'imageAlt': "Alba, Marta and Jordi share a menú del dia at a sunny restaurant table, a blackboard menu behind.",
     },
     'imageScene': "Lunchtime at two o'clock in a small neighbourhood restaurant on the Rambla del Poblenou in Barcelona, with big windows and sunlight on a few tables. Alba, Marta and Jordi sit at a wooden table sharing a menú del dia: a plate of salad, a plate of rice, a jug of water, a glass of orange juice and small coffee cups. Marta points at the blackboard on the wall, which has a few hand-lettered lines and the words Menú del dia, while Jordi laughs and Alba glances at her wristwatch. Other office workers eat at nearby tables and a waiter carries plates. The mood is relaxed and friendly.",
     'reviewNotes': [

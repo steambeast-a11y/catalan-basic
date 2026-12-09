@@ -267,7 +267,7 @@ UNIT = {
             'The classic Catalan snack is {{ca|pa amb tomàquet}}: a slice of bread rubbed with a ripe tomato, then a little olive oil and salt. People eat it with cheese or cured meats, or on its own. Some people toast the bread first, and some rub it with a little garlic. It is also what Alba will serve at her dinner.',
             'Catalan cooking follows the seasons, and market stalls show it. In late winter and early spring there are {{ca|calçots}}, a kind of long spring onion that is grilled and eaten with a sauce called {{ca|romesco}} at a gathering called a {{ca|calçotada}}. In autumn the stalls fill with mushrooms, {{ca|bolets}}, and in summer with fruit. Asking the stallholder what is good this week is a very normal thing to do.',
         ],
-        'imageAlt': 'Alba, Marta and Jordi at a busy fruit and vegetable stall in a covered Barcelona market, with Marta weighing tomatoes behind the counter.',
+        'imageAlt': "Alba, Marta and Jordi at a market stall as tomatoes are weighed, with price signs on the crates.",
     },
     'imageScene': "Saturday morning inside a covered neighbourhood market in Barcelona, with a high iron-and-glass roof and sunlight coming through. Marta stands behind her family's fruit and vegetable stall, wearing an apron and putting ripe tomatoes on an old brass scale. Alba, in a light jacket with a canvas shopping bag on her arm, leans over the counter and points at a pile of oranges. Jordi stands next to her holding a bottle of water and a bottle of juice, laughing. Crates of red tomatoes, green lettuces and oranges fill the stall, and a couple of tiny hand-lettered price signs hang above the fruit.",
     'reviewNotes': [

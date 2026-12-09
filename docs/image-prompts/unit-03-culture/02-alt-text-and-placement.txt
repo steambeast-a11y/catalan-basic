@@ -1,5 +1,5 @@
 Alt text (in tools/units/unit03.py or site/src/data/unit-03.json, culture.imageAlt):
-"Alba, Marta and Jordi stand on a sunny square in Gràcia, with a terrace café and tall apartment buildings with balconies behind them."
+"Alba, Marta and Jordi look up at a building on a sunny Gràcia square with a café terrace behind."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
 Save the final file as:  site/public/images/unit-03-culture.webp

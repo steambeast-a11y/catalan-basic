@@ -1,5 +1,5 @@
 Alt text (in tools/units/unit02.py or site/src/data/unit-02.json, culture.imageAlt):
-"Alba fills in a form at her desk while Marta points to a line and Jordi looks on with a coffee, in a bright Barcelona design studio."
+"Alba fills in a form while Marta points to a line and Jordi looks on with a coffee in the studio."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
 Save the final file as:  site/public/images/unit-02-culture.webp

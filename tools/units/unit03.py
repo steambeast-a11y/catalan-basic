@@ -282,7 +282,7 @@ UNIT = {
             'Gràcia was a separate town until it joined Barcelona in 1897, and it still feels like a village inside the city. It is known for its small squares, such as {{ca|la plaça del Sol}} and {{ca|la plaça de la Vila}}, with café terraces where neighbours meet. Its Festa Major in August is famous for its decorated streets, and you will hear more about it in Unit 11.',
             'Most people in Barcelona live in a {{ca|pis}}, a flat in an apartment block. An address is written as the street, the number, and then the floor and the door of the flat. When you move, it is common to get to know your neighbours, your nearest shops and your local market, and those small habits are a good way to practise Catalan.',
         ],
-        'imageAlt': 'Alba, Marta and Jordi stand on a sunny square in Gràcia, with a terrace café and tall apartment buildings with balconies behind them.',
+        'imageAlt': "Alba, Marta and Jordi look up at a building on a sunny Gràcia square with a café terrace behind.",
     },
     'imageScene': "A sunny morning in Plaça del Sol in the Gràcia district of Barcelona. Jordi, a friendly man in his thirties, points across the square to a tall apartment building with green shutters and small balconies. Alba, a young woman with a backpack and a phone in her hand, looks up at the building with a happy smile. Marta stands next to them holding a small key on a ring. In the background there are café terraces with people drinking coffee and orange juice, and a few children play near a tree. No legible text is needed.",
     'reviewNotes': [

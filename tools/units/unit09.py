@@ -256,7 +256,7 @@ UNIT = {
             'Many small producers write their beer names and labels in Catalan, so a shelf of bottles is good reading practice. A label usually shows the style, the ingredients such as {{ca|aigua}} (water), {{ca|malt}}, {{ca|llúpol}} (hops) and {{ca|llevat}} (yeast), and the alcohol content. Style names such as IPA or stout are often used in English.',
             'Non-alcoholic beer, {{ca|cervesa sense alcohol}}, is easy to find in bars and many taprooms, and nobody will mind if you choose it. If you are unsure what to order, ask the staff: {{ca|Què recomaneu?}} (What do you recommend?). A small draught beer is often called a {{ca|canya}}.',
         ],
-        'imageAlt': 'Alba, Marta and Jordi share a tasting flight of beers at a wooden table in a small taproom with shiny brewing tanks behind them.',
+        'imageAlt': "Alba, Marta and Jordi taste a flight of craft beers at a taproom table, brewing tanks behind.",
     },
     'imageScene': "Inside a small craft-brewery taproom in Poblenou, Barcelona, with shiny steel brewing tanks behind a glass wall and a row of tap handles along a wooden bar. Alba, Marta and Jordi sit at a long wooden table sharing a tray of small tasting glasses in golden, amber and dark colours, plus one glass of pale non-alcoholic beer. Jordi holds up a bottle and points at its label while Alba leans in with a curious smile. Marta lifts a glass of dark beer and laughs. A tiny hand-lettered chalkboard menu hangs on the brick wall, and late afternoon light comes through a tall window.",
     'reviewNotes': [

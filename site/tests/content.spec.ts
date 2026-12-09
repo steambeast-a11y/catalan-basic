@@ -28,6 +28,7 @@ for (const { f, u } of units) {
     for (const v of u.vocabulary) { expect(audioOk(v.audio), v.audio).toBe(true); expect(v.example, v.ca).toBeTruthy(); }
     expect(u.culture.paragraphs).toHaveLength(3);
     expect(u.culture.imageAlt.length).toBeGreaterThan(20);
+    expect(u.culture.imageAlt.length, 'alt text under 100 characters (WAVE long-alt alert)').toBeLessThanOrEqual(100);
     expect(u.grammar.blocks.length).toBeGreaterThan(2);
   });
 

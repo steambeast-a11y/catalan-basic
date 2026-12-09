@@ -1,5 +1,5 @@
 Alt text (in tools/units/unit06.py or site/src/data/unit-06.json, culture.imageAlt):
-"Alba, Marta and Jordi at a metro entrance in Barcelona; Jordi points at a map while Marta holds up a transport card."
+"Alba, Marta and Jordi at a metro entrance: Marta shows a travel card and Jordi points at a map."
 
 Banner spec: 3:1, 1800 x 600 px, WebP, under about 250 KB.
 Save the final file as:  site/public/images/unit-06-culture.webp

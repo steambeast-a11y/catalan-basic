@@ -164,3 +164,6 @@ tbody th[scope="row"] { font-size: 1rem; color: var(--fg); }
 tbody th[scope="row"] .word-btn { color: var(--accent); }
 .letters li .word-btn { padding-right: 2.1rem; }
 
+
+/* Controls that only work with scripts are hidden unless the head script has marked the page as .js */
+html:not(.js) .needs-js { display: none !important; }

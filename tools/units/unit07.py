@@ -258,7 +258,7 @@ UNIT = {
             "A {{ca|tapa}} is a small portion of food, and tapas are often shared at the table. Typical ones include {{ca|olives}}, {{ca|croquetes}} and {{ca|braves}}. Nobody has to drink alcohol to join in: {{ca|suc}}, {{ca|cafè}}, {{ca|aigua}}, {{ca|orxata}} and {{ca|cervesa sense alcohol}} are all normal choices, and you can simply say {{ca|No, gràcies}}.",
             "When you want to pay, ask for {{ca|el compte, si us plau}}. A tip is not obligatory and there is no fixed percentage. Many people leave a little loose change, or round the bill up a bit, if the service was good. It is also common to pay at the table or at the bar, depending on the place.",
         ],
-        'imageAlt': 'Alba with an orxata, Marta with a vermut and Jordi with a plate of croquetes sit at a small marble table in a Barcelona vermouth bar.',
+        'imageAlt': "Alba, Marta and Jordi share vermut, orxata and croquetes at a marble table in a vermouth bar.",
     },
     'imageScene': "A small, bright vermuteria in Poblenou, Barcelona, on a sunny Saturday before lunch. Alba, a young woman in her late twenties, holds a tall glass of pale horchata at a little marble table. Marta, in her thirties, raises a short glass of dark vermouth with ice, an orange slice and an olive on a stick. Jordi sets down a plate of golden croquettes and a small dish of olives while he laughs. Wooden barrels and shelves of old bottles line the wall behind them, with a tiny hand-lettered sign over the counter.",
     'reviewNotes': [

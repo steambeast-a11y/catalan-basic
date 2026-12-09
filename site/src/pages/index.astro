@@ -13,8 +13,8 @@ const focus: Record<number, string> = { 1: '62%' };
 <Base title="Catalan Basic: a 12-unit course for adults">
   <h1>Learn Catalan in 12 units</h1>
   <p class="lead">A free beginner course for adults. Follow Alba, Marta and Jordi through a new job in Barcelona, from the first <span lang="ca">bon dia</span> to a night out at the brewery taproom.</p>
-  <p><a href={`${import.meta.env.BASE_URL}unit-01/`}><strong>Start with Unit 1</strong></a></p>
-  <h2>The 12 units</h2>
+  <p><strong>New here? Start with Unit 1.</strong></p>
+  <h2 id="units">The 12 units</h2>
   <ol class="grid" aria-label="Course units">
     {outline.map((u) => <UnitCard n={u.n} title={u.title} goal={u.goal} built={built(u.n)} image={img(u.n)} focus={focus[u.n]} />)}
   </ol>

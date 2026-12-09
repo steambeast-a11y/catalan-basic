@@ -17,6 +17,8 @@ const path = Astro.url.pathname;
     <script is:inline>
       // Set the theme before first paint (no flash). Falls back to the system setting.
       try { var t = localStorage.getItem('catalan-basic:theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+      // Mark that scripts run, so controls that need them stay hidden when they do not (no <noscript> element needed).
+      document.documentElement.classList.add('js');
     </script>
   </head>
   <body>
@@ -27,7 +29,7 @@ const path = Astro.url.pathname;
         <a class="brand" href={base}>Catalan Basic</a>
         <nav aria-label="Main">
           <ul>
-            <li><a class="hbtn" href={base} aria-current={path === base ? 'page' : undefined}>All units</a></li>
+            <li><a class="hbtn" href={`${base}#units`} aria-current={path === base ? 'page' : undefined}>All units</a></li>
             <li><a class="hbtn" href={`${base}about/`} aria-current={path === `${base}about/` ? 'page' : undefined}>About</a></li>
             <li>
               <button type="button" id="theme-toggle" class="switch needs-js" role="switch" aria-checked="false" aria-label="Dark mode">
@@ -50,7 +52,7 @@ const path = Astro.url.pathname;
         <p>Catalan Basic: a 12-unit course for adult beginners. Created by Saimon Clark. Content licensed CC BY-NC 4.0.</p>
         <nav aria-label="Footer">
           <ul>
-            <li><a href={`${base}about/`}>About and credits</a></li>
+            <li>{path === `${base}about/` ? <span>About and credits</span> : <a href={`${base}about/`}>About and credits</a>}</li>
             <li><a href={`${base}accessibility/`}>Accessibility statement</a></li>
           </ul>
         </nav>
@@ -59,6 +61,5 @@ const path = Astro.url.pathname;
     <script>
       import '../scripts/theme';
     </script>
-    <noscript><style>.needs-js{display:none}</style></noscript>
   </body>
 </html>

@@ -268,7 +268,7 @@ UNIT = {
             'Many towns and neighbourhoods have a {{ca|festa major}}, a main festival with music, dancing and activities in the streets and squares. In Barcelona, the Festa Major de Gràcia takes place in August: neighbours decorate whole streets with handmade decorations, and the streets then welcome visitors, concerts and dancing. Barcelona\'s big city festival is La Mercè, in September.',
             'Many festivals include a {{ca|correfoc}}, a "fire run", where people dressed as devils run through the streets with fireworks and drums; spectators wear old cotton clothes and cover their heads. In autumn, around 1 November, families celebrate the {{ca|Castanyada}} with roasted chestnuts, sweet potatoes and small sweets called {{ca|panellets}}.',
         ],
-        'imageAlt': 'Alba, Marta and Jordi walk through a narrow Gràcia street full of handmade paper decorations, with a bookstall and roses nearby.',
+        'imageAlt': "Alba, Marta and Jordi walk a Gràcia street hung with paper decorations, with a rose and a book.",
     },
     'imageScene': "A narrow street in the Gràcia neighbourhood of Barcelona during the Festa Major, covered from side to side with colourful handmade paper and recycled-material decorations. Alba, Marta and Jordi walk slowly down the middle of the street with their heads tilted up, smiling. Alba holds a single red rose, Marta carries a book, and Jordi holds a paper cup of orange juice. Neighbours sit on small balconies and children play under the decorations. Late afternoon sunshine, warm summer light. No readable text, at most a tiny hand-lettered street sign.",
     'reviewNotes': [
